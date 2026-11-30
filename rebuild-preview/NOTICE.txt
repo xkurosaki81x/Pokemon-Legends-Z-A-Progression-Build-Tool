@@ -3,3 +3,11 @@ Save format reference and ported algorithms/tables: PKHeX (Kaphotics/kwsch and c
 https://github.com/kwsch/PKHeX
 Relevant files: PKHeX.Core/Saves/Encryption/SwishCrypto/{SwishCrypto,SCBlock,SCXorShift32,SCTypeCode}.cs; PKHeX.Core/Saves/SAV9ZA.cs; PKHeX.Core/Saves/Access/SaveBlockAccessor9ZA.cs; PKHeX.Core/PKM/PA9.cs; PKHeX.Core/PKM/Util/PokeCrypto.cs; PKHeX.Core/PKM/Util/Conversion/{SpeciesConverter,ItemConverter}.cs; PKHeX.Core/Saves/Substructures/Gen9/ZA/{Party9a,MyItem9a,MableStatus9a}.cs; PKHeX.Core/Saves/Substructures/Inventory/Item/InventoryItem9a.cs.
 The parser has been adapted to JavaScript and limited to read-only decoding. The complete corresponding source of this preview is included. Distributed under GPL-3.0; see LICENSE.txt. Preserve notices if distributing the derived parser/app. Game names and trademarks belong to their respective owners; unofficial companion.
+
+v1.1.0-dev.2 name references (PKHeX GPL-3.0):
+PKHeX.Core/Resources/text/other/en/text_Species_en.txt (blob 5813bf8ce718554d868b6b103a9520f808795ddb)
+PKHeX.Core/Resources/text/other/en/text_Moves_en.txt (blob 17422ea5baa2cc2f600d5c7a18edaba132cf11e5)
+PKHeX.Core/Resources/text/items/text_Items_en.txt (blob 7b721ddc55b9ea7522a2c2be1c81b2c380b306e3)
+PKHeX.Core/Items/ItemStorage9ZA.cs (blob af112dc706a331ffe26c3766b20c4146c298c214)
+PKHeX.Core/PersonalInfo/Info/PersonalInfo9ZA.cs (MachineMoves and PlusMoves)
+The local names module contains National Dex species names, Z-A machine/Plus move names and item names, not a complete form-specific learnset database.

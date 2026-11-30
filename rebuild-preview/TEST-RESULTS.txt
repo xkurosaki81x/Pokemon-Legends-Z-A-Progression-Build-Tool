@@ -1,6 +1,9 @@
-2026-11-30 — development preview
-PASS: Node 22 syntax checks for all JS modules and service worker.
-PASS: all 11 supplied game save files parsed and validated with SHA-256 and Pokémon record checksums; latest primary snapshot: party 6, boxes 9, research level 3, claimed level 2, points 800, money 5632, inventory 36; TM004 and TM027 identified. Corrupted copy rejected.
-PASS: all eight phases present; 107 contiguous base-game TM numbers and source strings; 41 research rewards; no save data included in release.
-BLOCKED: Chromium in the execution environment rejects navigation to localhost and test HTTPS origins (ERR_BLOCKED_BY_ADMINISTRATOR). Browser UI, service worker offline reload and real Android directory authorization have not been verified. Do not claim they passed.
-Known limitations: mission flags unmapped, data review incomplete, partial labels for unknown IDs, no artwork, no ZIP import. Old checklist progress not migrated because row meanings have changed.
+v1.1.0-dev.2 — 2026-11-30
+PASS: Node parser accepted all 11 supplied actual binary saves (v2.0.1, 186 blocks each); deliberately corrupted copies rejected.
+PASS: Latest snapshot party 6, boxes 9, Research Lv3, inventory 36; all decoded species/move/non-TM item/TM names resolved.
+PASS: lookup IDs 16 Pidgey, 172 Pichu, 25 Pikachu; 1,026 species labels (including Egg), 160 TM names; all original 107 TM names agree with PKHeX machine table.
+PASS: stable-read mock retries when metadata changes; rejects after 3 failed attempts.
+PASS: simulated DOM/IndexedDB test: handle storage and restoration, permission-required state, explicit reconnect, satchel category selection, empty category, TM160 lookup, disconnect.
+PASS: JavaScript syntax checks. Eight phase records retained; all recommended move IDs resolve.
+NOT TESTED: actual Android Chrome handle persistence, automatic live sync while playing, offline service worker, full graphical UI. Headless browser navigation blocked by environment (ERR_BLOCKED_BY_ADMINISTRATOR). Simulated tests do not establish real device permissions.
+No repository writes or game-save modifications; source ZIP contains no private save data.
