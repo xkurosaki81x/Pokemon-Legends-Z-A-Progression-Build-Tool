@@ -25,7 +25,7 @@ Development preview — Beta ROOT deployment. Data version 2026.12.01-draft.7.
 - Save bytes stay on the device. The tool opens directories with read permission, never writes game files, and validates hashes before updating its in-memory snapshot. No server upload of save data. Original saves and repository are not modified by this package.
 
 ## Test
-`node test-dev6.mjs /path/to/main /path/to/backup ...` (Node 22+). Does not write save files. See TEST-RESULTS.txt.
+`node test-dev7.mjs /path/to/main /path/to/backup ...` (Node 22+). Does not write save files. See DEV7-AUDIT.md; TEST-RESULTS.txt describes the earlier dev.6 baseline.
 
 ## Sources and license
 PKHeX (GPL-3.0), FlagsEditorEXPlugin quest keys, Serebii and Playtested encounter references. See NOTICE.txt and LICENSE.txt. Pokémon artwork is attributed to the PokeAPI sprites collection and original rights holders. This fan-made tool is not affiliated with Nintendo, Game Freak or The Pokémon Company.
