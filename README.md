@@ -1,12 +1,12 @@
-# Pokémon Legends: Z-A Companion v1.1.0-dev.6
-Development preview — Beta ROOT deployment. Data version 2026.12.01-draft.6.
+# Pokémon Legends: Z-A Companion v1.1.0-dev.7
+Development preview — Beta ROOT deployment. Data version 2026.12.01-draft.7.
 
 ## Install / migrate
 1. Keep a backup of the existing Beta root (tag or backup branch). No repository writes are performed by the ZIP.
 2. Extract this package. Upload its top-level files into the **Beta branch root**, NOT rebuild-preview. Preserve the artwork/ directory: create it with a file if using GitHub's web UI, then upload the 18 PNGs inside it. Root PWA icon files stay at root.
 3. Keep the existing rebuild-preview folder for rollback. Legacy app.js/data.json/README.txt are not referenced by the new app; do not delete them until migration is confirmed. GitHub Pages should deploy Beta / root.
 4. Open the root Pages URL. The old root worker may serve a cached older index initially. Reload after the service worker update / deployment. If the header stays old, use Chrome's site settings to clear only the old cache if possible, or unregister the old root service worker on desktop before reopening. Avoid clearing all site data unless necessary, since it removes saved directory permissions and checklists. Reinstall the root PWA if desired; preview installation has a different path and scope.
-5. Confirm header v1.1.0-dev.6. Smart Mode reads the existing remembered handle on the same origin where available; reconnect or link the live directory if browser permission has expired.
+5. Confirm header v1.1.0-dev.7. Smart Mode reads the existing remembered handle on the same origin where available; reconnect or link the live directory if browser permission has expired.
 
 ## Roadmap
 - With a validated linked or imported save, **no future phase tabs** are displayed. Only the current checkpoint and two build tables appear: Best Currently Owned Build, Best Currently Obtainable Build. Current party/boxes and satchel remain factual in Smart Mode. No duplicate recommendation panels.
@@ -29,3 +29,7 @@ Development preview — Beta ROOT deployment. Data version 2026.12.01-draft.6.
 
 ## Sources and license
 PKHeX (GPL-3.0), FlagsEditorEXPlugin quest keys, Serebii and Playtested encounter references. See NOTICE.txt and LICENSE.txt. Pokémon artwork is attributed to the PokeAPI sprites collection and original rights holders. This fan-made tool is not affiliated with Nintendo, Game Freak or The Pokémon Company.
+
+
+## Dev.7 delta
+See [DEV7-AUDIT.md](DEV7-AUDIT.md). Counts in the preceding dev.6 baseline are historical.
