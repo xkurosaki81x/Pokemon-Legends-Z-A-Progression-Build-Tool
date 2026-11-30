@@ -1,0 +1,11 @@
+v1.1.0-dev.5 development verification
+PASS — All 15 uploaded raw saves parsed; intentionally corrupted copies rejected (15/15).
+PASS — Actual later snapshot: 26 owned records evaluated, early Mission 5 fingerprint, derived Rank Y, Side Mission 001 completion and both captured Alpha mastery flags.
+PASS — 108 stat / learnset profiles, 160 TM move indices, 340 mastery indices; structural checks.
+PASS — Story rank boundaries and manual override, no automatic MM5 inference when known later quest record activates.
+PASS — Actual snapshot produces two six-member builds, four moves per member; projected level evolution, capture-level obedience, owned ahead-of-progression simulation, low-level Magikarp development simulation.
+PASS — Simulated DOM: standalone eight phase tabs, imported save hides phase tabs, exactly two build tables, aligned four-move rowspans, no redundant panels, Smart Mode factual inventory.
+PASS — Syntax and local precache file existence checks.
+BLOCKED — Chromium navigation: ERR_BLOCKED_BY_ADMINISTRATOR. Actual Android rendering, live handle persistence after migration, and service worker upgrade not independently tested.
+INCOMPLETE — Exhaustive availability/evolution/items/Mega/DLC optimization, mission mapping beyond verified early fingerprint, complete artwork, exact combat simulation.
+No actual save data is included in the package. No original save or GitHub repository was modified.
