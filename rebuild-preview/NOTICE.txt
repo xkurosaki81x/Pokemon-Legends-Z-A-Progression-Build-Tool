@@ -11,3 +11,5 @@ PKHeX.Core/Resources/text/items/text_Items_en.txt (blob 7b721ddc55b9ea7522a2c2be
 PKHeX.Core/Items/ItemStorage9ZA.cs (blob af112dc706a331ffe26c3766b20c4146c298c214)
 PKHeX.Core/PersonalInfo/Info/PersonalInfo9ZA.cs (MachineMoves and PlusMoves)
 The local names module contains National Dex species names, Z-A machine/Plus move names and item names, not a complete form-specific learnset database.
+
+v1.1.0-dev.3: early internal quest identifiers and completion-value references cross-checked against FlagsEditorEXPlugin, https://github.com/fattard/FlagsEditorEXPlugin/blob/main/flagslist/flags_gen9lza_en.txt ; displayed mission mapping not established. Pokémon portraits from PokeAPI sprite repository, https://github.com/PokeAPI/sprites ; Pokémon artwork and trademarks remain the property of their respective owners. Portraits bundled for offline reference, not claimed as original artwork.

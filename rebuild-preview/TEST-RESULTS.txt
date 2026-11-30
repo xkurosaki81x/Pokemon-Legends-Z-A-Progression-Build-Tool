@@ -1,9 +1,11 @@
-v1.1.0-dev.2 — 2026-11-30
-PASS: Node parser accepted all 11 supplied actual binary saves (v2.0.1, 186 blocks each); deliberately corrupted copies rejected.
-PASS: Latest snapshot party 6, boxes 9, Research Lv3, inventory 36; all decoded species/move/non-TM item/TM names resolved.
-PASS: lookup IDs 16 Pidgey, 172 Pichu, 25 Pikachu; 1,026 species labels (including Egg), 160 TM names; all original 107 TM names agree with PKHeX machine table.
-PASS: stable-read mock retries when metadata changes; rejects after 3 failed attempts.
-PASS: simulated DOM/IndexedDB test: handle storage and restoration, permission-required state, explicit reconnect, satchel category selection, empty category, TM160 lookup, disconnect.
-PASS: JavaScript syntax checks. Eight phase records retained; all recommended move IDs resolve.
-NOT TESTED: actual Android Chrome handle persistence, automatic live sync while playing, offline service worker, full graphical UI. Headless browser navigation blocked by environment (ERR_BLOCKED_BY_ADMINISTRATOR). Simulated tests do not establish real device permissions.
-No repository writes or game-save modifications; source ZIP contains no private save data.
+v1.1.0-dev.4 — development regression results
+PASS — JavaScript syntax (app, parser, recommendation modules)
+PASS — 11/11 original save files parsed, all deliberate corruptions rejected
+PASS — decoded IV/EV arrays and obedience-level bounds across those 11 files
+PASS — original selector tests, 21-record simulation, duplicate family/unknown profile handling
+PASS — Magikarp development candidate with 8 levels remaining on simulated Lv12 record
+PASS — rank threshold boundaries and unknown rank warning
+PASS — simulated Alpha Pidgey with Rank Y versus Z; early-owned Rayquaza remains eligible; above-rank Gyarados is retained in reviewed pool but not selected with insufficient rank; egg excluded
+PASS — original latest backup immediate selection: Totodile, Espurr, Bunnelby, Flabébé, Mareep, Fletchling; Magikarp remains development candidate
+NOT TESTED — Android UI/permission persistence in dev.4; latest live user save; concurrent writes on Android; real-game Alpha or glitch-obtained record validation; automated actual mission and rank detection
+LIMITATION — heuristic, partial species/moves/evolution profiles, conditional Alpha acquisition list; not exhaustive mission-based optimizer. No save or repository modification.
