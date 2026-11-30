@@ -1,11 +1,12 @@
-v1.1.0-dev.5 development verification
-PASS — All 15 uploaded raw saves parsed; intentionally corrupted copies rejected (15/15).
-PASS — Actual later snapshot: 26 owned records evaluated, early Mission 5 fingerprint, derived Rank Y, Side Mission 001 completion and both captured Alpha mastery flags.
-PASS — 108 stat / learnset profiles, 160 TM move indices, 340 mastery indices; structural checks.
-PASS — Story rank boundaries and manual override, no automatic MM5 inference when known later quest record activates.
-PASS — Actual snapshot produces two six-member builds, four moves per member; projected level evolution, capture-level obedience, owned ahead-of-progression simulation, low-level Magikarp development simulation.
-PASS — Simulated DOM: standalone eight phase tabs, imported save hides phase tabs, exactly two build tables, aligned four-move rowspans, no redundant panels, Smart Mode factual inventory.
-PASS — Syntax and local precache file existence checks.
-BLOCKED — Chromium navigation: ERR_BLOCKED_BY_ADMINISTRATOR. Actual Android rendering, live handle persistence after migration, and service worker upgrade not independently tested.
-INCOMPLETE — Exhaustive availability/evolution/items/Mega/DLC optimization, mission mapping beyond verified early fingerprint, complete artwork, exact combat simulation.
-No actual save data is included in the package. No original save or GitHub repository was modified.
+v1.1.0-dev.6 — acquisition and optimization preview
+Automated checks: Node 22.16.0
+15 original backup save files read and validated; deliberate corruption rejected for each. No game save files written or modified.
+221 reference base-form profiles; 160 TM mapping entries; 340 mastery index entries; every enabled encounter has a profile.
+334 acquisition records: 207 enabled, 126 catalog-only, 1 expired.
+Mission 5 and rank mapping regression; synthetic mandatory-family retention even against high-scoring temporary candidates; non-obedient owned target retention; Alpha unlock and cap gating; Ralts and Riolu candidate tests; actual six-member team checks.
+Latest Mission 5 save: 26 owned, 75 evaluated records, 0 owned without reviewed profiles.
+Owned: Roselia (protected), Heracross, Floette, Gyarados, Croconaw, Litleo.
+Obtainable: Kirlia (protected), Roselia (protected), Lucario, Gyarados, Heracross, Diggersby.
+Provisional finale target: Tyranitar, Salamence, Gardevoir, Roserade, Garchomp, Clawitzer.
+The target is an incomplete-data heuristic result, not a certified optimal team. Do not interpret omissions as permanent replacement instructions.
+Module syntax and offline precache file presence checks passed. Actual graphical browser, Android, deployment, worker migration and live directory access are not tested in this release; no GitHub writes.
