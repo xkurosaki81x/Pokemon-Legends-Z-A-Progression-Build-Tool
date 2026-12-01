@@ -131,7 +131,7 @@ for(const r of records){if(r.status==='reviewed'&&!data.has(r.species)){r.status
 export function availableRecords(ctx,save,{future=false,development=false}={}){
  const owned=[...(save?.party??[]),...(save?.boxes??[])];
  return records.filter(r=>{
-  if(r.status!=='reviewed'||r.mission==null||ctx.mission<r.mission||(r.lo>ctx.cap&&!(development&&r.encounterKind==='fixed-alpha'))||(!future&&r.futureOnly)||(!future&&r.minRankCap&&ctx.cap<r.minRankCap))return false;
+  if(!Number.isInteger(ctx.mission)||ctx.mission<1||r.status!=='reviewed'||r.mission==null||ctx.mission<r.mission||(r.lo>ctx.cap&&!(development&&r.encounterKind==='fixed-alpha'))||(!future&&r.futureOnly)||(!future&&r.minRankCap&&ctx.cap<r.minRankCap))return false;
   if((r.encounterKind==='special-scan'||r.encounterKind==='hyperspace'&&r.tier===5)&&!future)return false;
   if(r.dlc){const d=ctx.dlc??dlcProgress(save);if(!future&&(!d.started||r.tier&&r.tier>d.tier))return false;if(future&&ctx.mission!==43)return false;if(!future&&r.conditional&&r.sideMission&&!(save?.sideQuests?.[r.sideMission]>0&&save.sideQuests[r.sideMission]<255))return false;}
   if(r.alpha&&!ctx.alpha&&r.sideMission!==1)return false;

@@ -1,22 +1,51 @@
-Dev.11 — local regression summary (save files not included)
-16 actual save snapshots decoded, deliberate corruption rejected for each.
-Latest save decoded: 6 party + 38 boxed; automatic mission unknown.
-MM1 / Z: owned 6, obtainable 6, candidates 44
-MM3 / Z: owned 6, obtainable 6, candidates 52
-MM5 / Y: owned 6, obtainable 6, candidates 100
-MM7 / X: owned 6, obtainable 6, candidates 103
-MM10 / V: owned 6, obtainable 6, candidates 103
-MM14 / F: owned 6, obtainable 6, candidates 138
-MM19 / E: owned 6, obtainable 6, candidates 171
-MM20 / D: owned 6, obtainable 6, candidates 205
-MM24 / D: owned 6, obtainable 6, candidates 205
-MM30 / C: owned 6, obtainable 6, candidates 223
-MM36 / A: owned 6, obtainable 6, candidates 250
-MM37 / A: owned 6, obtainable 6, candidates 250
-MM39 / A: owned 6, obtainable 6, candidates 332
-MM42 / A: owned 6, obtainable 6, candidates 332
-MM43 / A: owned 6, obtainable 6, candidates 332
+Syntax checks: PASS
+
+## Battle builds
+PASS dev.12: 25 natures, rounded effective stats, Hyper Training, owned mint legality, EV preservation and mixed plans; 340 referenced move IDs; Mega/held rescoring; independent targets; unknown checkpoint gate.
+
+## Full data, evolutions, DLC and checkpoint simulation
+MM1 / Z: owned 0, obtainable 0, candidates 0
+MM3 / Z: owned 0, obtainable 6, candidates 8
+MM5 / Y: owned 0, obtainable 6, candidates 56
+MM7 / X: owned 0, obtainable 6, candidates 57
+MM10 / V: owned 0, obtainable 6, candidates 57
+MM14 / F: owned 0, obtainable 6, candidates 95
+MM19 / E: owned 0, obtainable 6, candidates 127
+MM20 / D: owned 0, obtainable 6, candidates 161
+MM24 / D: owned 0, obtainable 6, candidates 161
+MM30 / C: owned 0, obtainable 6, candidates 179
+MM36 / A: owned 0, obtainable 6, candidates 206
+MM37 / A: owned 0, obtainable 6, candidates 206
+MM39 / A: owned 0, obtainable 6, candidates 288
+MM42 / A: owned 0, obtainable 6, candidates 288
+MM43 / A: owned 0, obtainable 6, candidates 288
 PASS: full profile/slot/evolution coverage, corrected gates, 15 checkpoint optimizer runs, offline cache assets.
-DLC simulated target: Rayquaza, Kyogre, Terrakion, Groudon (Mega/Primal), Hoopa, Genesect
+DLC simulated target: Rayquaza, Groudon, Magearna (Mega/Primal), Metagross, Kyogre, Volcanion
 PASS: 242 evolution rules / 27 method labels; 96 battle form stat entries / 58 stone gate entries; gender, resource, DLC gate, independent target and single-Mega checks.
-Dev.9 targeted regression PASS; dev.8 acquisition regression PASS. JS syntax and cache asset presence PASS. Android/real DLC save untested.
+
+## Alpha, obedience, retention and item regressions
+Dev.9 targeted regression: PASS
+
+## Acquisition regressions
+PASS: acquisition gates, levels, profile membership, one-time quests, DLC isolation, fossil affordability and Alpha behavior.
+{ records: 505, reviewed: 430, catalogOnly: 74, expired: 1 }
+
+## Actual save snapshots
+PASS actual snapshot 1: 30 owned; auto checkpoint 5; 15 manual checkpoints; corruption rejected; file unchanged.
+PASS actual snapshot 2: 26 owned; auto checkpoint 5; 15 manual checkpoints; corruption rejected; file unchanged.
+PASS actual snapshot 3: 30 owned; auto checkpoint 5; 15 manual checkpoints; corruption rejected; file unchanged.
+PASS actual snapshot 4: 44 owned; auto checkpoint unknown; 15 manual checkpoints; corruption rejected; file unchanged.
+PASS: 4 actual snapshots, 60 optimizer runs, 24 party stat vectors matched decoded in-game stats. No real DLC completion claimed.
+
+Browser tests: separate command, node test-browser-dev12.mjs [save]. Historical dev.5–11 scripts retain old count/cache expectations; test-full-dev12 supersedes their full-data checks.
+
+## Desktop Chrome / offline verification
+PASS: real save import; manual checkpoint renders both build tables.
+PASS: module load; effective stats/category display; 412x915 viewport; dev.12 cache asset inclusion and offline reload; no uncaught JavaScript exceptions.
+Standalone screenshot inspected. Real Android and real DLC saves NOT TESTED.
+
+## Additional resource checks
+PASS: shared fossil cash, quest shards and owned mint counts prevent double spending; named active Lucario Z quest allows a reward plan while completed-but-absent reward is not recreated.
+
+## Privacy
+No fixtures bundled. Four supplied local backups remained byte-identical by SHA-256 after tests. Historical 16-save claim was not reused.

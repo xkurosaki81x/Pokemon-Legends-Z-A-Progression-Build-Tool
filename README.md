@@ -1,28 +1,38 @@
-# Pokémon Legends: Z-A Companion v1.1.0-dev.11
-Development preview — Beta ROOT deployment. Data version 2026.12.01-draft.11.
+# Pokémon Legends: Z-A Companion v1.1.0-dev.12
 
-## Install / migrate
-1. Keep a backup of the existing Beta root (tag or backup branch). No repository writes are performed by the ZIP.
-2. Extract this package. Upload its top-level files into the **Beta branch root**, NOT rebuild-preview. Preserve the artwork/ directory: create it with a file if using GitHub's web UI, then upload the 18 PNGs inside it. Root PWA icon files stay at root.
-3. Keep the existing rebuild-preview folder for rollback. Legacy app.js/data.json/README.txt are not referenced by the new app; do not delete them until migration is confirmed. GitHub Pages should deploy Beta / root.
-4. Open the root Pages URL. The old root worker may serve a cached older index initially. Reload after the service worker update / deployment. If the header stays old, use Chrome's site settings to clear only the old cache if possible, or unregister the old root service worker on desktop before reopening. Avoid clearing all site data unless necessary, since it removes saved directory permissions and checklists. Reinstall the root PWA if desired; preview installation has a different path and scope.
-5. Confirm header v1.1.0-dev.11. Smart Mode reads the existing remembered handle on the same origin where available; reconnect or link the live directory if browser permission has expired.
+Full standalone **Beta / root** release. Data version 2026.12.01-draft.12; cache za-root-v1.1.0-dev.12. No GitHub writes or publishing performed.
 
-## Roadmap
-- With a validated linked or imported save, **no future phase tabs** are displayed. Only the current checkpoint and two build tables appear: Best Currently Owned Build, Best Currently Obtainable Build. Current party/boxes and satchel remain factual in Smart Mode. No duplicate recommendation panels.
-- Standalone guide mode retains eight phase tabs when no save is connected. A remembered but inaccessible directory suppresses phase tabs until reconnect or disconnect.
-- Mission 5 is inferred from the exact confirmed early-game quest-work pattern; not all missions can be automatically detected. If unknown, select your current mission under checkpoint controls; this derives the rank on entry. An optional rank override handles promotions completed mid-mission. A manual value must be updated when progress changes. Automatic Alpha unlock is based on completed Side Mission 001. Current actual Alpha/mastery flags are decoded separately.
-- Both build tables use individual move rows and four-row spans to align Move Set with Where / How. Plans may include training to a practical estimated target level, and level-based evolution when appropriate. Owned early-obtained records are evaluated regardless of normal acquisition gates; obedience is checked against the capture/obedience level, not the trained level.
+## Install
 
-## Dev.11 core-engine audit
-- Full reference coverage retained: 364 species, 127 additional normal form profiles/aliases, 2,369 encounter reference slots, 242 evolution routes. 505 curated records (430 reviewed, 74 catalog-only, 1 expired); reviewed includes 126 DLC records with conditional gates and 11 zone-floor-only additions. These counts are not proof of exact earliest access.
-- Branch-aware evolution projection checks gender, level, resources, friendship, nature, known moves and documented actions. Unverified trades, location/beauty and special requirements remain conditional. Shared item and cash constraints apply.
-- Save decoder reads 200 side-mission states and 17 DLC work keys. SM120 and SM188 provide initial-access and special-scan evidence; intermediate tier flags and survey-point/donut state not yet mapped. Five-star and special-scan captures are not enabled as current candidates merely on completion of SM188. Independent provisional DLC target calculated once access is detected.
-- 96 battle-form stat entries, 58 Mega Stone gate entries; single planned Mega/Primal transformation, actual stats/types and stone affordability. Missing gates and exact battle modeling prevent certified optimality. Starter safeguard retained pending completion.
-- See DEV11-AUDIT.md and updated ACQUISITION-COVERAGE.tsv / ACQUISITION-ROUTES.tsv. No runtime network or save writes. Android visual acceptance remains untested.
+Extract ZIP contents directly into the destination root, preserving artwork/. index.html, app.mjs, sw.js and all modules belong together. No build step or dependency installation. Serve on localhost or HTTPS; opening index.html directly as a file is unsupported. Keep the previous deployment for rollback. Reload and confirm dev.12 in the header. An older root worker may require a second reload. Cache replacement preserves checklists and remembered folder handles. Deployment was not performed here.
 
-## Test
-`node test-dev11.mjs /path/to/main` (Node 22+), `node test-dev9.mjs /path/to/main`, `node test-acquisition-dev8.mjs /path/to/main`, `node test-parser.mjs /path/to/main ...`. Earlier version-specific tests and audit files are historical. Tests do not write saves.
+## Changes
 
-## Sources and license
-PKHeX (GPL-3.0), FlagsEditorEXPlugin quest keys, Serebii and Playtested encounter references. See NOTICE.txt and LICENSE.txt. Pokémon artwork is attributed to the PokeAPI sprites collection and original rights holders. This fan-made tool is not affiliated with Nintendo, Game Freak or The Pokémon Company.
+- Moves use selected nature, effective attack stats, level, IVs, Hyper Training and EVs. All 25 natures are mapped. Physical/special categories and effective attacking stats are displayed with moves.
+- Physical, special, mixed and bulky EV plans are compared. Current tables retain existing EV investment; separate training targets require actual training. No free EV reset, vitamin or Bottle Cap is assumed. Future targets can project mints and training.
+- Owned mints are finite shared resources, with a current-nature fallback. Unverified merchant timing never grants a free mint. Unknown catch nature is labelled as a neutral estimate.
+- Mega form stats/types and supported held effects feed move rescoring and team diversity. Supported effects include type boosters, Muscle Band, Wise Glasses, Life Orb with a recoil penalty, Pikachu's Light Ball, Eviolite and Assault Vest. Assault Vest excludes status moves. Expert Belt stays conditional on hitting a weakness.
+- All 340 referenced learnset/TM/Plus move IDs have baseline category/type metadata. Curated power overrides remain. Baseline powers and item multipliers are estimates pending complete Z-A calibration; scores are not exact damage/DPS.
+- Future targets are independent of the current wallet, bag and held stones; compatible future TMs with unresolved routes are labelled assumptions. Target family retention and the unique-owned-starter safeguard remain.
+- Fossil purchases and quest shards share budgets with evolution/Mega expenses. Bag and equipped item copies are counted separately. Unknown checkpoints unlock no catches.
+- Named DLC stone reward plans added for SM139 (Raichu X/Y), SM141 (Crabominable) and SM197 (Lucario Z). Corrected gender matching for Mega Meowstic and per-member Dragon Ascent eligibility for Rayquaza. Fairy evolution checks now use full metadata.
+
+## Coverage and limits
+
+364 species, 127 additional normal form profiles/aliases, 2,369 reference encounter slots, 242 evolution rules, 505 curated routes (430 reviewed), 96 transformation profiles, 58 existing stone gates plus four named quest reward entries. Catalog coverage is not proof of earliest access.
+
+Auto detection remains limited to the verified MM5 fingerprint and completed SM120 DLC access. Intermediate DLC tiers, portal/donut/survey conditions, some encounter objectives, mint-shop timing, special action counters and several stone routes remain unresolved. Current five-star/special-scan captures stay disabled. No real DLC save or Android device was available. See DEV12-AUDIT.md.
+
+## Tests
+
+Node 22+, no npm dependencies:
+
+    node test-all.mjs
+    node test-all.mjs "/path/to/private/save/directory"
+    node test-browser-dev12.mjs [optional-path-to-save]
+
+Chrome is required for the separate browser test; set CHROME_PATH if needed. It uses a local server and temporary browser profile outside the package. No fixture is bundled. Historical dev.5–11 scripts retain old count/cache expectations; test-full-dev12.mjs supersedes their full-data checks. TEST-RESULTS.txt records the final session checks.
+
+## Privacy and license
+
+Save bytes are read locally, never uploaded, modified or packaged. Only browser preferences and the directory permission handle persist. Full source, tests, inherited notices and GPL-3.0 license included; see NOTICE.txt. app.js/data.json are inherited legacy files; index.html uses app.mjs. This fan-made tool is not affiliated with Nintendo, Game Freak or The Pokémon Company.
