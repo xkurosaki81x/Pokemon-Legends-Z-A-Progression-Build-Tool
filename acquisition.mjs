@@ -1,3 +1,4 @@
+import {tierRows,tierSource,scanLegendaries,dlcProgress} from './dlc-progress.mjs';
 import {data} from './game-data.mjs';
 import {baseSlots,hyperspaceSlots,referenceSlots,baseDex,dlcDex} from './encounter-reference.mjs';
 import {profileFor} from './form-reference.mjs';
@@ -107,6 +108,21 @@ for(const [id,lv,where] of [[359,75,'DLC · Rogue Mega Absol'],[398,75,'DLC · R
 // Catalogued star examples from the published Hyperspace guide, not earliest-tier proof.
 const starExamples={1:[56,104,971,769,433,509,517,562,767,827,852,821,396,325,931,739,316,41,942,944,439],2:[52,83,951,957,211,252,253,254,255,258,349,174,926,397,935,848,335,590],3:[57,137,952,958,969,615,256,259,358,876,510,538,539,768,828,778,877,622,822,39,927,932,933,42,945,336,122],4:[53,863,105,959,967,970,972,770,352,973,977,978,257,260,518,563,853,900,623,823,40,398,326,740,934,317,169,943,849,866,591],5:[479,996,997,998,380,381,638,639,640,647,648]};
 export const hyperspaceTierExamples=Object.entries(starExamples).flatMap(([tier,ids])=>ids.map(species=>({species,tier:+tier,status:'catalog-only',source:'https://www.nintendolife.com/guides/pokemon-legends-z-a-mega-dimension-hyperspace-pokedex-all-dlc-exclusive-pokemon',condition:+tier===5?'Post-Rayquaza special scan; SM Special Scanning and 25000 survey points':'A documented tier; exact type pool, form and story unlock not inferred'})));
+// Fill missing ordinary zone species/form ranges with reference-backed zone access.
+// Rare/puzzle/static entries are kept as conditional, not guaranteed. Reference-only Alpha slots
+// never masquerade as fixed spawns; known fixed rows remain the preferred guaranteed route.
+const groupedSlots=new Map();for(const r of baseSlots){if(!r.zone||r.alpha||r.zone===20&&r.species===661)continue;const k=[r.zone,r.species,r.form].join(':');const a=groupedSlots.get(k);if(a){a.lo=Math.min(a.lo,r.lo);a.hi=Math.max(a.hi,r.hi);}else groupedSlots.set(k,{...r});}
+for(const r of groupedSlots.values()){if(records.some(x=>x.status==='reviewed'&&x.zone===r.zone&&x.species===r.species&&!x.alpha&&(x.form??0)===r.form))continue;if(r.zone===18&&[92,94].includes(r.species))continue;add(r.species,zoneGate[r.zone-1],r.where,r.lo,r.hi,{zone:r.zone,form:r.form,encounterKind:'ordinary',condition:'Zone open; check local spawn/time conditions',minRankCap:zoneRankCap[r.zone-1],source:r.source,gatePrecision:'zone floor only'});}
+// Verified tier examples with reference capture ranges (aggregate ranges are NOT tier-specific).
+for(const t of tierRows){const slots=hyperspaceSlots.filter(x=>x.species===t.species&&x.form===t.form&&!x.alpha);if(!slots.length)continue;add(t.species,43,`Hyperspace ${t.tier}★ wild zone`,Math.min(...slots.map(x=>x.lo)),Math.max(...slots.map(x=>x.hi)),{form:t.form,dlc:true,tier:t.tier,encounterKind:'hyperspace',condition:'Random type-matching portal; appropriate donut required; capture range spans all referenced tiers',source:tierSource,gatePrecision:'documented tier, not exact earliest'});}
+for(const r of records.filter(x=>x.dlc&&scanLegendaries.includes(x.species))){r.status='reviewed';r.mission=43;r.tier=5;r.oneOff=true;r.condition='SM188 completed; random special scan (25,000 survey points); appropriate donut and unclaimed capture';r.requiresCompletedQuest=188;r.encounterKind='special-scan';r.conditional=true;}
+// Known exact side mission IDs; active quest only, to avoid offering previously claimed gifts.
+for(const [id,quest] of [[649,191],[802,192],[808,193],[809,193],[720,196],[721,194],[801,195],[999,122],[233,167]])for(const r of records.filter(x=>x.dlc&&x.species===id)){r.mission=43;r.sideMission=quest;r.status='reviewed';r.oneOff=true;r.condition=`Active SM${quest}; complete capture/reward requirements`;r.conditional=true;}
+add(349,43,'Vert Sector 4 waterway',17,19,{dlc:true,requiresCompletedQuest:160,encounterKind:'ordinary',condition:'Complete SM160; allow time for new spawns',source:'https://bulbapedia.bulbagarden.net/wiki/Mission_(Legends:_Z-A)',gatePrecision:'completed side mission'});
+for(const r of records.filter(x=>x.dlc&&x.sideMission===191)){r.minShards=2160;r.condition+='; four drives cost 540 shards each (conservative full cost)';}for(const r of records.filter(x=>x.dlc&&x.sideMission===195)){r.minShards=999;r.condition+='; 999 Mega Shards';}
+// Late-game reference planning is independent from current eligibility. Only documented DLC captures
+// and ordinary slots appear in the hypothetical endgame pool; actual current routes require save evidence.
+export const dlcFutureRecords=[...new Map(hyperspaceSlots.filter(x=>!x.alpha).map(x=>[x.species+'.'+x.form,{...x,mission:43,status:'future-only',encounterKind:'hyperspace',condition:'Hypothetical DLC endgame portal; precise tier unresolved'}])).values(),...records.filter(x=>x.dlc&&x.lo&&x.encounterKind==='legendary')].map(x=>({...x,mission:43,dlc:true}));
 // The full reference is deliberately separate from reviewed runtime routes.
 // All raw slots are preserved, including multiple ranges and forms, without pretending legality data proves access.
 export {referenceSlots,evolutionRoutes,baseDex,dlcDex};
@@ -115,12 +131,15 @@ for(const r of records){if(r.status==='reviewed'&&!data.has(r.species)){r.status
 export function availableRecords(ctx,save,{future=false,development=false}={}){
  const owned=[...(save?.party??[]),...(save?.boxes??[])];
  return records.filter(r=>{
-  if(r.status!=='reviewed'||r.dlc||r.mission==null||ctx.mission<r.mission||(r.lo>ctx.cap&&!(development&&r.encounterKind==='fixed-alpha'))||(!future&&r.futureOnly)||(!future&&r.minRankCap&&ctx.cap<r.minRankCap))return false;
+  if(r.status!=='reviewed'||r.mission==null||ctx.mission<r.mission||(r.lo>ctx.cap&&!(development&&r.encounterKind==='fixed-alpha'))||(!future&&r.futureOnly)||(!future&&r.minRankCap&&ctx.cap<r.minRankCap))return false;
+  if((r.encounterKind==='special-scan'||r.encounterKind==='hyperspace'&&r.tier===5)&&!future)return false;
+  if(r.dlc){const d=ctx.dlc??dlcProgress(save);if(!future&&(!d.started||r.tier&&r.tier>d.tier))return false;if(future&&ctx.mission!==43)return false;if(!future&&r.conditional&&r.sideMission&&!(save?.sideQuests?.[r.sideMission]>0&&save.sideQuests[r.sideMission]<255))return false;}
   if(r.alpha&&!ctx.alpha&&r.sideMission!==1)return false;
   if(r.requiresTM&&!future&&!save?.inventory?.some(i=>i.tm===r.requiresTM&&i.count>0))return false;
   if(r.oneOff&&owned.some(m=>m.species===r.species&&(!r.alpha||m.alpha)))return false;
   if(r.sideMission&&!future){const v=save?.sideQuests?.[r.sideMission];if(!Number.isInteger(v)||v<0||v>=255)return false;}
   if(r.requiresCompletedQuest&&!future&&save?.sideQuests?.[r.requiresCompletedQuest]!==255)return false;
+  if(r.minShards&&!future&&(save?.inventory??[]).filter(x=>x.id===2618).reduce((n,x)=>n+x.count,0)<r.minShards)return false;
   if(r.minMoney&&!future&&(!Number.isFinite(save?.money)||save.money<r.minMoney))return false;
   if(r.tradeFor&&!future&&!owned.some(m=>m.species===r.tradeFor&&!m.egg))return false;
   return true;

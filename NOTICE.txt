@@ -19,3 +19,5 @@ Dev.5: game-data.mjs contains a selected base-form subset of PKHeX personal_za a
 Dev.6: expanded PKHeX base-form reference subset, acquisition.mjs (individual source URLs and verification status), Serebii Wild Zones and guaranteed Alpha pages, RotomLabs location and species pages. Retain source attribution. City access, ordinary spawn levels and item/evolution requirements remain incomplete.
 
 Dev.10: 364 base-form profiles, 127 form profiles/aliases, both wild encounter reference tables, and 242 evolution rows derived from PKHeX GPL-3.0. See DEV10-AUDIT.md for source paths, verified encounter blob hashes and attribution. Source modules and full license included. Reference data does not establish current eligibility.
+
+Dev.11: Mega/Primal stat data from PKHeX personal_za, evolution rule interpretation from evos_za.pkl and EvolutionType.cs, gender/friendship/formArgument from PA9.cs; DLC work identifiers from FlagsEditorEXPlugin. See DEV11-AUDIT.md for source references and verification limitations. All source modules included under existing license.
