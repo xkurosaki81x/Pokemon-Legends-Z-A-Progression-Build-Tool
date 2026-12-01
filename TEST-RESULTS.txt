@@ -1,12 +1,8 @@
-v1.1.0-dev.6 — acquisition and optimization preview
-Automated checks: Node 22.16.0
-15 original backup save files read and validated; deliberate corruption rejected for each. No game save files written or modified.
-221 reference base-form profiles; 160 TM mapping entries; 340 mastery index entries; every enabled encounter has a profile.
-334 acquisition records: 207 enabled, 126 catalog-only, 1 expired.
-Mission 5 and rank mapping regression; synthetic mandatory-family retention even against high-scoring temporary candidates; non-obedient owned target retention; Alpha unlock and cap gating; Ralts and Riolu candidate tests; actual six-member team checks.
-Latest Mission 5 save: 26 owned, 75 evaluated records, 0 owned without reviewed profiles.
-Owned: Roselia (protected), Heracross, Floette, Gyarados, Croconaw, Litleo.
-Obtainable: Kirlia (protected), Roselia (protected), Lucario, Gyarados, Heracross, Diggersby.
-Provisional finale target: Tyranitar, Salamence, Gardevoir, Roserade, Garchomp, Clawitzer.
-The target is an incomplete-data heuristic result, not a certified optimal team. Do not interpret omissions as permanent replacement instructions.
-Module syntax and offline precache file presence checks passed. Actual graphical browser, Android, deployment, worker migration and live directory access are not tested in this release; no GitHub writes.
+Dev.10 automated validation (actual supplied local save; no private bytes in package)
+PASS - full profiles, forms/slots, evolution coverage, source conflict quarantine and progression gates
+PASS - full optimizer at 15 hypothetical checkpoints: all returned 6 owned and 6 obtainable, unique families, <=4 distinct moves per Pokémon; actual mission unknown
+PASS - dev.9 regression: fixed Alpha, obedience, held items, move diversification
+PASS - dev.8 acquisition regression
+PASS - parser 16 supplied snapshots including latest; rejects deliberately corrupted copies
+PASS - JavaScript syntax checks and service-worker asset existence
+NOT TESTED - real Android/Chrome/PWA rendering and deployment/cache upgrade

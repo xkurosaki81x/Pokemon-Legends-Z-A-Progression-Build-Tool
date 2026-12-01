@@ -1,4 +1,7 @@
 import {data} from './game-data.mjs';
+import {baseSlots,hyperspaceSlots,referenceSlots,baseDex,dlcDex} from './encounter-reference.mjs';
+import {profileFor} from './form-reference.mjs';
+import {evolutionRoutes} from './evolution-reference.mjs';
 // Dev.8: audit of encounter locations, capture levels and progression constraints.
 // National Dex IDs. Sources are recorded per route. Conditional routes are not
 // treated as guaranteed encounters. No DLC objective is inferred from MM43 alone.
@@ -41,8 +44,8 @@ city(280,6,'Vert Sector 4 · courtyard behind Café Classe',20,22,'Rare Alpha; n
 city(447,5,'Magenta Sector 9 · blue rooftop, northeast ladder',17,19,'Sunny daytime; ladder access during free exploration','https://gamerpillar.com/where-to-find-riolu-in-pokemon-legends-z-a/');
 city(447,17,'Rouge Sector 4 · Passage Ombrage rooftop',15,18,'Sunny daytime; documented Roto-Glide route after MM16','https://raiderking.com/pokemon-legends-z-a-riolu-locations/');
 city(447,17,'Rouge Sector 4 · Passage Ombrage rooftop',25,28,'Sunny daytime; rare Alpha; Roto-Glide','https://rotomlabs.net/dex/legends-z-a/riolu',{alpha:true,encounterKind:'random-alpha'});
-city(147,5,'Bleu Sector 9 · rooftop',20,23,'Free city exploration; rare encounter','https://www.gamespot.com/gallery/best-pokemon-to-catch-early-in-pokemon-legends-z-a-and-where-to-find-them/2900-7138/');
-city(147,6,'Bleu Sector 9 · rooftop',36,38,'Rare Alpha; random spawns after MM5','https://rotomlabs.net/dex/legends-z-a/dratini',{alpha:true,encounterKind:'random-alpha'});
+city(147,5,'Bleu Sector 9 · rooftop',28,29,'Free city exploration; rare encounter','https://rotomlabs.net/dex/legends-z-a/dratini');
+city(147,6,'Bleu Sector 9 · rooftop',38,39,'Rare Alpha; random spawns after MM5','https://rotomlabs.net/dex/legends-z-a/dratini',{alpha:true,encounterKind:'random-alpha'});
 city(246,5,'Vert Sector 2 · rooftop',20,22,'Daytime; ladder and precise roll across boxes; no Roto-Glide needed on documented route','https://rotomlabs.net/dex/legends-z-a/larvitar',{routeSource:'https://allthings.how/find-larvitar-and-evolve-it-to-tyranitar-in-pokemon-legends-z-a/'});
 city(246,6,'Vert Sector 2 · rooftop',30,32,'Daytime; rare Alpha; rooftop access','https://rotomlabs.net/dex/legends-z-a/larvitar',{alpha:true,encounterKind:'random-alpha'});
 city(133,5,'Vert Sector 9 · courtyard',14,16,'After Emma introduces side missions; Rock Smash; sunny weather','https://www.nintendolife.com/guides/pokemon-legends-z-a-where-to-catch-eevee',{requiresTM:4});
@@ -62,7 +65,7 @@ for(const id of [1,4,7])gift(id,9,22,'SM022 · choose ONE Kanto starter',5,'Afte
 gift(447,11,24,'SM024 · trade Abra',25,'After rival battle in MM10; trade Abra',{tradeFor:63,source:'https://www.serebii.net/legendsz-a/sidemissions/anabraplaymate.shtml'});
 // Fossil purchases and restoration repeatable after the introductory quest.
 for(const [id,item,cost] of [[142,'Old Amber',50000],[696,'Jaw Fossil',20000],[698,'Sail Fossil',20000]])add(id,11,`Research Lab · restore ${item}`,20,20,{encounterKind:'fossil',requiresCompletedQuest:27,minMoney:cost,condition:`After SM027; ${item} ₽${cost.toLocaleString('en-US')} (first Jaw/Sail choice free during quest)`,source:'https://www.serebii.net/legendsz-a/sidemissions/restoredfromafossil.shtml'});
-add(359,11,'Story · Absol gift after rogue Mega encounter',30,30,{status:'catalog-only',condition:'Confirm exact claim/objective flag before offering',source:'https://www.serebii.net/legendsz-a/giftpokemon.shtml'});
+add(359,9,'Story · Absol gift after rogue Mega encounter',30,30,{status:'catalog-only',condition:'Confirm exact claim/objective flag before offering',source:'https://www.serebii.net/legendsz-a/giftpokemon.shtml'});
 for(const [id,form,m,sm,lv,where] of [[79,'Galarian',15,39,30,'SM039 · Galarian Slowpoke'],[618,'Galarian',null,72,38,'SM072 · Galarian Stunfisk'],[26,'Alolan',39,108,64,'SM108 · Alolan Raichu']])add(id,m,where,lv,lv,{formName:form,sideMission:sm,status:'catalog-only',oneOff:true,condition:'Regional form-specific profile/quest gate pending',source:'https://www.serebii.net/legendsz-a/ingametrades.shtml'});
 add(94,20,'MM20 · Rust Syndicate story encounter',null,null,{status:'catalog-only',condition:'Capture objective and level pending',source:'https://www.thonky.com/pokemon-legends-z-a/list-of-pokemon-locations'});
 add(280,null,'Mystery Gift Ralts with Gardevoirite',null,null,{status:'expired',condition:'Distribution ended 2026-02-28; already owned still eligible',source:'https://www.serebii.net/legendsz-a/internetevents.shtml'});
@@ -71,6 +74,43 @@ for(const [id,m,lv,where] of [[716,40,75,'Wild Zone 11 · MM40 Xerneas'],[717,41
 // expansion ownership, survey progress, special scan availability, or unclaimed reward.
 const dlcSource='https://www.serebii.net/legendsz-a/legendary.shtml';
 for(const [id,lv,where,dlcMission] of [[485,80,'Heatran · Hyperspace survey 5','Survey 5'],[491,85,'Darkrai · Hyperspace survey 6','Survey 6'],[383,80,'Groudon · Hyperspace Mission 13','HM13'],[382,80,'Kyogre · Hyperspace Mission 14','HM14'],[384,85,'Rayquaza · Hyperspace Mission 12, after Groudon and Kyogre','HM12 after HM13+14'],[808,70,'Meltan · SM193','SM193'],[809,80,'Melmetal · SM193','SM193'],[801,80,'Magearna · 999 Mega Shards','Post-Rayquaza'],[720,80,'Hoopa','Post-Rayquaza'],[721,80,'Volcanion','Post-Rayquaza'],[649,60,'Genesect','Post-Rayquaza'],[802,80,'Marshadow','Post-Rayquaza'],[807,85,'Zeraora','Post-Rayquaza'],[380,60,'Latias · special scan','Post-Rayquaza'],[381,60,'Latios · special scan','Post-Rayquaza'],[638,60,'Cobalion · special scan','Post-Rayquaza'],[639,60,'Terrakion · special scan','Post-Rayquaza'],[640,60,'Virizion · special scan','Post-Rayquaza'],[647,60,'Keldeo · special scan','Post-Rayquaza'],[648,60,'Meloetta · special scan','Post-Rayquaza']])add(id,null,where,lv,lv,{status:'catalog-only',dlc:true,dlcMission,encounterKind:'legendary',condition:'Mega Dimension entitlement and exact quest/scan/claim gate not decoded; not a current recommendation',source:dlcSource});
+// Dev.10 — source-level cross-check of all previously curated zone routes.
+// Keep disputed records for audit, never offer them as a confirmed encounter.
+for(const r of records.filter(r=>r.zone)){
+ const matches=baseSlots.filter(x=>x.zone===r.zone&&x.species===r.species&&x.alpha===r.alpha);
+ if(!matches.some(x=>x.lo<=r.hi&&x.hi>=r.lo)){r.status='catalog-only';r.reason='Prior guide row conflicts with PKHeX encounter slots';}
+ // Preserve the narrower fixed-Alpha range: a reference range can combine random and fixed spawns.
+ if(r.status==='reviewed'&&!r.alpha){const low=Math.min(...matches.map(x=>x.lo)),high=Math.max(...matches.map(x=>x.hi));r.lo=low;r.hi=high;}
+}
+// Explicitly researched additional routes; conservative entry after the relevant story unlock.
+city(568,5,'Bleu Sector 3 · street / alley',12,14,'Free exploration; walking encounter','https://rotomlabs.net/dex/legends-z-a/trubbish');
+for(const [id,lo,hi,where] of [[147,28,29,'Rouge Sector 8 · rooftop'],[148,31,32,'Rouge Sector 8 · rooftop'],[148,31,33,'Bleu Sector 9 · rooftop']])
+ city(id,17,where,lo,hi,'Conservative access after Roto-Glide; rare spawn','https://rotomlabs.net/dex/legends-z-a/'+(id===147?'dratini':'dragonair'));
+for(const [locationId,mission,source,condition] of [[235,20,'https://bulbapedia.bulbagarden.net/wiki/The_Sewers','After MM19; enter via Bleu Sector 1 sewer gate or Magenta Street entrance'],[234,36,'https://bulbapedia.bulbagarden.net/wiki/Lysandre_Labs','After MM35; Lysandre Labs accessible']]){
+ const bySpecies=new Map();for(const x of baseSlots.filter(x=>x.locationId===locationId&&!x.alpha&&!x.form)){const y=bySpecies.get(x.species);if(y){y.lo=Math.min(y.lo,x.lo);y.hi=Math.max(y.hi,x.hi);}else bySpecies.set(x.species,{...x});}
+ for(const x of bySpecies.values())city(x.species,mission,x.where,x.lo,x.hi,condition,source,{locationId});
+}
+// Additional gifts, static captures, trades and event routes. Unverified one-time flags remain catalog-only.
+const special=(id,lv,where,opts={})=>add(id,opts.mission??null,where,lv,lv,{status:'catalog-only',oneOff:true,encounterKind:'gift',condition:'Exact one-time claim or DLC unlock not decoded',source:'https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_Legends%3A_Z-A',...opts});
+for(const id of [152,158,498])special(id,5,'MM1 · starter choice (one only)',{mission:1,exclusive:'starter'});
+special(665,9,'SM021 · Marine-pattern Spewpa gift',{mission:8,sideMission:21,form:8});
+special(448,50,'Hotel Z · Korrina’s Lucario, after credits',{mission:38});
+special(670,72,'Hotel Z · Eternal Flower Floette, after 15 Infinite Royale reward matches',{mission:39,form:5});
+special(707,40,'MM19 · story Klefki, sewers',{mission:19,encounterKind:'static'});
+special(719,70,'EX1 · Shine Bright like a Gemstone; event-unlocked',{mission:39,encounterKind:'legendary'});
+special(150,70,'EX2 · Project M; event-unlocked',{mission:39,encounterKind:'legendary'});
+special(233,50,'DLC SM167 · Porygon trade; held Upgrade',{dlc:true,sideMission:167,tradeFor:137,encounterKind:'trade',source:'https://www.serebii.net/legendsz-a/ingametrades.shtml'});
+special(999,5,'DLC SM122 · Gimmighoul gift',{dlc:true,sideMission:122});
+for(const [id,label] of [[142,'Old Amber'],[696,'Jaw Fossil'],[698,'Sail Fossil']])special(id,35,`Research Lab · rare Alpha from ${label}`,{mission:11,oneOff:false,alpha:true,encounterKind:'random-alpha',condition:'Rare restoration result; not guaranteed',source:'https://www.serebii.net/legendsz-a/giftpokemon.shtml'});
+for(const [id,lv,where] of [[13,45,'Alpha Weedle quest'],[505,50,'Alpha Watchog quest'],[569,50,'Garbodor quest'],[587,53,'Emolga quest'],[660,28,'Diggersby quest'],[303,52,'Mawile quest'],[92,40,'Old Building · story Gastly'],[94,42,'Old Building · story Gengar'],[703,66,'EX1 · Carbink']])special(id,lv,where,{encounterKind:'static',alpha:[13,505].includes(id),source:'https://github.com/kwsch/PKHeX/blob/master/PKHeX.Core/Legality/Encounters/Data/Gen9/Encounters9a.cs'});
+for(const [id,lv,where] of [[359,75,'DLC · Rogue Mega Absol'],[398,75,'DLC · Rogue Mega Staraptor'],[678,75,'DLC · Rogue Mega Meowstic'],[978,75,'DLC · Rogue Mega Tatsugiri'],[551,38,'DLC · Sandile quest'],[552,50,'DLC · Krokorok quest'],[769,40,'DLC · Sandygast quest'],[827,15,'DLC · Nickit quest'],[932,40,'DLC · Nacli quest']])special(id,lv,where,{dlc:true,encounterKind:'static',source:'https://github.com/kwsch/PKHeX/blob/master/PKHeX.Core/Legality/Encounters/Data/Gen9/Encounters9a.cs'});
+// Catalogued star examples from the published Hyperspace guide, not earliest-tier proof.
+const starExamples={1:[56,104,971,769,433,509,517,562,767,827,852,821,396,325,931,739,316,41,942,944,439],2:[52,83,951,957,211,252,253,254,255,258,349,174,926,397,935,848,335,590],3:[57,137,952,958,969,615,256,259,358,876,510,538,539,768,828,778,877,622,822,39,927,932,933,42,945,336,122],4:[53,863,105,959,967,970,972,770,352,973,977,978,257,260,518,563,853,900,623,823,40,398,326,740,934,317,169,943,849,866,591],5:[479,996,997,998,380,381,638,639,640,647,648]};
+export const hyperspaceTierExamples=Object.entries(starExamples).flatMap(([tier,ids])=>ids.map(species=>({species,tier:+tier,status:'catalog-only',source:'https://www.nintendolife.com/guides/pokemon-legends-z-a-mega-dimension-hyperspace-pokedex-all-dlc-exclusive-pokemon',condition:+tier===5?'Post-Rayquaza special scan; SM Special Scanning and 25000 survey points':'A documented tier; exact type pool, form and story unlock not inferred'})));
+// The full reference is deliberately separate from reviewed runtime routes.
+// All raw slots are preserved, including multiple ranges and forms, without pretending legality data proves access.
+export {referenceSlots,evolutionRoutes,baseDex,dlcDex};
+export const acquisitionCatalog=[...records,...referenceSlots];
 for(const r of records){if(r.status==='reviewed'&&!data.has(r.species)){r.status='catalog-only';r.reason='Species profile not yet bundled';}}
 export function availableRecords(ctx,save,{future=false,development=false}={}){
  const owned=[...(save?.party??[]),...(save?.boxes??[])];
