@@ -1,61 +1,88 @@
 import {data} from './game-data.mjs';
-// Acquisition audit, 2026-12-01. National dex IDs. Zone rosters & mission gates:
-// https://www.serebii.net/legendsz-a/wildzones.shtml
-// Ordinary and Alpha ranges: https://rotomlabs.net/locations/legends-z-a/wild-zone-N
-// Guaranteed Alpha: https://www.serebii.net/legendsz-a/alphapokemon.shtml
-// Roster inclusion is not proof of a particular spawn level or objective gate.
-// format id:low:high, or id alone when level/access details still need verification.
+// Dev.8: audit of encounter locations, capture levels and progression constraints.
+// National Dex IDs. Sources are recorded per route. Conditional routes are not
+// treated as guaranteed encounters. No DLC objective is inferred from MM43 alone.
 const ordinary=[
-'659:3:4 661:3:4 179:3:5 16:3:5 664:3:4 13:3:4 172:4:5',
-'406:5:6 129:5:7 504:5:7 688:5:8 120:5:7 14:7:8',
-'25:6:8 661 667:6:8 669:5:7 672:6:8 674:7:8 677:7:8',
-'23:8:10 92:9:10 167:7:8 504:8:9 665:9:10 679:10:11',
+'13:3:4 16:3:5 172:4:5 179:3:5 659:3:4 661:3:4 664:3:4',
+'14:7:8 120:5:7:n 129:5:7 406:5:6 504:5:7 688:5:8',
+'25:6:8 667:6:8 669:5:7 672:6:8 674:7:8 677:7:8',
+'23:8:10:d 92:9:10 167:7:8 504:8:9:n 665:9:10:d 679:10:11:n',
 '16:11:13 17:18:20 63:12:14 69:11:13 309:16:19 504:11:13 543:14:15 659:11:13 661:11:13 662:18:20 688:13:14',
-'129:17:20 180:19:20 228:17:18 307:19:20 333:17:19 427:17:18 688:19:20',
-'14:19:20 92 315:20:22 353:20:22 449:20:22 531:20:22 582:19:21 662 670:20:22',
-'66:24:24 322:23:23 323 443:24:24 529:23:23 551:23:23 552:29:29',
-'64:28:30 302:28:30 303:27:29 662:27:30 677:27:29 678 703:28:30 310',
-'79:30:32 120:31:33 318:30:31 602:31:32 69:29:31 319 505:30:32 24:31:33',
-'79:30:31 80 130:31:32 618:31:32 676:30:32 686:31:33 692:30:31 693',
-'225:32:32 361:32:32 459:32:32 460 582:35:35 673:32:32 712:32:32 713 66:32:32 67:34:34',
-'123:37:39 127:36:38 214:36:38 708:36:37 709 70:36:37 666:36:37',
-'95:37:39 304:28:30 305:38:39 529:28:30 530:38:39 587:36:37 694:37:38',
-'15:41:41 246:40:40 544:40:40 545:42:42 93:40:40 710:42:42 711 353:40:40 354 709:40:41 714',
-'180:40:41 181 308:40:42 671:42:43 121:41:43 689:41:43 656:20:25 870:41:42',
-'650:20:25 660:44:46 668:44:47 303 227:45:46 608:45:46 707:44:46',
-'333:44:45 334:46:47 371:44:45 373 428 653:20:25 714:44:45 715:48:49',
-'35:48:50 115:50:51 133:48:49 173:49:50 531:50:51 676:48:51 780:49:51',
+'129:17:20 180:19:20 228:17:18 307:19:20:d 333:17:19 427:17:18 688:19:20',
+'14:19:20 92:19:21:n 315:20:22 353:20:22:n 449:20:22:d 531:20:22 582:19:21 670:20:22',
+'66:24:26 322:23:24 443:24:25 529:23:25 551:23:24 552:29:30',
+'703:28:30 677:27:29 662:27:30 64:28:30 302:28:30 303:27:29',
+'79:30:32 24:31:33 505:30:32 69:29:31 318:30:31 319:30:32 120:31:33 602:31:32',
+'130:31:32 692:30:31 676:30:32 686:31:33 79:30:31 618:31:32',
+'225:32:35 66:32:33 459:32:33 712:32:33 582:35:35 673:32:34 361:32:34 67:34:35 713:34:35',
+'708:36:37:n 666:36:37:d 214:36:38 127:36:38 70:36:37:d 123:37:39:n',
+'694:37:38:d 529:28:37 95:37:39 304:28:37 305:38:39 530:38:39 587:36:37',
+'15:41:42:d 93:40:41:n 246:40:43 353:40:41:n 544:40:41:d 545:42:43:d 710:42:43',
+'870:41:42 180:40:41 121:41:43:n 689:41:43:n 308:40:42:d 671:42:43:d 656:20:25',
+'707:44:46:d 608:45:46:n 227:45:46 663:45:46 668:44:47:f 660:44:46 650:20:25',
+'714:44:45:n 653:20:25 371:44:45 334:46:47 715:48:49:n 333:44:45',
+'133:48:49 676:48:51 780:49:51:d 115:50:51 531:50:51 35:48:50:n 173:49:50:n',
 '306:54:55 560:54:56 569:53:55 1:53:54 152:54:55 407:53:54 282:53:54 4:53:54 498:54:55 450:54:55 448:54:55 7:53:54 158:54:55 687:54:55 691:53:54'];
-export const zoneGate=[3,5,5,5,5,5,10,10,10,10,15,15,15,20,20,25,25,30,30,39];
-export const records=[];
-function add(species,mission,where,lo,hi,opts={}){records.push({species,mission,where,lo:lo??null,hi:hi??null,status:lo?'reviewed':'catalog-only',...opts})}
-ordinary.forEach((s,i)=>s.split(' ').forEach(v=>{const [id,lo,hi]=v.split(':').map(Number);add(id,zoneGate[i],`Wild Zone ${i+1}`,lo,hi,{zone:i+1,source:[4,5,19].includes(i)?`https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_${i+1}`:`https://rotomlabs.net/locations/legends-z-a/wild-zone-${i+1}`,status:lo?'reviewed':'catalog-only',lowerBound:!!lo&&lo===hi,...(id===679?{condition:'Night'}:{})})}));
-// Guaranteed Alpha rows; never synthesize a random Alpha as a guaranteed spawn.
+export const zoneGate=[3,5,5,5,5,5,10,10,10,10,14,14,14,19,19,24,24,30,30,39];
+const zoneRankCap=[0,0,0,0,0,0,60,60,60,60,65,65,65,70,70,75,75,80,80,100];
+const zoneRankName={60:"F",65:"E",70:"D",75:"C",80:"B",100:"A"};
 const alpha=[
-'16:24:26:369','129:30:32:56 120:30:32','661:30:31 667:23:24','167:20:21','69:24:25 544:27:28','25:40:42 229:32:33 688:32:34','662:32:33','323:39:40 552:37:38','678:41:42 310:40:41','319:41:43 505:41:43 24:50:52','80:42:44 693:42:44','460:43:45 713:54:56','709:47:48 70:46:47','530:48:49','15:51:52 711:52:53 354:52:53','181:52:53','668:56:57 303:56:57','373:61:62 428:55:56','35:58:60 676:58:61','26:63:64 36:63:64 65:64:65 68:64:65 71:63:64 94:63:64 115:64:65 121:63:64 127:63:64 130:64:65 134:63:64 135:63:64 136:63:64 149:64:65 168:63:64 214:63:64 225:63:64 227:63:64 248:64:65 282:64:65 302:63:64 306:64:65 308:63:64 334:64:65 359:64:65 376:63:64 407:63:64 445:64:65 448:64:65 450:63:64 470:63:64 471:63:64 475:64:65 478:63:64 512:63:64 514:63:64 516:63:64 545:63:64 553:63:64 560:63:64 569:64:65 584:63:64 604:64:65 609:64:65 618:63:64 660:63:64 663:63:64 666:63:64 671:64:65 673:63:64 675:64:65 676:63:64 681:64:65 687:64:65 689:64:65 691:64:65 695:64:65 700:63:64 701:63:64 702:63:64 703:63:64 706:64:65 707:63:64 711:63:64 715:63:64 780:64:65 870:64:65'];
-alpha.forEach((s,i)=>s.split(' ').forEach(v=>{const [id,lo,hi,special]=v.split(':').map(Number);add(id,Math.max(5,zoneGate[i]),`Wild Zone ${i+1}`,lo,hi,{zone:i+1,alpha:true,special,condition:i===19?'Randomized central Alpha pool; reset spawns to find species':'Guaranteed Alpha after SM001',encounterKind:i===19?'random-alpha-pool':'fixed-alpha',source:'https://www.serebii.net/legendsz-a/alphapokemon.shtml'})}));
-// These individual city routes have independent early-game documentation. Mission 5
-// is a conservative entry point; free exploration during the mission is required.
-const citySource='https://www.siliconera.com/where-to-find-ralts-in-pokemon-legends-z-a/';
-add(280,5,'Vert Sector 4 · courtyard behind Café Classe',10,12,{condition:'Free city exploration',source:citySource});
-add(280,5,'Vert Sector 4 · courtyard behind Café Classe',20,22,{alpha:true,encounterKind:'random-alpha',condition:'Rare Alpha; not a guaranteed spawn',source:'https://rotomlabs.net/dex/legends-z-a/ralts'});
-add(447,5,'Magenta Sector 9 · blue rooftop, northeast ladder',17,19,{condition:'Sunny daytime; ladder access during free exploration',source:'https://rotomlabs.net/locations/legends-z-a/magenta-district?pokemon=ralts',routeSource:'https://gamerpillar.com/where-to-find-riolu-in-pokemon-legends-z-a/'});
-add(447,17,'Rouge Sector 4 · Passage Ombrage rooftop',15,18,{condition:'Sunny daytime; documented Roto-Glide route after MM16',source:'https://raiderking.com/pokemon-legends-z-a-riolu-locations/'});
-add(447,17,'Rouge Sector 4 · Passage Ombrage rooftop',25,28,{alpha:true,encounterKind:'random-alpha',condition:'Sunny daytime; rare Alpha, not guaranteed; Roto-Glide',source:'https://rotomlabs.net/dex/legends-z-a/riolu'});
-add(147,5,'Bleu Sector 9 · rooftop',20,23,{condition:'Free city exploration; rare encounter',source:'https://www.gamespot.com/gallery/best-pokemon-to-catch-early-in-pokemon-legends-z-a-and-where-to-find-them/2900-7138/'});
-add(133,5,'Vert Sector 9 · courtyard',14,16,{condition:'After Emma introduces side missions; Rock Smash; sunny weather',source:'https://www.nintendolife.com/guides/pokemon-legends-z-a-where-to-catch-eevee',requiresTM:4});
-// Other district encounters catalogued without assuming earliest access, levels, or traversal.
-for(const [id,where] of [[133,'Vert Sector 9 courtyard / Magenta Sector 9 roof'],[701,'Magenta Sector 1 · rooftop'],[303,'Bleu Sector 8'],[704,'Vert Sector 9 bridge · rain'],[280,'Bleu Sector 7 / Magenta Sector 7 / Rouge Sector 2'],[447,'Bleu Sector 5 / Magenta Sector 9 / Vert Sector 8 rooftops'],[511,'City district encounters'],[513,'City district encounters'],[515,'City district encounters'],[682,'City district encounters'],[684,'City district encounters'],[700,'Evolution of Eevee'],[669,'City rooftop encounter'],[63,'City district encounters'],[353,'City district encounters'],[333,'City district encounters'],[120,'City district encounters']])add(id,null,where,null,null,{source:'https://www.serebii.net/pokearth/lumiosecity/',status:'catalog-only',condition:'Exact mission/traversal gate pending'});
-add(214,5,'SM002 · trade Pikachu for Bois',12,12,{condition:'After Emma assigns side missions; requires spare Pikachu',tradeFor:25,oneOff:true,source:'https://www.serebii.net/legendsz-a/ingametrades.shtml'});
-add(659,5,'SM001 · A Big Ol’ Bunnelby',10,10,{alpha:true,special:414,oneOff:true,condition:'Complete the required Alpha side mission',source:'https://www.serebii.net/legendsz-a/alphapokemon.shtml'});
-add(447,11,'SM024 · trade Abra',25,25,{tradeFor:63,oneOff:true,condition:'After rival battle in MM10; requires Abra',source:'https://www.serebii.net/legendsz-a/sidemissions/anabraplaymate.shtml'});
-for(const id of [1,4,7])add(id,9,'SM022 · choose ONE Kanto starter',5,5,{exclusive:'kanto',oneOff:true,futureOnly:true,condition:'After MM8 promotion; one gift choice; claimed status not decoded',source:'https://advent.serebii.net/legendsz-a/sidemissions/acallfrommable.shtml'});
-add(302,5,'SM003 · Sableye in the Cemetery',10,10,{oneOff:true,futureOnly:true,condition:'Catch during quest encounter; completion not decoded',source:'https://bulbapedia.bulbagarden.net/wiki/Walkthrough%3APok%C3%A9mon_Legends%3A_Z-A/Side_Missions_1-20'});
-for(const id of [511,513,515])add(id,null,'Bleu Sector 6 · northwest rooftop',24,27,{status:'catalog-only',condition:'Alternating elemental monkey encounter; earliest traversal gate pending',source:'https://pokemaps.net/maps/lza/lumiose/bleu-sector-6'});
-for(const [id,lo,hi,where,source] of [[447,16,18,'Bleu Sector 5 rooftop','bleu-district'],[447,15,17,'Vert Sector 8 rooftop','vert-district'],[133,16,18,'Magenta Sector 9','magenta-district'],[303,20,22,'Magenta Sector 9','magenta-district'],[568,13,15,'Magenta Sector 9','magenta-district'],[701,23,35,'Magenta Sector 9','magenta-district']])add(id,null,where,lo,hi,{status:'catalog-only',condition:'Exact earliest objective/access gate pending; range may include alpha',source:'https://rotomlabs.net/locations/legends-z-a/'+source});
-for(const id of [142,696,698])add(id,11,'SM027 · fossil restoration at Research Lab',null,null,{condition:'After MM10 rogue Mega unlock; requires fossil',source:'https://www.serebii.net/legendsz-a/sidemissions/restoredfromafossil.shtml'});
-add(94,20,'MM20 · Rust Syndicate story encounter',null,null,{condition:'Exact objective and capture level pending',source:'https://www.thonky.com/pokemon-legends-z-a/list-of-pokemon-locations'});
+'16:24:26::369','129:30:32:d:56 120:30:32:n','661:30:31 667:23:24','167:20:21','69:24:25 544:27:28','25:40:42 229:32:33 688:32:34','662:32:33','323:39:40 552:37:38','678:41:42 310:40:41','319:41:43 505:41:43 24:50:52','80:42:44 693:42:44','460:43:45 713:54:56','709:47:48:n 70:46:47:d','530:48:49','15:51:52:d 711:52:53 354:52:53:n','181:52:53','668:56:57:m 303:56:57','373:61:62 428:55:56','35:58:60:n 676:58:61:d',
+'26:63:64 36:63:64 65:64:65 68:64:65 71:63:64 94:63:64 115:64:65 121:63:64 127:63:64 130:64:65 134:63:64 135:63:64 136:63:64 149:64:65 168:63:64 214:63:64 225:63:64 227:63:64 248:64:65 282:64:65 302:63:64 306:64:65 308:63:64 334:64:65 359:64:65 376:63:64 407:63:64 445:64:65 448:64:65 450:63:64 470:63:64 471:63:64 475:64:65 478:63:64 512:63:64 514:63:64 516:63:64 545:63:64 553:63:64 560:63:64 569:64:65 584:63:64 604:64:65 609:64:65 618:63:64 660:63:64 663:63:64 666:63:64 671:64:65 673:63:64 675:64:65 676:63:64 681:64:65 687:64:65 689:64:65 691:64:65 695:64:65 700:63:64 701:63:64 702:63:64 703:63:64 706:64:65 707:63:64 711:63:64 715:63:64 780:64:65 870:64:65'];
+export const records=[];
+function add(species,mission,where,lo,hi,opts={}){records.push({species,mission,where,lo:lo??null,hi:hi??null,status:lo?'reviewed':'catalog-only',...opts});}
+const when={d:'Daytime',n:'Nighttime',f:'Female form',m:'Male form'};
+function zoneRows(rows,isAlpha){rows.forEach((s,i)=>s.split(' ').forEach(v=>{const [id,lo,hi,time,special]=v.split(':');const zone=i+1,kind=isAlpha?(zone===20?'random-alpha-pool':'fixed-alpha'):'ordinary';const condition=[isAlpha?(zone===20?'Randomized central Alpha pool; reset spawns to find species':'Fixed Alpha after SM001'):null,when[time],isAlpha&&+id===678?'Day female; night male':null,zoneRankCap[i]?`Rank ${zoneRankName[zoneRankCap[i]]} required`:null].filter(Boolean).join('; ');add(+id,isAlpha?Math.max(5,zoneGate[i]):zoneGate[i],`Wild Zone ${zone}`,+lo,+hi,{zone,alpha:isAlpha,encounterKind:kind,condition,source:`https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_${zone}`,...(special?{special:+special}:{}),...(zoneRankCap[i]?{minRankCap:zoneRankCap[i]}:{})});}));}
+zoneRows(ordinary,false);zoneRows(alpha,true);
+// Repeatable city encounters. Mission 5 is a conservative early-free-exploration floor.
+const city=(id,m,where,lo,hi,condition,source,opts={})=>add(id,m,where,lo,hi,{encounterKind:'ordinary',condition,source,...opts});
+city(280,5,'Vert Sector 4 · courtyard behind Café Classe',10,12,'Free city exploration','https://www.siliconera.com/where-to-find-ralts-in-pokemon-legends-z-a/');
+city(280,6,'Vert Sector 4 · courtyard behind Café Classe',20,22,'Rare Alpha; not guaranteed; random Alphas after MM5','https://rotomlabs.net/dex/legends-z-a/ralts',{alpha:true,encounterKind:'random-alpha'});
+city(447,5,'Magenta Sector 9 · blue rooftop, northeast ladder',17,19,'Sunny daytime; ladder access during free exploration','https://gamerpillar.com/where-to-find-riolu-in-pokemon-legends-z-a/');
+city(447,17,'Rouge Sector 4 · Passage Ombrage rooftop',15,18,'Sunny daytime; documented Roto-Glide route after MM16','https://raiderking.com/pokemon-legends-z-a-riolu-locations/');
+city(447,17,'Rouge Sector 4 · Passage Ombrage rooftop',25,28,'Sunny daytime; rare Alpha; Roto-Glide','https://rotomlabs.net/dex/legends-z-a/riolu',{alpha:true,encounterKind:'random-alpha'});
+city(147,5,'Bleu Sector 9 · rooftop',20,23,'Free city exploration; rare encounter','https://www.gamespot.com/gallery/best-pokemon-to-catch-early-in-pokemon-legends-z-a-and-where-to-find-them/2900-7138/');
+city(147,6,'Bleu Sector 9 · rooftop',36,38,'Rare Alpha; random spawns after MM5','https://rotomlabs.net/dex/legends-z-a/dratini',{alpha:true,encounterKind:'random-alpha'});
+city(246,5,'Vert Sector 2 · rooftop',20,22,'Daytime; ladder and precise roll across boxes; no Roto-Glide needed on documented route','https://rotomlabs.net/dex/legends-z-a/larvitar',{routeSource:'https://allthings.how/find-larvitar-and-evolve-it-to-tyranitar-in-pokemon-legends-z-a/'});
+city(246,6,'Vert Sector 2 · rooftop',30,32,'Daytime; rare Alpha; rooftop access','https://rotomlabs.net/dex/legends-z-a/larvitar',{alpha:true,encounterKind:'random-alpha'});
+city(133,5,'Vert Sector 9 · courtyard',14,16,'After Emma introduces side missions; Rock Smash; sunny weather','https://www.nintendolife.com/guides/pokemon-legends-z-a-where-to-catch-eevee',{requiresTM:4});
+// Unresolved city routes remain visible in the database, not in the candidate engine.
+for(const [id,where,lo,hi,district] of [[133,'Magenta Sector 9',16,18,'magenta'],[701,'Magenta Sector 1 · café rooftop',null,null,'magenta'],[303,'Bleu Sector 8',null,null,'bleu'],[704,'Vert Sector 9 · bridge; rain',null,null,'vert'],[280,'Bleu Sector 7',null,null,'bleu'],[280,'Magenta Sector 7',null,null,'magenta'],[280,'Rouge Sector 2',null,null,'rouge'],[447,'Bleu Sector 5 · rooftop',16,18,'bleu'],[447,'Vert Sector 8 · rooftop',15,17,'vert'],[511,'Bleu Sector 6 · northwest rooftop',24,27,'bleu'],[513,'Bleu Sector 6 · northwest rooftop',24,27,'bleu'],[515,'Bleu Sector 6 · northwest rooftop',24,27,'bleu'],[682,'City district encounters',null,null,null],[684,'City district encounters',null,null,null],[669,'City rooftop encounter',null,null,null],[63,'City district encounters',null,null,null],[353,'City district encounters',null,null,null],[333,'City district encounters',null,null,null],[120,'City district encounters',null,null,null],[303,'Magenta Sector 9',20,22,'magenta'],[568,'Magenta Sector 9',13,15,'magenta'],[701,'Magenta Sector 9',23,35,'magenta']])add(id,null,where,lo,hi,{status:'catalog-only',condition:'Exact earliest objective/traversal or ordinary vs Alpha range pending',source:district?`https://rotomlabs.net/locations/legends-z-a/${district}-district`:'https://www.serebii.net/pokearth/lumiosecity/'});
+// One-time rewards are enabled only if a decoded quest state confirms unclaimed.
+// Keep future target eligibility, but unknown or consumed current claims are not reoffered.
+const gift=(id,m,sm,where,lv,condition,opts={})=>add(id,m,where,lv,lv,{sideMission:sm,oneOff:true,encounterKind:'gift',condition,source:'https://www.serebii.net/legendsz-a/sidemissions.shtml',...opts});
+gift(214,5,2,'SM002 · trade Pikachu for Bois',12,'After Emma introduces side missions; trade spare Pikachu',{tradeFor:25,source:'https://www.serebii.net/legendsz-a/ingametrades.shtml'});
+gift(659,5,1,'SM001 · A Big Ol’ Bunnelby',10,'Quest encounter',{alpha:true,special:414});
+gift(302,5,3,'SM003 · Sableye in the Cemetery',10,'Catch during quest encounter');
+gift(650,6,7,'SM007 · Chespin gift',14,'After MM5; complete side mission');
+gift(653,6,8,'SM008 · Fennekin gift',14,'After MM5; complete side mission');
+gift(656,17,9,'SM009 · Froakie gift',14,'After MM5; documented Roto-Glide route after MM16');
+gift(179,6,17,'SM017 · shiny Mareep',11,'One-time quest encounter; exact opening objective pending',{futureOnly:true});
+for(const id of [1,4,7])gift(id,9,22,'SM022 · choose ONE Kanto starter',5,'After MM8 promotion; register 30 species; one gift choice',{exclusive:'kanto',futureOnly:true,source:'https://advent.serebii.net/legendsz-a/sidemissions/acallfrommable.shtml'});
+gift(447,11,24,'SM024 · trade Abra',25,'After rival battle in MM10; trade Abra',{tradeFor:63,source:'https://www.serebii.net/legendsz-a/sidemissions/anabraplaymate.shtml'});
+// Fossil purchases and restoration repeatable after the introductory quest.
+for(const [id,item,cost] of [[142,'Old Amber',50000],[696,'Jaw Fossil',20000],[698,'Sail Fossil',20000]])add(id,11,`Research Lab · restore ${item}`,20,20,{encounterKind:'fossil',requiresCompletedQuest:27,minMoney:cost,condition:`After SM027; ${item} ₽${cost.toLocaleString('en-US')} (first Jaw/Sail choice free during quest)`,source:'https://www.serebii.net/legendsz-a/sidemissions/restoredfromafossil.shtml'});
+add(359,11,'Story · Absol gift after rogue Mega encounter',30,30,{status:'catalog-only',condition:'Confirm exact claim/objective flag before offering',source:'https://www.serebii.net/legendsz-a/giftpokemon.shtml'});
+for(const [id,form,m,sm,lv,where] of [[79,'Galarian',15,39,30,'SM039 · Galarian Slowpoke'],[618,'Galarian',null,72,38,'SM072 · Galarian Stunfisk'],[26,'Alolan',39,108,64,'SM108 · Alolan Raichu']])add(id,m,where,lv,lv,{formName:form,sideMission:sm,status:'catalog-only',oneOff:true,condition:'Regional form-specific profile/quest gate pending',source:'https://www.serebii.net/legendsz-a/ingametrades.shtml'});
+add(94,20,'MM20 · Rust Syndicate story encounter',null,null,{status:'catalog-only',condition:'Capture objective and level pending',source:'https://www.thonky.com/pokemon-legends-z-a/list-of-pokemon-locations'});
 add(280,null,'Mystery Gift Ralts with Gardevoirite',null,null,{status:'expired',condition:'Distribution ended 2026-02-28; already owned still eligible',source:'https://www.serebii.net/legendsz-a/internetevents.shtml'});
-for(const [id,m] of [[716,40],[717,41],[718,42]])add(id,m,'Postgame legendary mission',null,null,{condition:'Completion of capture objective required',source:'https://www.serebii.net/legendsz-a/legendary.shtml'});
-for(const r of records){if(r.status==='reviewed'&&!data.has(r.species)){r.status='catalog-only';r.reason='Species profile not yet bundled';}if(r.zone===20&&r.alpha)r.source='https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_20';}
-export function availableRecords(ctx,save,{future=false}={}){const owned=[...(save?.party??[]),...(save?.boxes??[])];return records.filter(r=>r.status==='reviewed'&&(!r.futureOnly||future)&&r.mission!=null&&ctx.mission>=r.mission&&r.lo<=ctx.cap&&(!r.alpha||ctx.alpha)&&(!r.requiresTM||future||save?.inventory.some(i=>i.tm===r.requiresTM&&i.count>0))&&(!r.oneOff||!owned.some(m=>m.species===r.species&&(!r.alpha||m.alpha)))&&(!r.tradeFor||future||owned.some(m=>m.species===r.tradeFor)));}
+for(const [id,m,lv,where] of [[716,40,75,'Wild Zone 11 · MM40 Xerneas'],[717,41,75,'Rouge Sector 2 · MM41 Yveltal'],[718,42,84,'Wild Zone 20 · MM42 Zygarde']])add(id,m,where,lv,lv,{status:'catalog-only',oneOff:true,encounterKind:'legendary',condition:'Story capture objective and one-time claim not decoded',source:'https://www.serebii.net/legendsz-a/legendary.shtml'});
+// DLC encounter levels and prerequisites catalogued separately. MM43 is not proof of
+// expansion ownership, survey progress, special scan availability, or unclaimed reward.
+const dlcSource='https://www.serebii.net/legendsz-a/legendary.shtml';
+for(const [id,lv,where,dlcMission] of [[485,80,'Heatran · Hyperspace survey 5','Survey 5'],[491,85,'Darkrai · Hyperspace survey 6','Survey 6'],[383,80,'Groudon · Hyperspace Mission 13','HM13'],[382,80,'Kyogre · Hyperspace Mission 14','HM14'],[384,85,'Rayquaza · Hyperspace Mission 12, after Groudon and Kyogre','HM12 after HM13+14'],[808,70,'Meltan · SM193','SM193'],[809,80,'Melmetal · SM193','SM193'],[801,80,'Magearna · 999 Mega Shards','Post-Rayquaza'],[720,80,'Hoopa','Post-Rayquaza'],[721,80,'Volcanion','Post-Rayquaza'],[649,60,'Genesect','Post-Rayquaza'],[802,80,'Marshadow','Post-Rayquaza'],[807,85,'Zeraora','Post-Rayquaza'],[380,60,'Latias · special scan','Post-Rayquaza'],[381,60,'Latios · special scan','Post-Rayquaza'],[638,60,'Cobalion · special scan','Post-Rayquaza'],[639,60,'Terrakion · special scan','Post-Rayquaza'],[640,60,'Virizion · special scan','Post-Rayquaza'],[647,60,'Keldeo · special scan','Post-Rayquaza'],[648,60,'Meloetta · special scan','Post-Rayquaza']])add(id,null,where,lv,lv,{status:'catalog-only',dlc:true,dlcMission,encounterKind:'legendary',condition:'Mega Dimension entitlement and exact quest/scan/claim gate not decoded; not a current recommendation',source:dlcSource});
+for(const r of records){if(r.status==='reviewed'&&!data.has(r.species)){r.status='catalog-only';r.reason='Species profile not yet bundled';}}
+export function availableRecords(ctx,save,{future=false,development=false}={}){
+ const owned=[...(save?.party??[]),...(save?.boxes??[])];
+ return records.filter(r=>{
+  if(r.status!=='reviewed'||r.dlc||r.mission==null||ctx.mission<r.mission||(r.lo>ctx.cap&&!(development&&r.encounterKind==='fixed-alpha'))||(!future&&r.futureOnly)||(!future&&r.minRankCap&&ctx.cap<r.minRankCap))return false;
+  if(r.alpha&&!ctx.alpha&&r.sideMission!==1)return false;
+  if(r.requiresTM&&!future&&!save?.inventory?.some(i=>i.tm===r.requiresTM&&i.count>0))return false;
+  if(r.oneOff&&owned.some(m=>m.species===r.species&&(!r.alpha||m.alpha)))return false;
+  if(r.sideMission&&!future){const v=save?.sideQuests?.[r.sideMission];if(!Number.isInteger(v)||v<0||v>=255)return false;}
+  if(r.requiresCompletedQuest&&!future&&save?.sideQuests?.[r.requiresCompletedQuest]!==255)return false;
+  if(r.minMoney&&!future&&(!Number.isFinite(save?.money)||save.money<r.minMoney))return false;
+  if(r.tradeFor&&!future&&!owned.some(m=>m.species===r.tradeFor&&!m.egg))return false;
+  return true;
+ });
+}
