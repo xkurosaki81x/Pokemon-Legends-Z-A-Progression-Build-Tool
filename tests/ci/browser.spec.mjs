@@ -35,9 +35,12 @@ test('guide, import, two tables, cache upgrade and offline re-import',async({pag
  await expect.poll(()=>page.evaluate(()=>!!navigator.serviceWorker.controller),{timeout:30000}).toBe(true);
  const keys=await page.evaluate(()=>caches.keys());expect(keys).toContain(cache);expect(keys).not.toContain('za-root-ci-stale');
  const cached=await page.evaluate(async cache=>{const c=await caches.open(cache);return(await c.keys()).map(x=>new URL(x.url).pathname.split('/').at(-1));},cache);
- for(const file of ['index.html','optimizer.mjs','battle-build.mjs','save-parser.mjs','app.mjs','style.css','158.png'])expect(cached).toContain(file);
+ for(const file of ['index.html','optimizer.mjs','battle-build.mjs','save-parser.mjs','acquisition-eligibility.mjs','app.mjs','style.css','158.png'])expect(cached).toContain(file);
  await importFixture(page);
  const tables=page.locator('#phase .build-table');await expect(tables.nth(1)).toContainText('Lucario');await expect(tables.nth(1)).toContainText('Above current obedience limit');
+ // Selecting a mission re-renders and closes the checkpoint details. Reopen through the UI.
+ const controls=page.locator('.checkpoint-controls');
+ if(!(await controls.evaluate(el=>el.open)))await controls.locator('summary').click();
  await page.locator('[data-field=mission]').selectOption('7');
  await expect(page.locator('#phase .build-table')).toHaveCount(2);
  await expect(page.locator('#phase .build-table').nth(1)).toContainText('Pupitar');

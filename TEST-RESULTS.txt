@@ -1,29 +1,9 @@
-Syntax checks: PASS
-
-## Dev.14 baseline policy
-PASS dev.14: stable six across independent checkpoint scenarios; pre-finale TM cutoff; one Mega; gift choice and 30 registrations; Alpha mastery/obedience; ordinary above-cap development; field/traversal gates; nature/cooldown; 364 reference fingerprints; cached files exist.
-
-## Historical dev.15 helper and nature regression
-PASS dev.15: shared temporary exception, stronger upgrade restores family, dominated recapture, disobedient protected family, nature/move coherence and simple UI labels.
-
-## Current dev.16 training and anti-starvation policy
-PASS dev.16: bounded evolution milestones, repeated temporary-score increases cannot starve target, incremental distant milestone, capture obedience, equal-level comparison, locked roster and nature/moves coherence.
-
-## Dev.17 acquisition audit
-PASS dev.17: early city gates, weather, conservative rooftop gates, regional form trade requirements, first fossil exclusivity, completed quest exclusions, fixed Alpha gate, DLC trade/portal separation, profile and catalog coverage.
-
-## Battle builds
-PASS dev.12: 25 natures, rounded effective stats, Hyper Training, owned mint legality, EV preservation and mixed plans; 340 referenced move IDs; Mega/held rescoring; independent targets; unknown checkpoint gate.
-
-## Actual save snapshots
-PASS actual snapshot 1: 51 owned; auto checkpoint unknown; 15 manual checkpoints; corruption rejected; file unchanged.
-PASS: 1 actual snapshots, 15 optimizer runs, 6 party stat vectors matched decoded in-game stats. No real DLC completion claimed.
-
-Browser tests: separate command, node test-browser-dev14.mjs [save]. Historical tests retain old count/cache/policy expectations.
-PASS dev.16: bounded evolution milestones, repeated temporary-score increases cannot starve target, incremental distant milestone, capture obedience, equal-level comparison, locked roster and nature/moves coherence.
-PASS private MM7/X: Alpha Victreebel temporary in owned; owned Lv.21 Larvitar -> Lv.30 Pupitar (9 levels) in obtainable; Tyranitar Lv.55 next.
-Owned IDs: 159, 281, 448, 214, 130, 71; effort IDs: 160, 282, 448, 247, 130, 229
-PASS four simulated temporary-level escalation scenarios (25/40/60/90); stationary Larvitar still receives Lv.30 Pupitar plan.
-PASS: fabricated binary import, corruption rejection, locked finale and two recommendation outputs. No private saves used.
-
-Local Chromium smoke: BLOCKED (not a pass). Browser reports 127.0.0.1 is blocked by organization policy before app load. GitHub browser/mobile/offline validation pending deployment.
+Dev.18 local validation
+PASS syntax checks and public engine suites dev14, dev15, dev16, dev17, dev18, dev12 battle builds.
+PASS synthetic binary save fixture (no private save included).
+PASS dev18: eleven claim-confirmed legendary routes; mission and DLC gates; ownership exclusion; tier overrides; post-Rayquaza floor; repeatable and unique scans.
+PASS actual save snapshot (separate invocation): 51 owned, 15 manual checkpoint simulations, six party stat vectors match; corrupt import rejected and original file unchanged. Automatic checkpoint unknown.
+PASS actual MM7/Rank X: temporary Alpha Victreebel and Lv21 Larvitar -> Lv30 Pupitar, nine levels, next Tyranitar Lv55; four temporary level escalation cases.
+NOTE combined test command timed out during private snapshot tests; those tests completed separately with exit 0. No claim of a completed single combined run.
+PASS structural coverage audit: 545 curated, 482 reviewed, 232/232 base and 364/364 combined including manual confirmations.
+Dev17 GitHub Actions run 46838361895: engine and synthetic PASS; desktop and Android browser projects FAIL on hidden mission selector. Dev18 opens details before selecting mission. Local Chromium not validated in restricted environment. Dev18 GitHub browser/offline run not yet validated at packaging time.

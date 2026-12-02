@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0-dev.17",
+  "version": "1.1.0-dev.18",
   "files": [
     {
       "path": ".github/workflows/validation.yml",
@@ -8,18 +8,18 @@
     },
     {
       "path": "ACQUISITION-COVERAGE.tsv",
-      "bytes": 49116,
-      "sha256": "fb338c775be4fae34cafc4482ad9e889b2d89d5bec6648b13f6637c2c70352e9"
+      "bytes": 51894,
+      "sha256": "814ec1e4fc6d0d2c4ccab07d6da4a7481a88f3cfe722265f06431f0fb1c972b7"
     },
     {
       "path": "ACQUISITION-GAPS.json",
-      "bytes": 631,
-      "sha256": "d6b6f207e62fc51557877a0d774089418272e000575217754a7d03486d3b8ff5"
+      "bytes": 744,
+      "sha256": "2ff3a9b62948aabae0fede1a876474de386901cae5675fa8f5d9401276e556a0"
     },
     {
       "path": "ACQUISITION-ROUTES.tsv",
-      "bytes": 731158,
-      "sha256": "f4a186e782661e09aab6e71be3d333b17a267e194fb30840fe633c1a30c7b979"
+      "bytes": 744409,
+      "sha256": "621025b1da47f8fbcb8a51cc13a26549ff413612e0a6d35dcdcb52daa7907779"
     },
     {
       "path": "CI-SETUP.md",
@@ -67,6 +67,11 @@
       "sha256": "9b9ee43c6246d9380a13bca6d97ef67a309eca89635b14b411e7c3c88aa9bb21"
     },
     {
+      "path": "DEV18-AUDIT.md",
+      "bytes": 2811,
+      "sha256": "96f61b117afdb9ff4a6837cd81f5b830fa7d3af18a68625a53b3683b367bb5c5"
+    },
+    {
       "path": "DEV7-AUDIT.md",
       "bytes": 2077,
       "sha256": "305e6febba3b5b46e0707ebd01654304ec216e22ac74a349aa2d7f13ed7ec802"
@@ -98,23 +103,28 @@
     },
     {
       "path": "README.md",
-      "bytes": 1834,
-      "sha256": "8c0b9d00441c057f56727aec6ee6fd6f20b1dc42093189439b4b38d01be01e79"
+      "bytes": 2060,
+      "sha256": "c8733fcfc308b38d611fe25dade38bcb58748cad6b9c91b8f68680d3dc544603"
     },
     {
       "path": "README.txt",
-      "bytes": 410,
-      "sha256": "afa9a6b37a91e0e39681278452b86cc901d62e93e7f98ae2327760658267628d"
+      "bytes": 432,
+      "sha256": "c5840dfa2f7cdd4efef735ac4dbe7f1922cfe86a5f0ee1ef01ac76a70e6ad673"
     },
     {
       "path": "TEST-RESULTS.txt",
-      "bytes": 2585,
-      "sha256": "7239065be5206dc646f4ef9d51cf89bca17171305e8aa58eb892c569874a59a1"
+      "bytes": 1306,
+      "sha256": "d2619db4fe06271554adc184c2bfca8ccb6f4a17db037ac8f85d44fbc218bdd9"
+    },
+    {
+      "path": "acquisition-eligibility.mjs",
+      "bytes": 2617,
+      "sha256": "229f7503ce6cd71df6f22d8fb6c3c05904889cfae8bd38c20b95d1a85047a44a"
     },
     {
       "path": "acquisition.mjs",
-      "bytes": 31247,
-      "sha256": "343e5e3d841f0a993b133b486644dd640f2778586365d92b4917c4d6d096f8ad"
+      "bytes": 31438,
+      "sha256": "97d33980761f11c05882cefa79ef71d70a3685eb4a8a01fabcda4a30cb15696e"
     },
     {
       "path": "app.js",
@@ -123,8 +133,8 @@
     },
     {
       "path": "app.mjs",
-      "bytes": 25574,
-      "sha256": "5503a8f7400cd4bdbd4b47c7a2b32a1e3099742058b2e70fef14836a932e6115"
+      "bytes": 27310,
+      "sha256": "3e731837e4761d28e31e20f413c55d151d4e90cb52ea89e9bad8c5f12505d431"
     },
     {
       "path": "artwork/158.png",
@@ -233,8 +243,8 @@
     },
     {
       "path": "dlc-progress.mjs",
-      "bytes": 1825,
-      "sha256": "049dec1336c411155ecc92ecef2071df5c94876b176f47e4c38b11093e5cc18d"
+      "bytes": 2151,
+      "sha256": "fe71a27b18dcc028d2e74866dc2614962afb99addd69c82e3f5b507de6efef66"
     },
     {
       "path": "encounter-reference.mjs",
@@ -263,13 +273,13 @@
     },
     {
       "path": "generate-acquisition-audit.mjs",
-      "bytes": 3400,
-      "sha256": "3831e1bc5152062ff4b4249b671e3f237ed974502c13656be083891be7bec947"
+      "bytes": 3697,
+      "sha256": "4c20d025e26287d8f61741c628f1747591aa76dec525eb60e7a485123286f5b7"
     },
     {
       "path": "guide.mjs",
       "bytes": 13020,
-      "sha256": "9e92543657a284e60839b50e860206712524bcab15a185abaceaba454668cb24"
+      "sha256": "6a8e2dce3a37f514dc3dfe5d2919b5dc047d44bdce96efd6f469fa9e68f8111f"
     },
     {
       "path": "held-items.mjs",
@@ -329,7 +339,7 @@
     {
       "path": "package.json",
       "bytes": 279,
-      "sha256": "f670e3b908bdfaba136066b198cbb8e984e490f7b46a859d88483919a098dbfb"
+      "sha256": "21842fcd3799dab8107aeeb77ff1557a92eea32af38b3b278421948ed12dbfd2"
     },
     {
       "path": "save-parser.mjs",
@@ -343,8 +353,8 @@
     },
     {
       "path": "sw.js",
-      "bytes": 1899,
-      "sha256": "9070ec95d2560adc3e878d361352e7504b45eb18a0bdb338829475668ee53ecc"
+      "bytes": 1931,
+      "sha256": "330d74d8e53915c9359152bb9d477de686540525f89396a3018177c83ea82cd4"
     },
     {
       "path": "test-acquisition-dev8.mjs",
@@ -353,8 +363,8 @@
     },
     {
       "path": "test-all.mjs",
-      "bytes": 1362,
-      "sha256": "4750930a7117fa787ecb8d10381d3dcb08d7a01b559d84bacc6a687a9c817709"
+      "bytes": 1417,
+      "sha256": "2f0b9f0cf975ec30f097ed90bd4a3bacc9068f6af29c2a6b338a39c16e87496f"
     },
     {
       "path": "test-browser-dev12.mjs",
@@ -370,6 +380,11 @@
       "path": "test-browser-dev17.mjs",
       "bytes": 5844,
       "sha256": "9deeea533c9dbaafcaf44e13673c899f6803a5be69b8acde4826c4ad60a7047a"
+    },
+    {
+      "path": "test-browser-dev18.mjs",
+      "bytes": 5844,
+      "sha256": "49a304376b081ffb46586187d639f93b4ef0667d536ed3e6621c467f078c3378"
     },
     {
       "path": "test-build-dev12.mjs",
@@ -405,6 +420,11 @@
       "path": "test-dev17.mjs",
       "bytes": 2965,
       "sha256": "6702a76ba4f2121b213e9e24eda8c2433c364a3343505d532659e0be6b2559a2"
+    },
+    {
+      "path": "test-dev18.mjs",
+      "bytes": 2573,
+      "sha256": "31e738387c6c84268a038d631e290aa1ff29116e4db0340504a86183f8faaa75"
     },
     {
       "path": "test-dev5.mjs",
@@ -448,8 +468,8 @@
     },
     {
       "path": "tests/ci/browser.spec.mjs",
-      "bytes": 4212,
-      "sha256": "c34f86d850b4acfb379f22627351f319a844bc8864bde1c5445886a831410916"
+      "bytes": 4476,
+      "sha256": "44400f3d3b1da9ca81f03e232411a4661fb927b5df36b36cd4026b9adffa030e"
     },
     {
       "path": "tests/ci/fixture-check.mjs",
@@ -483,8 +503,8 @@
     },
     {
       "path": "verify-package.mjs",
-      "bytes": 1140,
-      "sha256": "cc1a31189c5f55be302842b0de4d758827d053bdf8c5853df4e58929a948e476"
+      "bytes": 1204,
+      "sha256": "1578a1978d7fddeeab2e767be74c85be78fa014016e58bec1b649fc395117c1b"
     },
     {
       "path": "za-moves.mjs",

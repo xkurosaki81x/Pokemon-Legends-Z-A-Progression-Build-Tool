@@ -1,32 +1,34 @@
 {
   "curated": 545,
-  "reviewed": 471,
+  "reviewed": 482,
   "rawSlots": 2369,
   "evolutionPaths": 242,
   "baseDex": 232,
   "dlcAdditional": 132,
-  "reviewedDirectSpecies": 310,
-  "baseReach": 227,
-  "allReach": 353,
-  "baseGaps": [
-    "Mewtwo",
+  "reviewedDirectSpecies": 321,
+  "baseReach": 232,
+  "allReach": 364,
+  "baseGaps": [],
+  "allGaps": [],
+  "manualConfirmationSpecies": [
     "Xerneas",
     "Yveltal",
     "Zygarde",
-    "Diancie"
-  ],
-  "allGaps": [
-    "Mewtwo",
-    "Xerneas",
-    "Yveltal",
-    "Zygarde",
-    "Diancie",
-    "Kyogre",
-    "Groudon",
-    "Rayquaza",
     "Heatran",
     "Darkrai",
-    "Zeraora"
+    "Groudon",
+    "Kyogre",
+    "Rayquaza",
+    "Zeraora",
+    "Latias",
+    "Latios",
+    "Cobalion",
+    "Terrakion",
+    "Virizion",
+    "Keldeo",
+    "Meloetta",
+    "Diancie",
+    "Mewtwo"
   ],
-  "note": "Species-level graph reachability is not proof of obtainable evolution resources, form compatibility, earliest mission, or current eligibility."
+  "note": "Species-level graph reachability includes manually confirmed one-time routes; it is not proof of exact resources, form compatibility, earliest mission, or automatically decoded eligibility."
 }

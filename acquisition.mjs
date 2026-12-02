@@ -1,3 +1,4 @@
+import {applyEligibility} from './acquisition-eligibility.mjs';
 import {tierRows,tierSource,scanLegendaries,dlcProgress} from './dlc-progress.mjs';
 import {data} from './game-data.mjs';
 import {baseSlots,hyperspaceSlots,referenceSlots,baseDex,dlcDex} from './encounter-reference.mjs';
@@ -156,6 +157,7 @@ promote(r=>r.species===359&&r.where.startsWith('Story'),{oneOff:true,encounterKi
 promote(r=>r.species===670&&r.form===5,{where:'Quasartico Inc. · Eternal Flower Floette',condition:'After 15 Infinite Royale reward matches and rival battle; claim state unknown',source:giftRef});
 for(const [id,zone] of [[208,3],[475,5],[675,9]])add(id,40,`MM40 · Wild Zone ${zone} anomalous Alpha`,70,70,{status:'catalog-only',oneOff:true,alpha:true,encounterKind:'static',condition:'Catch or defeat during MM40; does not respawn; exact claim flag unknown',source:fixedRef});
 
+applyEligibility(records);
 // Late-game reference planning is independent from current eligibility. Only documented DLC captures
 // and ordinary slots appear in the hypothetical endgame pool; actual current routes require save evidence.
 export const dlcFutureRecords=[...new Map(hyperspaceSlots.filter(x=>!x.alpha).map(x=>[x.species+'.'+x.form,{...x,mission:43,status:'future-only',encounterKind:'hyperspace',condition:'Hypothetical DLC endgame portal; precise tier unresolved'}])).values(),...records.filter(x=>x.dlc&&x.lo&&x.encounterKind==='legendary')].map(x=>({...x,mission:43,dlc:true}));
@@ -171,7 +173,8 @@ export function availableRecords(ctx,save,{future=false,development=false}={}){
  const owned=[...(save?.party??[]),...(save?.boxes??[])];
  return records.filter(r=>{
   if(!Number.isInteger(ctx.mission)||ctx.mission<1||r.status!=='reviewed'||r.mission==null||ctx.mission<r.mission||(r.lo>ctx.cap&&!development&&!future)||(!future&&r.futureOnly)||(!future&&r.minRankCap&&ctx.cap<r.minRankCap))return false;
-  if((r.encounterKind==='special-scan'||r.encounterKind==='hyperspace'&&r.tier===5)&&!future)return false;
+  if(!future&&r.requiresConfirmation&&!ctx.confirmedAcquisitions?.includes(r.species))return false;
+  if(!future&&r.requiresCompletedQuest2&&save?.sideQuests?.[r.requiresCompletedQuest2]!==255)return false;
   if(r.dlc){const d=ctx.dlc??dlcProgress(save);if(!future&&(!d.started||r.tier&&r.tier>d.tier))return false;if(future&&ctx.mission!==43)return false;if(!future&&r.conditional&&r.sideMission&&!(save?.sideQuests?.[r.sideMission]>0&&save.sideQuests[r.sideMission]<255))return false;}
   if(r.alpha&&!ctx.alpha&&r.sideMission!==1)return false;
   if(r.requiresTM&&!future&&!save?.inventory?.some(i=>i.tm===r.requiresTM&&i.count>0))return false;
