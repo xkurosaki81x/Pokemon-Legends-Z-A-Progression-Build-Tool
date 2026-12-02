@@ -1,0 +1,10 @@
+import assert from 'node:assert/strict';
+import {syntheticSave} from './synthetic-save.mjs';
+import {parseSave} from '../../save-parser.mjs';
+import {optimize, LOCKED_FINALE} from '../../optimizer.mjs';
+import {context} from '../../checkpoint.mjs';
+const raw=syntheticSave(), s=await parseSave(raw);
+assert.equal(s.party.length,6);assert.equal(s.boxes.length,1);assert.equal(s.money,10000);assert.equal(s.alphaUnlocked,true);assert.equal(s.party[2].statNature,'Modest');assert.equal(s.party[2].obedienceLevel,29);
+const result=optimize(s,context(s,5));assert.deepEqual(result.target.map(x=>x.id),[160,282,448,445,248,6]);assert.deepEqual(LOCKED_FINALE,[160,282,448,445,248,6]);assert(result.owned.length>0);assert.equal(result.obtainable.length,6);assert(result.owned.every(x=>x.owned&&x.obedient));assert(result.obtainable.some(x=>x.id===448&&!x.obedient));
+const bad=Buffer.from(raw);bad[100]^=1;await assert.rejects(parseSave(bad),/hash mismatch/i);
+console.log('PASS: fabricated binary import, corruption rejection, locked finale and two recommendation outputs. No private saves used.');

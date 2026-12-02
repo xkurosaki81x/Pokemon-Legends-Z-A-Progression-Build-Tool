@@ -1,0 +1,36 @@
+name: Validate Pokémon Z-A Companion
+on:
+  push:
+    branches: [Beta]
+  pull_request:
+    branches: [Beta]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: za-validation-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  validation:
+    # Standard hosted Linux runners are free for public repositories.
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Core engine regression tests (no private saves)
+        run: node test-all.mjs
+      - name: Synthetic binary save validation
+        run: node tests/ci/fixture-check.mjs
+      - name: Install pinned Playwright test runner
+        working-directory: tests/ci
+        run: npm install --ignore-scripts --no-audit --no-fund --no-package-lock
+      - name: Install Chromium
+        working-directory: tests/ci
+        run: npx playwright install --with-deps chromium
+      - name: Browser, mobile and offline tests
+        working-directory: tests/ci
+        run: npm test
