@@ -1,365 +1,365 @@
 Dex ID	Species	Dex	Base profile	Base reference slots	DLC reference slots	Curated routes	Reviewed direct routes (conditional included)	Evolution paths into species	Documented tier examples (not earliest proof)	Status
-1	Bulbasaur	Lumiose	Yes	2	8	2	2	0		Reference route or evolutionary path catalogued; consult gate conditions
-2	Ivysaur	Lumiose	Yes	0	4	0	0	1		Reference route or evolutionary path catalogued; consult gate conditions
-3	Venusaur	Lumiose	Yes	0	4	0	0	1		Reference route or evolutionary path catalogued; consult gate conditions
-4	Charmander	Lumiose	Yes	2	6	2	2	0		Reference route or evolutionary path catalogued; consult gate conditions
-5	Charmeleon	Lumiose	Yes	0	4	0	0	1		Reference route or evolutionary path catalogued; consult gate conditions
-6	Charizard	Lumiose	Yes	0	4	0	0	1		Reference route or evolutionary path catalogued; consult gate conditions
-7	Squirtle	Lumiose	Yes	2	6	2	2	0		Reference route or evolutionary path catalogued; consult gate conditions
-8	Wartortle	Lumiose	Yes	0	4	0	0	1		Reference route or evolutionary path catalogued; consult gate conditions
-9	Blastoise	Lumiose	Yes	0	4	0	0	1		Reference route or evolutionary path catalogued; consult gate conditions
-13	Weedle	Lumiose	Yes	20	2	2	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-14	Kakuna	Lumiose	Yes	14	4	2	2	1		Reference route or evolutionary path catalogued; consult gate conditions
-15	Beedrill	Lumiose	Yes	6	2	2	2	1		Reference route or evolutionary path catalogued; consult gate conditions
-16	Pidgey	Lumiose	Yes	46	4	3	3	0		Reference route or evolutionary path catalogued; consult gate conditions
-17	Pidgeotto	Lumiose	Yes	8	4	1	1	1		Reference route or evolutionary path catalogued; consult gate conditions
-18	Pidgeot	Lumiose	Yes	3	2	0	0	1		Reference route or evolutionary path catalogued; consult gate conditions
-23	Ekans	Lumiose	Yes	10	4	2	2	0		Reference route or evolutionary path catalogued; consult gate conditions
-24	Arbok	Lumiose	Yes	5	2	2	2	1		Reference route or evolutionary path catalogued; consult gate conditions
-25	Pikachu	Lumiose	Yes	4	4	2	2	1		Reference route or evolutionary path catalogued; consult gate conditions
-26	Raichu	Lumiose	Yes	1	4	2	1	1		Reference route or evolutionary path catalogued; consult gate conditions
-35	Clefairy	Lumiose	Yes	2	6	2	2	1		Reference route or evolutionary path catalogued; consult gate conditions
-36	Clefable	Lumiose	Yes	1	4	1	1	1		Reference route or evolutionary path catalogued; consult gate conditions
-63	Abra	Lumiose	Yes	8	4	2	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-64	Kadabra	Lumiose	Yes	2	4	1	1	1		Reference route or evolutionary path catalogued; consult gate conditions
-65	Alakazam	Lumiose	Yes	1	2	1	1	1		Reference route or evolutionary path catalogued; consult gate conditions
-66	Machop	Lumiose	Yes	4	4	2	2	0		Reference route or evolutionary path catalogued; consult gate conditions
-67	Machoke	Lumiose	Yes	2	6	1	1	1		Reference route or evolutionary path catalogued; consult gate conditions
-68	Machamp	Lumiose	Yes	1	4	1	1	1		Reference route or evolutionary path catalogued; consult gate conditions
-69	Bellsprout	Lumiose	Yes	21	6	3	3	0		Reference route or evolutionary path catalogued; consult gate conditions
-70	Weepinbell	Lumiose	Yes	2	6	2	2	1		Reference route or evolutionary path catalogued; consult gate conditions
-71	Victreebel	Lumiose	Yes	1	4	1	1	1		Reference route or evolutionary path catalogued; consult gate conditions
-79	Slowpoke	Lumiose	Yes	4	8	3	2	0		Reference route or evolutionary path catalogued; consult gate conditions
-80	Slowbro	Lumiose	Yes	1	4	1	1	2		Reference route or evolutionary path catalogued; consult gate conditions
-92	Gastly	Lumiose	Yes	23	4	4	2	0		Reference route or evolutionary path catalogued; consult gate conditions
-93	Haunter	Lumiose	Yes	10	4	2	2	1		Reference route or evolutionary path catalogued; consult gate conditions
-94	Gengar	Lumiose	Yes	2	2	3	1	1		Reference route or evolutionary path catalogued; consult gate conditions
-95	Onix	Lumiose	Yes	2	8	1	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-115	Kangaskhan	Lumiose	Yes	3	2	2	2	0		Reference route or evolutionary path catalogued; consult gate conditions
-120	Staryu	Lumiose	Yes	6	4	4	3	0		Reference route or evolutionary path catalogued; consult gate conditions
-121	Starmie	Lumiose	Yes	3	2	2	2	1		Reference route or evolutionary path catalogued; consult gate conditions
-123	Scyther	Lumiose	Yes	2	2	1	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-127	Pinsir	Lumiose	Yes	3	2	2	2	0		Reference route or evolutionary path catalogued; consult gate conditions
-129	Magikarp	Lumiose	Yes	15	6	4	4	0		Reference route or evolutionary path catalogued; consult gate conditions
-130	Gyarados	Lumiose	Yes	3	4	2	2	1		Reference route or evolutionary path catalogued; consult gate conditions
-133	Eevee	Lumiose	Yes	9	6	3	2	0		Reference route or evolutionary path catalogued; consult gate conditions
-134	Vaporeon	Lumiose	Yes	1	4	1	1	1		Reference route or evolutionary path catalogued; consult gate conditions
-135	Jolteon	Lumiose	Yes	1	4	1	1	1		Reference route or evolutionary path catalogued; consult gate conditions
-136	Flareon	Lumiose	Yes	1	4	1	1	1		Reference route or evolutionary path catalogued; consult gate conditions
-142	Aerodactyl	Lumiose	Yes	0	2	2	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-147	Dratini	Lumiose	Yes	12	4	3	3	0		Reference route or evolutionary path catalogued; consult gate conditions
-148	Dragonair	Lumiose	Yes	10	2	2	2	1		Reference route or evolutionary path catalogued; consult gate conditions
-149	Dragonite	Lumiose	Yes	1	0	1	1	1		Reference route or evolutionary path catalogued; consult gate conditions
-150	Mewtwo	Lumiose	Yes	0	0	1	0	0		Reference route or evolutionary path catalogued; consult gate conditions
-152	Chikorita	Lumiose	Yes	2	4	2	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-153	Bayleef	Lumiose	Yes	0	4	0	0	1		Reference route or evolutionary path catalogued; consult gate conditions
-154	Meganium	Lumiose	Yes	0	2	0	0	1		Reference route or evolutionary path catalogued; consult gate conditions
-158	Totodile	Lumiose	Yes	2	4	2	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-159	Croconaw	Lumiose	Yes	0	4	0	0	1		Reference route or evolutionary path catalogued; consult gate conditions
-160	Feraligatr	Lumiose	Yes	0	2	0	0	1		Reference route or evolutionary path catalogued; consult gate conditions
-167	Spinarak	Lumiose	Yes	10	4	2	2	0		Reference route or evolutionary path catalogued; consult gate conditions
-168	Ariados	Lumiose	Yes	5	2	2	2	1		Reference route or evolutionary path catalogued; consult gate conditions
-172	Pichu	Lumiose	Yes	2	2	1	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-173	Cleffa	Lumiose	Yes	7	2	1	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-179	Mareep	Lumiose	Yes	5	4	2	2	0		Reference route or evolutionary path catalogued; consult gate conditions
-180	Flaaffy	Lumiose	Yes	4	4	2	2	1		Reference route or evolutionary path catalogued; consult gate conditions
-181	Ampharos	Lumiose	Yes	1	2	1	1	1		Reference route or evolutionary path catalogued; consult gate conditions
-196	Espeon	Lumiose	Yes	0	4	0	0	1		Reference route or evolutionary path catalogued; consult gate conditions
-197	Umbreon	Lumiose	Yes	0	4	0	0	1		Reference route or evolutionary path catalogued; consult gate conditions
-199	Slowking	Lumiose	Yes	0	4	0	0	2		Reference route or evolutionary path catalogued; consult gate conditions
-208	Steelix	Lumiose	Yes	1	4	0	0	1		Reference route or evolutionary path catalogued; consult gate conditions
-212	Scizor	Lumiose	Yes	0	2	0	0	1		Reference route or evolutionary path catalogued; consult gate conditions
-214	Heracross	Lumiose	Yes	3	4	3	3	0		Reference route or evolutionary path catalogued; consult gate conditions
-225	Delibird	Lumiose	Yes	4	2	2	2	0		Reference route or evolutionary path catalogued; consult gate conditions
-227	Skarmory	Lumiose	Yes	3	4	2	2	0		Reference route or evolutionary path catalogued; consult gate conditions
-228	Houndour	Lumiose	Yes	4	6	2	2	0		Reference route or evolutionary path catalogued; consult gate conditions
-229	Houndoom	Lumiose	Yes	3	2	2	2	1		Reference route or evolutionary path catalogued; consult gate conditions
-246	Larvitar	Lumiose	Yes	12	6	3	3	0		Reference route or evolutionary path catalogued; consult gate conditions
-247	Pupitar	Lumiose	Yes	0	4	0	0	1		Reference route or evolutionary path catalogued; consult gate conditions
-248	Tyranitar	Lumiose	Yes	1	2	1	1	1		Reference route or evolutionary path catalogued; consult gate conditions
-280	Ralts	Lumiose	Yes	8	2	6	2	0		Reference route or evolutionary path catalogued; consult gate conditions
-281	Kirlia	Lumiose	Yes	0	6	0	0	1		Reference route or evolutionary path catalogued; consult gate conditions
-282	Gardevoir	Lumiose	Yes	3	4	2	2	1		Reference route or evolutionary path catalogued; consult gate conditions
-302	Sableye	Lumiose	Yes	3	2	3	3	0		Reference route or evolutionary path catalogued; consult gate conditions
-303	Mawile	Lumiose	Yes	8	2	5	2	0		Reference route or evolutionary path catalogued; consult gate conditions
-304	Aron	Lumiose	Yes	2	4	1	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-305	Lairon	Lumiose	Yes	2	6	1	1	1		Reference route or evolutionary path catalogued; consult gate conditions
-306	Aggron	Lumiose	Yes	2	4	2	2	1		Reference route or evolutionary path catalogued; consult gate conditions
-307	Meditite	Lumiose	Yes	2	4	1	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-308	Medicham	Lumiose	Yes	3	2	2	2	1		Reference route or evolutionary path catalogued; consult gate conditions
-309	Electrike	Lumiose	Yes	4	4	2	2	0		Reference route or evolutionary path catalogued; consult gate conditions
-310	Manectric	Lumiose	Yes	3	2	2	2	1		Reference route or evolutionary path catalogued; consult gate conditions
-315	Roselia	Lumiose	Yes	2	6	1	1	1		Reference route or evolutionary path catalogued; consult gate conditions
-318	Carvanha	Lumiose	Yes	2	4	1	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-319	Sharpedo	Lumiose	Yes	1	2	2	1	1		Reference route or evolutionary path catalogued; consult gate conditions
-322	Numel	Lumiose	Yes	2	6	1	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-323	Camerupt	Lumiose	Yes	1	2	1	1	1		Reference route or evolutionary path catalogued; consult gate conditions
-333	Swablu	Lumiose	Yes	13	6	3	2	0		Reference route or evolutionary path catalogued; consult gate conditions
-334	Altaria	Lumiose	Yes	3	4	2	2	1		Reference route or evolutionary path catalogued; consult gate conditions
-353	Shuppet	Lumiose	Yes	10	4	3	2	0		Reference route or evolutionary path catalogued; consult gate conditions
-354	Banette	Lumiose	Yes	1	2	1	1	1		Reference route or evolutionary path catalogued; consult gate conditions
-359	Absol	Lumiose	Yes	9	2	3	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-361	Snorunt	Lumiose	Yes	2	4	1	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-362	Glalie	Lumiose	Yes	0	2	0	0	1		Reference route or evolutionary path catalogued; consult gate conditions
-371	Bagon	Lumiose	Yes	2	4	1	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-372	Shelgon	Lumiose	Yes	0	2	0	0	1		Reference route or evolutionary path catalogued; consult gate conditions
-373	Salamence	Lumiose	Yes	1	0	1	1	1		Reference route or evolutionary path catalogued; consult gate conditions
-374	Beldum	Lumiose	Yes	2	6	1	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-375	Metang	Lumiose	Yes	2	2	1	1	1		Reference route or evolutionary path catalogued; consult gate conditions
-376	Metagross	Lumiose	Yes	1	0	1	1	1		Reference route or evolutionary path catalogued; consult gate conditions
-406	Budew	Lumiose	Yes	27	4	1	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-407	Roserade	Lumiose	Yes	2	4	2	2	1		Reference route or evolutionary path catalogued; consult gate conditions
-427	Buneary	Lumiose	Yes	6	4	1	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-428	Lopunny	Lumiose	Yes	1	2	1	1	1		Reference route or evolutionary path catalogued; consult gate conditions
-443	Gible	Lumiose	Yes	2	4	1	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-444	Gabite	Lumiose	Yes	0	2	0	0	1		Reference route or evolutionary path catalogued; consult gate conditions
-445	Garchomp	Lumiose	Yes	1	0	1	1	1		Reference route or evolutionary path catalogued; consult gate conditions
-447	Riolu	Lumiose	Yes	8	4	6	4	0		Reference route or evolutionary path catalogued; consult gate conditions
-448	Lucario	Lumiose	Yes	2	4	3	2	1		Reference route or evolutionary path catalogued; consult gate conditions
-449	Hippopotas	Lumiose	Yes	2	4	1	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-450	Hippowdon	Lumiose	Yes	2	2	2	2	1		Reference route or evolutionary path catalogued; consult gate conditions
-459	Snover	Lumiose	Yes	2	4	1	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-460	Abomasnow	Lumiose	Yes	1	2	1	1	1		Reference route or evolutionary path catalogued; consult gate conditions
-470	Leafeon	Lumiose	Yes	1	4	1	1	1		Reference route or evolutionary path catalogued; consult gate conditions
-471	Glaceon	Lumiose	Yes	1	4	1	1	1		Reference route or evolutionary path catalogued; consult gate conditions
-475	Gallade	Lumiose	Yes	2	2	1	1	1		Reference route or evolutionary path catalogued; consult gate conditions
-478	Froslass	Lumiose	Yes	1	2	1	1	1		Reference route or evolutionary path catalogued; consult gate conditions
-498	Tepig	Lumiose	Yes	2	4	2	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-499	Pignite	Lumiose	Yes	0	4	0	0	1		Reference route or evolutionary path catalogued; consult gate conditions
-500	Emboar	Lumiose	Yes	0	2	0	0	1		Reference route or evolutionary path catalogued; consult gate conditions
-504	Patrat	Lumiose	Yes	27	4	4	3	0		Reference route or evolutionary path catalogued; consult gate conditions
-505	Watchog	Lumiose	Yes	2	2	3	2	1		Reference route or evolutionary path catalogued; consult gate conditions
-511	Pansage	Lumiose	Yes	16	6	1	0	0		Reference route or evolutionary path catalogued; consult gate conditions
-512	Simisage	Lumiose	Yes	1	4	1	1	1		Reference route or evolutionary path catalogued; consult gate conditions
-513	Pansear	Lumiose	Yes	17	4	1	0	0		Reference route or evolutionary path catalogued; consult gate conditions
-514	Simisear	Lumiose	Yes	1	2	1	1	1		Reference route or evolutionary path catalogued; consult gate conditions
-515	Panpour	Lumiose	Yes	17	6	1	0	0		Reference route or evolutionary path catalogued; consult gate conditions
-516	Simipour	Lumiose	Yes	1	4	1	1	1		Reference route or evolutionary path catalogued; consult gate conditions
-529	Drilbur	Lumiose	Yes	4	4	2	2	0		Reference route or evolutionary path catalogued; consult gate conditions
-530	Excadrill	Lumiose	Yes	2	2	2	2	1		Reference route or evolutionary path catalogued; consult gate conditions
-531	Audino	Lumiose	Yes	4	2	2	2	0		Reference route or evolutionary path catalogued; consult gate conditions
-543	Venipede	Lumiose	Yes	2	2	1	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-544	Whirlipede	Lumiose	Yes	3	2	2	2	1		Reference route or evolutionary path catalogued; consult gate conditions
-545	Scolipede	Lumiose	Yes	3	2	2	2	1		Reference route or evolutionary path catalogued; consult gate conditions
-551	Sandile	Lumiose	Yes	2	4	2	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-552	Krokorok	Lumiose	Yes	3	4	3	2	1		Reference route or evolutionary path catalogued; consult gate conditions
-553	Krookodile	Lumiose	Yes	1	2	1	1	1		Reference route or evolutionary path catalogued; consult gate conditions
-559	Scraggy	Lumiose	Yes	4	6	1	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-560	Scrafty	Lumiose	Yes	3	4	2	2	1		Reference route or evolutionary path catalogued; consult gate conditions
-568	Trubbish	Lumiose	Yes	18	4	2	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-569	Garbodor	Lumiose	Yes	4	2	3	2	1		Reference route or evolutionary path catalogued; consult gate conditions
-582	Vanillite	Lumiose	Yes	4	2	2	2	0		Reference route or evolutionary path catalogued; consult gate conditions
-583	Vanillish	Lumiose	Yes	0	4	0	0	1		Reference route or evolutionary path catalogued; consult gate conditions
-584	Vanilluxe	Lumiose	Yes	1	2	1	1	1		Reference route or evolutionary path catalogued; consult gate conditions
-587	Emolga	Lumiose	Yes	8	2	2	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-602	Tynamo	Lumiose	Yes	2	4	1	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-603	Eelektrik	Lumiose	Yes	0	4	0	0	1		Reference route or evolutionary path catalogued; consult gate conditions
-604	Eelektross	Lumiose	Yes	1	2	1	1	1		Reference route or evolutionary path catalogued; consult gate conditions
-607	Litwick	Lumiose	Yes	2	4	1	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-608	Lampent	Lumiose	Yes	2	2	1	1	1		Reference route or evolutionary path catalogued; consult gate conditions
-609	Chandelure	Lumiose	Yes	1	2	1	1	1		Reference route or evolutionary path catalogued; consult gate conditions
-618	Stunfisk	Lumiose	Yes	3	6	3	2	0		Reference route or evolutionary path catalogued; consult gate conditions
-650	Chespin	Lumiose	Yes	2	6	2	2	0		Reference route or evolutionary path catalogued; consult gate conditions
-651	Quilladin	Lumiose	Yes	0	4	0	0	1		Reference route or evolutionary path catalogued; consult gate conditions
-652	Chesnaught	Lumiose	Yes	0	4	0	0	1		Reference route or evolutionary path catalogued; consult gate conditions
-653	Fennekin	Lumiose	Yes	2	6	2	2	0		Reference route or evolutionary path catalogued; consult gate conditions
-654	Braixen	Lumiose	Yes	0	4	0	0	1		Reference route or evolutionary path catalogued; consult gate conditions
-655	Delphox	Lumiose	Yes	0	4	0	0	1		Reference route or evolutionary path catalogued; consult gate conditions
-656	Froakie	Lumiose	Yes	2	6	2	2	0		Reference route or evolutionary path catalogued; consult gate conditions
-657	Frogadier	Lumiose	Yes	0	4	0	0	1		Reference route or evolutionary path catalogued; consult gate conditions
-658	Greninja	Lumiose	Yes	0	4	0	0	1		Reference route or evolutionary path catalogued; consult gate conditions
-659	Bunnelby	Lumiose	Yes	19	6	3	3	0		Reference route or evolutionary path catalogued; consult gate conditions
-660	Diggersby	Lumiose	Yes	3	2	3	2	1		Reference route or evolutionary path catalogued; consult gate conditions
-661	Fletchling	Lumiose	Yes	60	4	3	2	0		Reference route or evolutionary path catalogued; consult gate conditions
-662	Fletchinder	Lumiose	Yes	10	4	3	2	1		Reference route or evolutionary path catalogued; consult gate conditions
-663	Talonflame	Lumiose	Yes	4	2	2	1	1		Reference route or evolutionary path catalogued; consult gate conditions
-664	Scatterbug	Lumiose	Yes	13	2	2	2	0		Reference route or evolutionary path catalogued; consult gate conditions
-665	Spewpa	Lumiose	Yes	7	2	3	2	20		Reference route or evolutionary path catalogued; consult gate conditions
-666	Vivillon	Lumiose	Yes	10	2	3	3	20		Reference route or evolutionary path catalogued; consult gate conditions
-667	Litleo	Lumiose	Yes	3	4	2	2	0		Reference route or evolutionary path catalogued; consult gate conditions
-668	Pyroar	Lumiose	Yes	3	4	2	2	1		Reference route or evolutionary path catalogued; consult gate conditions
-669	Flabébé	Lumiose	Yes	42	20	2	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-670	Floette	Lumiose	Yes	16	20	3	2	5		Reference route or evolutionary path catalogued; consult gate conditions
-671	Florges	Lumiose	Yes	5	20	4	4	5		Reference route or evolutionary path catalogued; consult gate conditions
-672	Skiddo	Lumiose	Yes	2	4	1	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-673	Gogoat	Lumiose	Yes	3	2	2	2	1		Reference route or evolutionary path catalogued; consult gate conditions
-674	Pancham	Lumiose	Yes	2	6	1	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-675	Pangoro	Lumiose	Yes	2	4	1	1	1		Reference route or evolutionary path catalogued; consult gate conditions
-676	Furfrou	Lumiose	Yes	5	2	4	4	0		Reference route or evolutionary path catalogued; consult gate conditions
-677	Espurr	Lumiose	Yes	10	6	2	2	0		Reference route or evolutionary path catalogued; consult gate conditions
-678	Meowstic	Lumiose	Yes	2	6	2	1	2		Reference route or evolutionary path catalogued; consult gate conditions
-679	Honedge	Lumiose	Yes	4	4	2	2	0		Reference route or evolutionary path catalogued; consult gate conditions
-680	Doublade	Lumiose	Yes	2	4	1	1	1		Reference route or evolutionary path catalogued; consult gate conditions
-681	Aegislash	Lumiose	Yes	1	2	1	1	1		Reference route or evolutionary path catalogued; consult gate conditions
-682	Spritzee	Lumiose	Yes	11	4	1	0	0		Reference route or evolutionary path catalogued; consult gate conditions
-683	Aromatisse	Lumiose	Yes	0	2	0	0	1		Reference route or evolutionary path catalogued; consult gate conditions
-684	Swirlix	Lumiose	Yes	14	6	1	0	0		Reference route or evolutionary path catalogued; consult gate conditions
-685	Slurpuff	Lumiose	Yes	0	4	0	0	1		Reference route or evolutionary path catalogued; consult gate conditions
-686	Inkay	Lumiose	Yes	5	4	2	2	0		Reference route or evolutionary path catalogued; consult gate conditions
-687	Malamar	Lumiose	Yes	2	2	2	2	1		Reference route or evolutionary path catalogued; consult gate conditions
-688	Binacle	Lumiose	Yes	5	8	4	3	0		Reference route or evolutionary path catalogued; consult gate conditions
-689	Barbaracle	Lumiose	Yes	3	4	2	2	1		Reference route or evolutionary path catalogued; consult gate conditions
-690	Skrelp	Lumiose	Yes	4	4	1	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-691	Dragalge	Lumiose	Yes	5	2	3	3	1		Reference route or evolutionary path catalogued; consult gate conditions
-692	Clauncher	Lumiose	Yes	2	4	1	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-693	Clawitzer	Lumiose	Yes	1	2	1	1	1		Reference route or evolutionary path catalogued; consult gate conditions
-694	Helioptile	Lumiose	Yes	2	4	1	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-695	Heliolisk	Lumiose	Yes	1	2	1	1	1		Reference route or evolutionary path catalogued; consult gate conditions
-696	Tyrunt	Lumiose	Yes	0	4	2	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-697	Tyrantrum	Lumiose	Yes	0	2	0	0	1		Reference route or evolutionary path catalogued; consult gate conditions
-698	Amaura	Lumiose	Yes	0	6	2	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-699	Aurorus	Lumiose	Yes	0	2	0	0	1		Reference route or evolutionary path catalogued; consult gate conditions
-700	Sylveon	Lumiose	Yes	1	4	1	1	1		Reference route or evolutionary path catalogued; consult gate conditions
-701	Hawlucha	Lumiose	Yes	23	4	3	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-702	Dedenne	Lumiose	Yes	29	2	1	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-703	Carbink	Lumiose	Yes	3	4	3	2	0		Reference route or evolutionary path catalogued; consult gate conditions
-704	Goomy	Lumiose	Yes	36	4	2	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-705	Sliggoo	Lumiose	Yes	34	4	0	0	1		Reference route or evolutionary path catalogued; consult gate conditions
-706	Goodra	Lumiose	Yes	1	2	1	1	2		Reference route or evolutionary path catalogued; consult gate conditions
-707	Klefki	Lumiose	Yes	5	2	4	3	0		Reference route or evolutionary path catalogued; consult gate conditions
-708	Phantump	Lumiose	Yes	2	4	1	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-709	Trevenant	Lumiose	Yes	2	2	2	2	1		Reference route or evolutionary path catalogued; consult gate conditions
-710	Pumpkaboo	Lumiose	Yes	8	4	4	4	0		Reference route or evolutionary path catalogued; consult gate conditions
-711	Gourgeist	Lumiose	Yes	2	2	2	2	4		Reference route or evolutionary path catalogued; consult gate conditions
-712	Bergmite	Lumiose	Yes	2	6	1	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-713	Avalugg	Lumiose	Yes	1	4	2	1	1		Reference route or evolutionary path catalogued; consult gate conditions
-714	Noibat	Lumiose	Yes	6	6	2	2	0		Reference route or evolutionary path catalogued; consult gate conditions
-715	Noivern	Lumiose	Yes	5	4	3	3	1		Reference route or evolutionary path catalogued; consult gate conditions
-716	Xerneas	Lumiose	Yes	0	0	1	0	0		Reference route or evolutionary path catalogued; consult gate conditions
-717	Yveltal	Lumiose	Yes	0	0	1	0	0		Reference route or evolutionary path catalogued; consult gate conditions
-718	Zygarde	Lumiose	Yes	0	0	1	0	0		Reference route or evolutionary path catalogued; consult gate conditions
-719	Diancie	Lumiose	Yes	0	0	1	0	0		Reference route or evolutionary path catalogued; consult gate conditions
-780	Drampa	Lumiose	Yes	3	2	2	2	0		Reference route or evolutionary path catalogued; consult gate conditions
-870	Falinks	Lumiose	Yes	3	2	2	2	0		Reference route or evolutionary path catalogued; consult gate conditions
-39	Jigglypuff	Hyperspace	Yes	0	6	1	1	1	3	Reference route or evolutionary path catalogued; consult gate conditions
-40	Wigglytuff	Hyperspace	Yes	0	4	1	1	1	4	Reference route or evolutionary path catalogued; consult gate conditions
-41	Zubat	Hyperspace	Yes	0	4	1	1	0	1	Reference route or evolutionary path catalogued; consult gate conditions
-42	Golbat	Hyperspace	Yes	0	4	1	1	1	3	Reference route or evolutionary path catalogued; consult gate conditions
-52	Meowth	Hyperspace	Yes	0	14	1	1	0	2	Reference route or evolutionary path catalogued; consult gate conditions
-53	Persian	Hyperspace	Yes	0	4	2	2	2	4	Reference route or evolutionary path catalogued; consult gate conditions
-56	Mankey	Hyperspace	Yes	0	4	1	1	0	1	Reference route or evolutionary path catalogued; consult gate conditions
-57	Primeape	Hyperspace	Yes	0	2	1	1	1	3	Reference route or evolutionary path catalogued; consult gate conditions
-83	Farfetch’d	Hyperspace	Yes	0	4	2	2	0	2	Reference route or evolutionary path catalogued; consult gate conditions
-104	Cubone	Hyperspace	Yes	0	4	1	1	0	1	Reference route or evolutionary path catalogued; consult gate conditions
-105	Marowak	Hyperspace	Yes	0	4	2	2	1	4	Reference route or evolutionary path catalogued; consult gate conditions
-122	Mr. Mime	Hyperspace	Yes	0	6	1	1	1	3	Reference route or evolutionary path catalogued; consult gate conditions
-137	Porygon	Hyperspace	Yes	0	4	1	1	0	3	Reference route or evolutionary path catalogued; consult gate conditions
-169	Crobat	Hyperspace	Yes	0	2	1	1	1	4	Reference route or evolutionary path catalogued; consult gate conditions
-174	Igglybuff	Hyperspace	Yes	0	4	1	1	0	2	Reference route or evolutionary path catalogued; consult gate conditions
-211	Qwilfish	Hyperspace	Yes	0	6	2	2	0	2	Reference route or evolutionary path catalogued; consult gate conditions
-233	Porygon2	Hyperspace	Yes	0	2	2	2	1		Reference route or evolutionary path catalogued; consult gate conditions
-252	Treecko	Hyperspace	Yes	0	6	1	1	0	2	Reference route or evolutionary path catalogued; consult gate conditions
-253	Grovyle	Hyperspace	Yes	0	4	1	1	1	2	Reference route or evolutionary path catalogued; consult gate conditions
-254	Sceptile	Hyperspace	Yes	0	4	1	1	1	2	Reference route or evolutionary path catalogued; consult gate conditions
-255	Torchic	Hyperspace	Yes	0	6	1	1	0	2	Reference route or evolutionary path catalogued; consult gate conditions
-256	Combusken	Hyperspace	Yes	0	4	1	1	1	3	Reference route or evolutionary path catalogued; consult gate conditions
-257	Blaziken	Hyperspace	Yes	0	4	1	1	1	4	Reference route or evolutionary path catalogued; consult gate conditions
-258	Mudkip	Hyperspace	Yes	0	6	1	1	0	2	Reference route or evolutionary path catalogued; consult gate conditions
-259	Marshtomp	Hyperspace	Yes	0	4	1	1	1	3	Reference route or evolutionary path catalogued; consult gate conditions
-260	Swampert	Hyperspace	Yes	0	4	1	1	1	4	Reference route or evolutionary path catalogued; consult gate conditions
-316	Gulpin	Hyperspace	Yes	0	4	1	1	0	1	Reference route or evolutionary path catalogued; consult gate conditions
-317	Swalot	Hyperspace	Yes	0	2	1	1	1	4	Reference route or evolutionary path catalogued; consult gate conditions
-325	Spoink	Hyperspace	Yes	0	4	1	1	0	1	Reference route or evolutionary path catalogued; consult gate conditions
-326	Grumpig	Hyperspace	Yes	0	2	1	1	1	4	Reference route or evolutionary path catalogued; consult gate conditions
-335	Zangoose	Hyperspace	Yes	0	2	1	1	0	2	Reference route or evolutionary path catalogued; consult gate conditions
-336	Seviper	Hyperspace	Yes	0	2	1	1	0	3	Reference route or evolutionary path catalogued; consult gate conditions
-349	Feebas	Hyperspace	Yes	1	2	2	2	0	2	Reference route or evolutionary path catalogued; consult gate conditions
-350	Milotic	Hyperspace	Yes	0	0	0	0	2		Reference route or evolutionary path catalogued; consult gate conditions
-352	Kecleon	Hyperspace	Yes	0	2	1	1	0	4	Reference route or evolutionary path catalogued; consult gate conditions
-358	Chimecho	Hyperspace	Yes	0	2	1	1	1	3	Reference route or evolutionary path catalogued; consult gate conditions
-380	Latias	Hyperspace	Yes	0	0	1	1	0	5	Reference route or evolutionary path catalogued; consult gate conditions
-381	Latios	Hyperspace	Yes	0	0	1	1	0	5	Reference route or evolutionary path catalogued; consult gate conditions
-382	Kyogre	Hyperspace	Yes	0	0	1	0	0		Reference route or evolutionary path catalogued; consult gate conditions
-383	Groudon	Hyperspace	Yes	0	0	1	0	0		Reference route or evolutionary path catalogued; consult gate conditions
-384	Rayquaza	Hyperspace	Yes	0	0	1	0	0		Reference route or evolutionary path catalogued; consult gate conditions
-396	Starly	Hyperspace	Yes	0	4	1	1	0	1	Reference route or evolutionary path catalogued; consult gate conditions
-397	Staravia	Hyperspace	Yes	0	6	1	1	1	2	Reference route or evolutionary path catalogued; consult gate conditions
-398	Staraptor	Hyperspace	Yes	0	2	2	1	1	4	Reference route or evolutionary path catalogued; consult gate conditions
-433	Chingling	Hyperspace	Yes	0	4	1	1	0	1	Reference route or evolutionary path catalogued; consult gate conditions
-439	Mime Jr.	Hyperspace	Yes	0	6	1	1	0	1	Reference route or evolutionary path catalogued; consult gate conditions
-474	Porygon-Z	Hyperspace	Yes	0	2	1	1	1		Reference route or evolutionary path catalogued; consult gate conditions
-479	Rotom	Hyperspace	Yes	0	12	1	1	0	5	Reference route or evolutionary path catalogued; consult gate conditions
-485	Heatran	Hyperspace	Yes	0	0	1	0	0		Reference route or evolutionary path catalogued; consult gate conditions
-491	Darkrai	Hyperspace	Yes	0	0	1	0	0		Reference route or evolutionary path catalogued; consult gate conditions
-509	Purrloin	Hyperspace	Yes	0	4	1	1	0	1	Reference route or evolutionary path catalogued; consult gate conditions
-510	Liepard	Hyperspace	Yes	0	2	1	1	1	3	Reference route or evolutionary path catalogued; consult gate conditions
-517	Munna	Hyperspace	Yes	0	6	1	1	0	1	Reference route or evolutionary path catalogued; consult gate conditions
-518	Musharna	Hyperspace	Yes	0	4	1	1	1	4	Reference route or evolutionary path catalogued; consult gate conditions
-538	Throh	Hyperspace	Yes	0	4	1	1	0	3	Reference route or evolutionary path catalogued; consult gate conditions
-539	Sawk	Hyperspace	Yes	0	4	1	1	0	3	Reference route or evolutionary path catalogued; consult gate conditions
-562	Yamask	Hyperspace	Yes	0	6	2	2	0	1	Reference route or evolutionary path catalogued; consult gate conditions
-563	Cofagrigus	Hyperspace	Yes	0	2	1	1	1	4	Reference route or evolutionary path catalogued; consult gate conditions
-590	Foongus	Hyperspace	Yes	0	4	1	1	0	2	Reference route or evolutionary path catalogued; consult gate conditions
-591	Amoonguss	Hyperspace	Yes	0	2	1	1	1	4	Reference route or evolutionary path catalogued; consult gate conditions
-615	Cryogonal	Hyperspace	Yes	0	2	1	1	0	3	Reference route or evolutionary path catalogued; consult gate conditions
-622	Golett	Hyperspace	Yes	0	4	1	1	0	3	Reference route or evolutionary path catalogued; consult gate conditions
-623	Golurk	Hyperspace	Yes	0	2	1	1	1	4	Reference route or evolutionary path catalogued; consult gate conditions
-638	Cobalion	Hyperspace	Yes	0	0	1	1	0	5	Reference route or evolutionary path catalogued; consult gate conditions
-639	Terrakion	Hyperspace	Yes	0	0	1	1	0	5	Reference route or evolutionary path catalogued; consult gate conditions
-640	Virizion	Hyperspace	Yes	0	0	1	1	0	5	Reference route or evolutionary path catalogued; consult gate conditions
-647	Keldeo	Hyperspace	Yes	0	0	1	1	0	5	Reference route or evolutionary path catalogued; consult gate conditions
-648	Meloetta	Hyperspace	Yes	0	0	1	1	0	5	Reference route or evolutionary path catalogued; consult gate conditions
-649	Genesect	Hyperspace	Yes	0	0	1	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-720	Hoopa	Hyperspace	Yes	0	0	1	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-721	Volcanion	Hyperspace	Yes	0	0	1	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-739	Crabrawler	Hyperspace	Yes	0	4	1	1	0	1	Reference route or evolutionary path catalogued; consult gate conditions
-740	Crabominable	Hyperspace	Yes	0	2	1	1	2	4	Reference route or evolutionary path catalogued; consult gate conditions
-767	Wimpod	Hyperspace	Yes	0	4	1	1	0	1	Reference route or evolutionary path catalogued; consult gate conditions
-768	Golisopod	Hyperspace	Yes	0	2	1	1	1	3	Reference route or evolutionary path catalogued; consult gate conditions
-769	Sandygast	Hyperspace	Yes	0	4	2	1	0	1	Reference route or evolutionary path catalogued; consult gate conditions
-770	Palossand	Hyperspace	Yes	0	2	1	1	1	4	Reference route or evolutionary path catalogued; consult gate conditions
-778	Mimikyu	Hyperspace	Yes	0	2	1	1	0	3	Reference route or evolutionary path catalogued; consult gate conditions
-801	Magearna	Hyperspace	Yes	0	0	1	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-802	Marshadow	Hyperspace	Yes	0	0	1	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-807	Zeraora	Hyperspace	Yes	0	0	1	0	0		Reference route or evolutionary path catalogued; consult gate conditions
-808	Meltan	Hyperspace	Yes	0	0	1	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-809	Melmetal	Hyperspace	Yes	0	0	1	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-821	Rookidee	Hyperspace	Yes	0	4	1	1	0	1	Reference route or evolutionary path catalogued; consult gate conditions
-822	Corvisquire	Hyperspace	Yes	0	4	1	1	1	3	Reference route or evolutionary path catalogued; consult gate conditions
-823	Corviknight	Hyperspace	Yes	0	2	1	1	1	4	Reference route or evolutionary path catalogued; consult gate conditions
-827	Nickit	Hyperspace	Yes	0	4	2	1	0	1	Reference route or evolutionary path catalogued; consult gate conditions
-828	Thievul	Hyperspace	Yes	0	2	1	1	1	3	Reference route or evolutionary path catalogued; consult gate conditions
-848	Toxel	Hyperspace	Yes	0	4	1	1	0	2	Reference route or evolutionary path catalogued; consult gate conditions
-849	Toxtricity	Hyperspace	Yes	0	4	1	1	2	4	Reference route or evolutionary path catalogued; consult gate conditions
-852	Clobbopus	Hyperspace	Yes	0	6	1	1	0	1	Reference route or evolutionary path catalogued; consult gate conditions
-853	Grapploct	Hyperspace	Yes	0	4	1	1	1	4	Reference route or evolutionary path catalogued; consult gate conditions
-863	Perrserker	Hyperspace	Yes	0	4	1	1	1	4	Reference route or evolutionary path catalogued; consult gate conditions
-865	Sirfetch’d	Hyperspace	Yes	0	0	0	0	1		Reference route or evolutionary path catalogued; consult gate conditions
-866	Mr. Rime	Hyperspace	Yes	0	2	1	1	1	4	Reference route or evolutionary path catalogued; consult gate conditions
-867	Runerigus	Hyperspace	Yes	0	0	0	0	1		Reference route or evolutionary path catalogued; consult gate conditions
-876	Indeedee	Hyperspace	Yes	0	4	1	1	0	3	Reference route or evolutionary path catalogued; consult gate conditions
-877	Morpeko	Hyperspace	Yes	0	2	1	1	0	3	Reference route or evolutionary path catalogued; consult gate conditions
-900	Kleavor	Hyperspace	Yes	0	2	1	1	1	4	Reference route or evolutionary path catalogued; consult gate conditions
-904	Overqwil	Hyperspace	Yes	0	2	0	0	1		Reference route or evolutionary path catalogued; consult gate conditions
-926	Fidough	Hyperspace	Yes	0	4	1	1	0	2	Reference route or evolutionary path catalogued; consult gate conditions
-927	Dachsbun	Hyperspace	Yes	0	2	1	1	1	3	Reference route or evolutionary path catalogued; consult gate conditions
-931	Squawkabilly	Hyperspace	Yes	0	8	1	1	0	1	Reference route or evolutionary path catalogued; consult gate conditions
-932	Nacli	Hyperspace	Yes	0	2	2	1	0	3	Reference route or evolutionary path catalogued; consult gate conditions
-933	Naclstack	Hyperspace	Yes	0	6	1	1	1	3	Reference route or evolutionary path catalogued; consult gate conditions
-934	Garganacl	Hyperspace	Yes	0	4	1	1	1	4	Reference route or evolutionary path catalogued; consult gate conditions
-935	Charcadet	Hyperspace	Yes	0	2	1	1	0	2	Reference route or evolutionary path catalogued; consult gate conditions
-936	Armarouge	Hyperspace	Yes	0	0	0	0	1		Reference route or evolutionary path catalogued; consult gate conditions
-937	Ceruledge	Hyperspace	Yes	0	0	0	0	1		Reference route or evolutionary path catalogued; consult gate conditions
-942	Maschiff	Hyperspace	Yes	0	4	1	1	0	1	Reference route or evolutionary path catalogued; consult gate conditions
-943	Mabosstiff	Hyperspace	Yes	0	2	1	1	1	4	Reference route or evolutionary path catalogued; consult gate conditions
-944	Shroodle	Hyperspace	Yes	0	6	1	1	0	1	Reference route or evolutionary path catalogued; consult gate conditions
-945	Grafaiai	Hyperspace	Yes	0	4	1	1	1	3	Reference route or evolutionary path catalogued; consult gate conditions
-951	Capsakid	Hyperspace	Yes	0	4	1	1	0	2	Reference route or evolutionary path catalogued; consult gate conditions
-952	Scovillain	Hyperspace	Yes	0	2	1	1	1	3	Reference route or evolutionary path catalogued; consult gate conditions
-957	Tinkatink	Hyperspace	Yes	0	4	1	1	0	2	Reference route or evolutionary path catalogued; consult gate conditions
-958	Tinkatuff	Hyperspace	Yes	0	4	1	1	1	3	Reference route or evolutionary path catalogued; consult gate conditions
-959	Tinkaton	Hyperspace	Yes	0	2	1	1	1	4	Reference route or evolutionary path catalogued; consult gate conditions
-967	Cyclizar	Hyperspace	Yes	0	2	1	1	0	4	Reference route or evolutionary path catalogued; consult gate conditions
-969	Glimmet	Hyperspace	Yes	0	4	1	1	0	3	Reference route or evolutionary path catalogued; consult gate conditions
-970	Glimmora	Hyperspace	Yes	0	2	1	1	1	4	Reference route or evolutionary path catalogued; consult gate conditions
-971	Greavard	Hyperspace	Yes	0	4	1	1	0	1	Reference route or evolutionary path catalogued; consult gate conditions
-972	Houndstone	Hyperspace	Yes	0	2	1	1	1	4	Reference route or evolutionary path catalogued; consult gate conditions
-973	Flamigo	Hyperspace	Yes	0	2	1	1	0	4	Reference route or evolutionary path catalogued; consult gate conditions
-977	Dondozo	Hyperspace	Yes	0	2	1	1	0	4	Reference route or evolutionary path catalogued; consult gate conditions
-978	Tatsugiri	Hyperspace	Yes	0	6	2	1	0	4	Reference route or evolutionary path catalogued; consult gate conditions
-979	Annihilape	Hyperspace	Yes	0	0	0	0	1		Reference route or evolutionary path catalogued; consult gate conditions
-996	Frigibax	Hyperspace	Yes	0	2	1	1	0	5	Reference route or evolutionary path catalogued; consult gate conditions
-997	Arctibax	Hyperspace	Yes	0	2	1	1	1	5	Reference route or evolutionary path catalogued; consult gate conditions
-998	Baxcalibur	Hyperspace	Yes	0	2	1	1	1	5	Reference route or evolutionary path catalogued; consult gate conditions
-999	Gimmighoul	Hyperspace	Yes	0	2	2	2	0		Reference route or evolutionary path catalogued; consult gate conditions
-1000	Gholdengo	Hyperspace	Yes	0	0	0	0	2		Reference route or evolutionary path catalogued; consult gate conditions
+1	Bulbasaur	Lumiose	Yes	2	8	2	2	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+2	Ivysaur	Lumiose	Yes	0	4	0	0	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+3	Venusaur	Lumiose	Yes	0	4	0	0	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+4	Charmander	Lumiose	Yes	2	6	2	2	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+5	Charmeleon	Lumiose	Yes	0	4	0	0	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+6	Charizard	Lumiose	Yes	0	4	0	0	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+7	Squirtle	Lumiose	Yes	2	6	2	2	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+8	Wartortle	Lumiose	Yes	0	4	0	0	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+9	Blastoise	Lumiose	Yes	0	4	0	0	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+13	Weedle	Lumiose	Yes	20	2	2	1	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+14	Kakuna	Lumiose	Yes	14	4	3	3	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+15	Beedrill	Lumiose	Yes	6	2	2	2	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+16	Pidgey	Lumiose	Yes	46	4	3	3	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+17	Pidgeotto	Lumiose	Yes	8	4	1	1	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+18	Pidgeot	Lumiose	Yes	3	2	1	1	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+23	Ekans	Lumiose	Yes	10	4	2	2	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+24	Arbok	Lumiose	Yes	5	2	3	3	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+25	Pikachu	Lumiose	Yes	4	4	2	2	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+26	Raichu	Lumiose	Yes	1	4	2	2	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+35	Clefairy	Lumiose	Yes	2	6	2	2	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+36	Clefable	Lumiose	Yes	1	4	1	1	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+39	Jigglypuff	Hyperspace	Yes	0	6	1	1	1	3	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+40	Wigglytuff	Hyperspace	Yes	0	4	1	1	1	4	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+41	Zubat	Hyperspace	Yes	0	4	1	1	0	1	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+42	Golbat	Hyperspace	Yes	0	4	1	1	1	3	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+52	Meowth	Hyperspace	Yes	0	14	1	1	0	2	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+53	Persian	Hyperspace	Yes	0	4	2	2	2	4	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+56	Mankey	Hyperspace	Yes	0	4	1	1	0	1	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+57	Primeape	Hyperspace	Yes	0	2	1	1	1	3	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+63	Abra	Lumiose	Yes	8	4	2	1	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+64	Kadabra	Lumiose	Yes	2	4	1	1	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+65	Alakazam	Lumiose	Yes	1	2	1	1	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+66	Machop	Lumiose	Yes	4	4	2	2	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+67	Machoke	Lumiose	Yes	2	6	1	1	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+68	Machamp	Lumiose	Yes	1	4	1	1	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+69	Bellsprout	Lumiose	Yes	21	6	3	3	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+70	Weepinbell	Lumiose	Yes	2	6	2	2	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+71	Victreebel	Lumiose	Yes	1	4	1	1	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+79	Slowpoke	Lumiose	Yes	4	8	3	3	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+80	Slowbro	Lumiose	Yes	1	4	1	1	2		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+83	Farfetch’d	Hyperspace	Yes	0	4	2	2	0	2,3	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+92	Gastly	Lumiose	Yes	23	4	4	2	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+93	Haunter	Lumiose	Yes	10	4	2	2	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+94	Gengar	Lumiose	Yes	2	2	3	1	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+95	Onix	Lumiose	Yes	2	8	1	1	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+104	Cubone	Hyperspace	Yes	0	4	1	1	0	1	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+105	Marowak	Hyperspace	Yes	0	4	2	2	1	4	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+115	Kangaskhan	Lumiose	Yes	3	2	2	2	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+120	Staryu	Lumiose	Yes	6	4	4	3	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+121	Starmie	Lumiose	Yes	3	2	2	2	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+122	Mr. Mime	Hyperspace	Yes	0	6	1	1	1	3	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+123	Scyther	Lumiose	Yes	2	2	1	1	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+127	Pinsir	Lumiose	Yes	3	2	2	2	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+129	Magikarp	Lumiose	Yes	15	6	4	4	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+130	Gyarados	Lumiose	Yes	3	4	2	2	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+133	Eevee	Lumiose	Yes	9	6	3	2	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+134	Vaporeon	Lumiose	Yes	1	4	1	1	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+135	Jolteon	Lumiose	Yes	1	4	1	1	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+136	Flareon	Lumiose	Yes	1	4	1	1	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+137	Porygon	Hyperspace	Yes	0	4	1	1	0	3	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+142	Aerodactyl	Lumiose	Yes	0	2	2	1	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+147	Dratini	Lumiose	Yes	12	4	3	3	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+148	Dragonair	Lumiose	Yes	10	2	2	2	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+149	Dragonite	Lumiose	Yes	1	0	1	1	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+150	Mewtwo	Lumiose	Yes	0	0	1	0	0		Catalog only: current eligibility unresolved
+152	Chikorita	Lumiose	Yes	2	4	2	1	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+153	Bayleef	Lumiose	Yes	0	4	0	0	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+154	Meganium	Lumiose	Yes	0	2	0	0	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+158	Totodile	Lumiose	Yes	2	4	2	1	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+159	Croconaw	Lumiose	Yes	0	4	0	0	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+160	Feraligatr	Lumiose	Yes	0	2	0	0	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+167	Spinarak	Lumiose	Yes	10	4	2	2	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+168	Ariados	Lumiose	Yes	5	2	2	2	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+169	Crobat	Hyperspace	Yes	0	2	1	1	1	4	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+172	Pichu	Lumiose	Yes	2	2	1	1	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+173	Cleffa	Lumiose	Yes	7	2	2	2	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+174	Igglybuff	Hyperspace	Yes	0	4	1	1	0	2	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+179	Mareep	Lumiose	Yes	5	4	2	2	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+180	Flaaffy	Lumiose	Yes	4	4	2	2	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+181	Ampharos	Lumiose	Yes	1	2	1	1	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+196	Espeon	Lumiose	Yes	0	4	0	0	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+197	Umbreon	Lumiose	Yes	0	4	0	0	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+199	Slowking	Lumiose	Yes	0	4	0	0	2		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+208	Steelix	Lumiose	Yes	1	4	1	0	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+211	Qwilfish	Hyperspace	Yes	0	6	2	2	0	2,3	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+212	Scizor	Lumiose	Yes	0	2	0	0	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+214	Heracross	Lumiose	Yes	3	4	3	3	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+225	Delibird	Lumiose	Yes	4	2	2	2	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+227	Skarmory	Lumiose	Yes	3	4	2	2	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+228	Houndour	Lumiose	Yes	4	6	2	2	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+229	Houndoom	Lumiose	Yes	3	2	2	2	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+233	Porygon2	Hyperspace	Yes	0	2	2	2	1	5	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+246	Larvitar	Lumiose	Yes	12	6	3	3	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+247	Pupitar	Lumiose	Yes	0	4	0	0	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+248	Tyranitar	Lumiose	Yes	1	2	1	1	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+252	Treecko	Hyperspace	Yes	0	6	1	1	0	2	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+253	Grovyle	Hyperspace	Yes	0	4	1	1	1	2	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+254	Sceptile	Hyperspace	Yes	0	4	1	1	1	2	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+255	Torchic	Hyperspace	Yes	0	6	1	1	0	2	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+256	Combusken	Hyperspace	Yes	0	4	1	1	1	3	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+257	Blaziken	Hyperspace	Yes	0	4	1	1	1	4	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+258	Mudkip	Hyperspace	Yes	0	6	1	1	0	2	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+259	Marshtomp	Hyperspace	Yes	0	4	1	1	1	3	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+260	Swampert	Hyperspace	Yes	0	4	1	1	1	4	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+280	Ralts	Lumiose	Yes	8	2	9	5	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+281	Kirlia	Lumiose	Yes	0	6	0	0	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+282	Gardevoir	Lumiose	Yes	3	4	2	2	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+302	Sableye	Lumiose	Yes	3	2	3	3	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+303	Mawile	Lumiose	Yes	8	2	5	2	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+304	Aron	Lumiose	Yes	2	4	1	1	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+305	Lairon	Lumiose	Yes	2	6	1	1	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+306	Aggron	Lumiose	Yes	2	4	2	2	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+307	Meditite	Lumiose	Yes	2	4	1	1	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+308	Medicham	Lumiose	Yes	3	2	2	2	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+309	Electrike	Lumiose	Yes	4	4	2	2	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+310	Manectric	Lumiose	Yes	3	2	2	2	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+315	Roselia	Lumiose	Yes	2	6	1	1	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+316	Gulpin	Hyperspace	Yes	0	4	1	1	0	1	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+317	Swalot	Hyperspace	Yes	0	2	1	1	1	4	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+318	Carvanha	Lumiose	Yes	2	4	1	1	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+319	Sharpedo	Lumiose	Yes	1	2	2	1	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+322	Numel	Lumiose	Yes	2	6	1	1	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+323	Camerupt	Lumiose	Yes	1	2	1	1	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+325	Spoink	Hyperspace	Yes	0	4	1	1	0	1	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+326	Grumpig	Hyperspace	Yes	0	2	1	1	1	4	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+333	Swablu	Lumiose	Yes	13	6	3	2	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+334	Altaria	Lumiose	Yes	3	4	2	2	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+335	Zangoose	Hyperspace	Yes	0	2	1	1	0	2	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+336	Seviper	Hyperspace	Yes	0	2	1	1	0	3	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+349	Feebas	Hyperspace	Yes	1	2	2	2	0	2	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+350	Milotic	Hyperspace	Yes	0	0	0	0	2		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+352	Kecleon	Hyperspace	Yes	0	2	1	1	0	4	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+353	Shuppet	Lumiose	Yes	10	4	3	2	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+354	Banette	Lumiose	Yes	1	2	1	1	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+358	Chimecho	Hyperspace	Yes	0	2	1	1	1	3	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+359	Absol	Lumiose	Yes	9	2	3	1	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+361	Snorunt	Lumiose	Yes	2	4	1	1	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+362	Glalie	Lumiose	Yes	0	2	0	0	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+371	Bagon	Lumiose	Yes	2	4	1	1	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+372	Shelgon	Lumiose	Yes	0	2	0	0	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+373	Salamence	Lumiose	Yes	1	0	1	1	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+374	Beldum	Lumiose	Yes	2	6	1	1	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+375	Metang	Lumiose	Yes	2	2	1	1	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+376	Metagross	Lumiose	Yes	1	0	1	1	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+380	Latias	Hyperspace	Yes	0	0	1	1	0	5	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+381	Latios	Hyperspace	Yes	0	0	1	1	0	5	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+382	Kyogre	Hyperspace	Yes	0	0	1	0	0		Catalog only: current eligibility unresolved
+383	Groudon	Hyperspace	Yes	0	0	1	0	0		Catalog only: current eligibility unresolved
+384	Rayquaza	Hyperspace	Yes	0	0	1	0	0		Catalog only: current eligibility unresolved
+396	Starly	Hyperspace	Yes	0	4	1	1	0	1	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+397	Staravia	Hyperspace	Yes	0	6	1	1	1	2	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+398	Staraptor	Hyperspace	Yes	0	2	2	1	1	4	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+406	Budew	Lumiose	Yes	27	4	1	1	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+407	Roserade	Lumiose	Yes	2	4	2	2	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+427	Buneary	Lumiose	Yes	6	4	1	1	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+428	Lopunny	Lumiose	Yes	1	2	1	1	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+433	Chingling	Hyperspace	Yes	0	4	1	1	0	1	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+439	Mime Jr.	Hyperspace	Yes	0	6	1	1	0	1	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+443	Gible	Lumiose	Yes	2	4	1	1	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+444	Gabite	Lumiose	Yes	0	2	0	0	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+445	Garchomp	Lumiose	Yes	1	0	1	1	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+447	Riolu	Lumiose	Yes	8	4	8	6	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+448	Lucario	Lumiose	Yes	2	4	3	2	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+449	Hippopotas	Lumiose	Yes	2	4	1	1	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+450	Hippowdon	Lumiose	Yes	2	2	2	2	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+459	Snover	Lumiose	Yes	2	4	1	1	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+460	Abomasnow	Lumiose	Yes	1	2	1	1	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+470	Leafeon	Lumiose	Yes	1	4	1	1	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+471	Glaceon	Lumiose	Yes	1	4	1	1	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+474	Porygon-Z	Hyperspace	Yes	0	2	1	1	1	5	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+475	Gallade	Lumiose	Yes	2	2	2	1	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+478	Froslass	Lumiose	Yes	1	2	1	1	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+479	Rotom	Hyperspace	Yes	0	12	1	1	0	5	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+485	Heatran	Hyperspace	Yes	0	0	1	0	0		Catalog only: current eligibility unresolved
+491	Darkrai	Hyperspace	Yes	0	0	1	0	0		Catalog only: current eligibility unresolved
+498	Tepig	Lumiose	Yes	2	4	2	1	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+499	Pignite	Lumiose	Yes	0	4	0	0	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+500	Emboar	Lumiose	Yes	0	2	0	0	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+504	Patrat	Lumiose	Yes	27	4	5	4	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+505	Watchog	Lumiose	Yes	2	2	3	2	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+509	Purrloin	Hyperspace	Yes	0	4	1	1	0	1	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+510	Liepard	Hyperspace	Yes	0	2	1	1	1	3	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+511	Pansage	Lumiose	Yes	16	6	6	5	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+512	Simisage	Lumiose	Yes	1	4	1	1	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+513	Pansear	Lumiose	Yes	17	4	6	5	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+514	Simisear	Lumiose	Yes	1	2	1	1	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+515	Panpour	Lumiose	Yes	17	6	6	5	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+516	Simipour	Lumiose	Yes	1	4	1	1	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+517	Munna	Hyperspace	Yes	0	6	1	1	0	1	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+518	Musharna	Hyperspace	Yes	0	4	1	1	1	4	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+529	Drilbur	Lumiose	Yes	4	4	2	2	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+530	Excadrill	Lumiose	Yes	2	2	2	2	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+531	Audino	Lumiose	Yes	4	2	2	2	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+538	Throh	Hyperspace	Yes	0	4	1	1	0	3	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+539	Sawk	Hyperspace	Yes	0	4	1	1	0	3	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+543	Venipede	Lumiose	Yes	2	2	1	1	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+544	Whirlipede	Lumiose	Yes	3	2	2	2	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+545	Scolipede	Lumiose	Yes	3	2	2	2	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+551	Sandile	Lumiose	Yes	2	4	2	1	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+552	Krokorok	Lumiose	Yes	3	4	3	2	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+553	Krookodile	Lumiose	Yes	1	2	1	1	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+559	Scraggy	Lumiose	Yes	4	6	1	1	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+560	Scrafty	Lumiose	Yes	3	4	2	2	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+562	Yamask	Hyperspace	Yes	0	6	2	2	0	1,3	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+563	Cofagrigus	Hyperspace	Yes	0	2	1	1	1	4	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+568	Trubbish	Lumiose	Yes	18	4	3	2	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+569	Garbodor	Lumiose	Yes	4	2	4	3	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+582	Vanillite	Lumiose	Yes	4	2	2	2	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+583	Vanillish	Lumiose	Yes	0	4	0	0	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+584	Vanilluxe	Lumiose	Yes	1	2	1	1	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+587	Emolga	Lumiose	Yes	8	2	2	1	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+590	Foongus	Hyperspace	Yes	0	4	1	1	0	2	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+591	Amoonguss	Hyperspace	Yes	0	2	1	1	1	4	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+602	Tynamo	Lumiose	Yes	2	4	1	1	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+603	Eelektrik	Lumiose	Yes	0	4	0	0	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+604	Eelektross	Lumiose	Yes	1	2	1	1	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+607	Litwick	Lumiose	Yes	2	4	1	1	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+608	Lampent	Lumiose	Yes	2	2	1	1	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+609	Chandelure	Lumiose	Yes	1	2	1	1	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+615	Cryogonal	Hyperspace	Yes	0	2	1	1	0	3	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+618	Stunfisk	Lumiose	Yes	3	6	3	3	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+622	Golett	Hyperspace	Yes	0	4	1	1	0	3	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+623	Golurk	Hyperspace	Yes	0	2	1	1	1	4	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+638	Cobalion	Hyperspace	Yes	0	0	1	1	0	5	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+639	Terrakion	Hyperspace	Yes	0	0	1	1	0	5	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+640	Virizion	Hyperspace	Yes	0	0	1	1	0	5	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+647	Keldeo	Hyperspace	Yes	0	0	1	1	0	5	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+648	Meloetta	Hyperspace	Yes	0	0	1	1	0	5	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+649	Genesect	Hyperspace	Yes	0	0	1	1	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+650	Chespin	Lumiose	Yes	2	6	2	2	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+651	Quilladin	Lumiose	Yes	0	4	0	0	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+652	Chesnaught	Lumiose	Yes	0	4	0	0	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+653	Fennekin	Lumiose	Yes	2	6	2	2	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+654	Braixen	Lumiose	Yes	0	4	0	0	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+655	Delphox	Lumiose	Yes	0	4	0	0	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+656	Froakie	Lumiose	Yes	2	6	2	2	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+657	Frogadier	Lumiose	Yes	0	4	0	0	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+658	Greninja	Lumiose	Yes	0	4	0	0	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+659	Bunnelby	Lumiose	Yes	19	6	3	3	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+660	Diggersby	Lumiose	Yes	3	2	3	2	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+661	Fletchling	Lumiose	Yes	60	4	3	2	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+662	Fletchinder	Lumiose	Yes	10	4	3	2	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+663	Talonflame	Lumiose	Yes	4	2	2	1	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+664	Scatterbug	Lumiose	Yes	13	2	2	2	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+665	Spewpa	Lumiose	Yes	7	2	3	3	20		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+666	Vivillon	Lumiose	Yes	10	2	3	3	20		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+667	Litleo	Lumiose	Yes	3	4	2	2	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+668	Pyroar	Lumiose	Yes	3	4	2	2	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+669	Flabébé	Lumiose	Yes	42	20	2	1	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+670	Floette	Lumiose	Yes	16	20	3	2	5		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+671	Florges	Lumiose	Yes	5	20	4	4	5		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+672	Skiddo	Lumiose	Yes	2	4	1	1	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+673	Gogoat	Lumiose	Yes	3	2	2	2	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+674	Pancham	Lumiose	Yes	2	6	1	1	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+675	Pangoro	Lumiose	Yes	2	4	2	1	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+676	Furfrou	Lumiose	Yes	5	2	4	4	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+677	Espurr	Lumiose	Yes	10	6	2	2	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+678	Meowstic	Lumiose	Yes	2	6	2	1	2		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+679	Honedge	Lumiose	Yes	4	4	2	2	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+680	Doublade	Lumiose	Yes	2	4	1	1	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+681	Aegislash	Lumiose	Yes	1	2	1	1	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+682	Spritzee	Lumiose	Yes	11	4	3	2	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+683	Aromatisse	Lumiose	Yes	0	2	0	0	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+684	Swirlix	Lumiose	Yes	14	6	3	2	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+685	Slurpuff	Lumiose	Yes	0	4	0	0	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+686	Inkay	Lumiose	Yes	5	4	2	2	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+687	Malamar	Lumiose	Yes	2	2	2	2	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+688	Binacle	Lumiose	Yes	5	8	4	3	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+689	Barbaracle	Lumiose	Yes	3	4	2	2	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+690	Skrelp	Lumiose	Yes	4	4	1	1	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+691	Dragalge	Lumiose	Yes	5	2	3	3	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+692	Clauncher	Lumiose	Yes	2	4	1	1	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+693	Clawitzer	Lumiose	Yes	1	2	1	1	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+694	Helioptile	Lumiose	Yes	2	4	1	1	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+695	Heliolisk	Lumiose	Yes	1	2	1	1	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+696	Tyrunt	Lumiose	Yes	0	4	3	2	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+697	Tyrantrum	Lumiose	Yes	0	2	0	0	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+698	Amaura	Lumiose	Yes	0	6	3	2	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+699	Aurorus	Lumiose	Yes	0	2	0	0	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+700	Sylveon	Lumiose	Yes	1	4	1	1	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+701	Hawlucha	Lumiose	Yes	23	4	5	3	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+702	Dedenne	Lumiose	Yes	29	2	2	2	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+703	Carbink	Lumiose	Yes	3	4	3	2	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+704	Goomy	Lumiose	Yes	36	4	3	2	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+705	Sliggoo	Lumiose	Yes	34	4	0	0	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+706	Goodra	Lumiose	Yes	1	2	1	1	2		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+707	Klefki	Lumiose	Yes	5	2	4	3	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+708	Phantump	Lumiose	Yes	2	4	1	1	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+709	Trevenant	Lumiose	Yes	2	2	2	2	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+710	Pumpkaboo	Lumiose	Yes	8	4	4	4	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+711	Gourgeist	Lumiose	Yes	2	2	2	2	4		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+712	Bergmite	Lumiose	Yes	2	6	1	1	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+713	Avalugg	Lumiose	Yes	1	4	2	1	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+714	Noibat	Lumiose	Yes	6	6	2	2	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+715	Noivern	Lumiose	Yes	5	4	3	3	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+716	Xerneas	Lumiose	Yes	0	0	1	0	0		Catalog only: current eligibility unresolved
+717	Yveltal	Lumiose	Yes	0	0	1	0	0		Catalog only: current eligibility unresolved
+718	Zygarde	Lumiose	Yes	0	0	1	0	0		Catalog only: current eligibility unresolved
+719	Diancie	Lumiose	Yes	0	0	1	0	0		Catalog only: current eligibility unresolved
+720	Hoopa	Hyperspace	Yes	0	0	1	1	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+721	Volcanion	Hyperspace	Yes	0	0	1	1	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+739	Crabrawler	Hyperspace	Yes	0	4	1	1	0	1	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+740	Crabominable	Hyperspace	Yes	0	2	1	1	2	4	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+767	Wimpod	Hyperspace	Yes	0	4	1	1	0	1	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+768	Golisopod	Hyperspace	Yes	0	2	1	1	1	3	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+769	Sandygast	Hyperspace	Yes	0	4	2	1	0	1	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+770	Palossand	Hyperspace	Yes	0	2	1	1	1	4	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+778	Mimikyu	Hyperspace	Yes	0	2	1	1	0	3	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+780	Drampa	Lumiose	Yes	3	2	2	2	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+801	Magearna	Hyperspace	Yes	0	0	1	1	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+802	Marshadow	Hyperspace	Yes	0	0	1	1	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+807	Zeraora	Hyperspace	Yes	0	0	1	0	0		Catalog only: current eligibility unresolved
+808	Meltan	Hyperspace	Yes	0	0	1	1	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+809	Melmetal	Hyperspace	Yes	0	0	1	1	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+821	Rookidee	Hyperspace	Yes	0	4	1	1	0	1	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+822	Corvisquire	Hyperspace	Yes	0	4	1	1	1	3	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+823	Corviknight	Hyperspace	Yes	0	2	1	1	1	4	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+827	Nickit	Hyperspace	Yes	0	4	2	1	0	1	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+828	Thievul	Hyperspace	Yes	0	2	1	1	1	3	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+848	Toxel	Hyperspace	Yes	0	4	1	1	0	2	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+849	Toxtricity	Hyperspace	Yes	0	4	1	1	2	4	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+852	Clobbopus	Hyperspace	Yes	0	6	1	1	0	1	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+853	Grapploct	Hyperspace	Yes	0	4	1	1	1	4	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+863	Perrserker	Hyperspace	Yes	0	4	1	1	1	4	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+865	Sirfetch’d	Hyperspace	Yes	0	0	0	0	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+866	Mr. Rime	Hyperspace	Yes	0	2	1	1	1	4	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+867	Runerigus	Hyperspace	Yes	0	0	0	0	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+870	Falinks	Lumiose	Yes	3	2	2	2	0		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+876	Indeedee	Hyperspace	Yes	0	4	1	1	0	3	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+877	Morpeko	Hyperspace	Yes	0	2	1	1	0	3	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+900	Kleavor	Hyperspace	Yes	0	2	1	1	1	4	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+904	Overqwil	Hyperspace	Yes	0	2	0	0	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+926	Fidough	Hyperspace	Yes	0	4	1	1	0	2	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+927	Dachsbun	Hyperspace	Yes	0	2	1	1	1	3	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+931	Squawkabilly	Hyperspace	Yes	0	8	1	1	0	1	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+932	Nacli	Hyperspace	Yes	0	2	2	1	0	3	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+933	Naclstack	Hyperspace	Yes	0	6	1	1	1	3	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+934	Garganacl	Hyperspace	Yes	0	4	1	1	1	4	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+935	Charcadet	Hyperspace	Yes	0	2	1	1	0	2	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+936	Armarouge	Hyperspace	Yes	0	0	0	0	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+937	Ceruledge	Hyperspace	Yes	0	0	0	0	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+942	Maschiff	Hyperspace	Yes	0	4	1	1	0	1	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+943	Mabosstiff	Hyperspace	Yes	0	2	1	1	1	4	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+944	Shroodle	Hyperspace	Yes	0	6	1	1	0	1	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+945	Grafaiai	Hyperspace	Yes	0	4	1	1	1	3	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+951	Capsakid	Hyperspace	Yes	0	4	1	1	0	2	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+952	Scovillain	Hyperspace	Yes	0	2	1	1	1	3	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+957	Tinkatink	Hyperspace	Yes	0	4	1	1	0	2	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+958	Tinkatuff	Hyperspace	Yes	0	4	1	1	1	3	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+959	Tinkaton	Hyperspace	Yes	0	2	1	1	1	4	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+967	Cyclizar	Hyperspace	Yes	0	2	1	1	0	4	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+969	Glimmet	Hyperspace	Yes	0	4	1	1	0	3	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+970	Glimmora	Hyperspace	Yes	0	2	1	1	1	4	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+971	Greavard	Hyperspace	Yes	0	4	1	1	0	1	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+972	Houndstone	Hyperspace	Yes	0	2	1	1	1	4	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+973	Flamigo	Hyperspace	Yes	0	2	1	1	0	4	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+977	Dondozo	Hyperspace	Yes	0	2	1	1	0	4	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+978	Tatsugiri	Hyperspace	Yes	0	6	2	1	0	4	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+979	Annihilape	Hyperspace	Yes	0	0	0	0	1		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+996	Frigibax	Hyperspace	Yes	0	2	1	1	0	5	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+997	Arctibax	Hyperspace	Yes	0	2	1	1	1	5	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+998	Baxcalibur	Hyperspace	Yes	0	2	1	1	1	5	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+999	Gimmighoul	Hyperspace	Yes	0	2	2	2	0	5	Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required
+1000	Gholdengo	Hyperspace	Yes	0	0	0	0	2		Reviewed direct route or species-level evolutionary path; gate/resource/form checks still required

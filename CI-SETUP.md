@@ -1,10 +1,10 @@
 # Free browser-validation setup for Beta
 
-CI infrastructure is now included in the full dev.16 release. Retain it in future releases; no real saves are needed.
+CI infrastructure is now included in the full dev.17 release. Retain it in future releases; no real saves are needed.
 
 ## Install (manual, repository owner)
 
-1. Ensure dev.16 is uploaded at the root of the **Beta** branch. Extract this ZIP, including the hidden `.github` directory. Its files must be merged into that same root (not into a folder named `za-ci-addon`).
+1. Ensure dev.17 is uploaded at the root of the **Beta** branch. Extract this ZIP, including the hidden `.github` directory. Its files must be merged into that same root (not into a folder named `za-ci-addon`).
 2. Add `.github/workflows/validation.yml`, `tests/ci/` and this setup document using GitHub's file upload or your normal Git workflow. On the web UI, check that the workflow is actually at `.github/workflows/validation.yml`; if the hidden directory was skipped, create that exact path with Add file > Create new file and paste the YAML content. Do not replace the app's existing root `package.json` with the nested testing package.
 3. Open the repository's **Actions** tab. If actions are disabled, enable GitHub Actions in Settings > Actions > General (owner access required). The workflow runs after a push to Beta and on pull requests targeting Beta. Manual Run workflow is normally available once the workflow exists on the default branch; it is not required for the Beta push trigger.
 4. Open the latest **Validate Pokémon Z-A Companion** run. Expand the failing step if a check is red. Provide the run link or error log for diagnosis. A green check means that exact commit passed these checks, not that all gameplay behavior is verified.

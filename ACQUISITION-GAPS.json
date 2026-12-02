@@ -1,0 +1,32 @@
+{
+  "curated": 545,
+  "reviewed": 471,
+  "rawSlots": 2369,
+  "evolutionPaths": 242,
+  "baseDex": 232,
+  "dlcAdditional": 132,
+  "reviewedDirectSpecies": 310,
+  "baseReach": 227,
+  "allReach": 353,
+  "baseGaps": [
+    "Mewtwo",
+    "Xerneas",
+    "Yveltal",
+    "Zygarde",
+    "Diancie"
+  ],
+  "allGaps": [
+    "Mewtwo",
+    "Xerneas",
+    "Yveltal",
+    "Zygarde",
+    "Diancie",
+    "Kyogre",
+    "Groudon",
+    "Rayquaza",
+    "Heatran",
+    "Darkrai",
+    "Zeraora"
+  ],
+  "note": "Species-level graph reachability is not proof of obtainable evolution resources, form compatibility, earliest mission, or current eligibility."
+}

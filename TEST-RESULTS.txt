@@ -1,4 +1,3 @@
-Dev.16 — actual local Node validation (Node 22.16.0)
 Syntax checks: PASS
 
 ## Dev.14 baseline policy
@@ -10,6 +9,9 @@ PASS dev.15: shared temporary exception, stronger upgrade restores family, domin
 ## Current dev.16 training and anti-starvation policy
 PASS dev.16: bounded evolution milestones, repeated temporary-score increases cannot starve target, incremental distant milestone, capture obedience, equal-level comparison, locked roster and nature/moves coherence.
 
+## Dev.17 acquisition audit
+PASS dev.17: early city gates, weather, conservative rooftop gates, regional form trade requirements, first fossil exclusivity, completed quest exclusions, fixed Alpha gate, DLC trade/portal separation, profile and catalog coverage.
+
 ## Battle builds
 PASS dev.12: 25 natures, rounded effective stats, Hyper Training, owned mint legality, EV preservation and mixed plans; 340 referenced move IDs; Mega/held rescoring; independent targets; unknown checkpoint gate.
 
@@ -18,11 +20,10 @@ PASS actual snapshot 1: 51 owned; auto checkpoint unknown; 15 manual checkpoints
 PASS: 1 actual snapshots, 15 optimizer runs, 6 party stat vectors matched decoded in-game stats. No real DLC completion claimed.
 
 Browser tests: separate command, node test-browser-dev14.mjs [save]. Historical tests retain old count/cache/policy expectations.
-PASS: fabricated binary import, corruption rejection, locked finale and two recommendation outputs. No private saves used.
-
 PASS dev.16: bounded evolution milestones, repeated temporary-score increases cannot starve target, incremental distant milestone, capture obedience, equal-level comparison, locked roster and nature/moves coherence.
 PASS private MM7/X: Alpha Victreebel temporary in owned; owned Lv.21 Larvitar -> Lv.30 Pupitar (9 levels) in obtainable; Tyranitar Lv.55 next.
 Owned IDs: 159, 281, 448, 214, 130, 71; effort IDs: 160, 282, 448, 247, 130, 229
 PASS four simulated temporary-level escalation scenarios (25/40/60/90); stationary Larvitar still receives Lv.30 Pupitar plan.
+PASS: fabricated binary import, corruption rejection, locked finale and two recommendation outputs. No private saves used.
 
-Browser and offline: pending actual GitHub Actions run after deployment. Android: manual.
+Local Chromium smoke: BLOCKED (not a pass). Browser reports 127.0.0.1 is blocked by organization policy before app load. GitHub browser/mobile/offline validation pending deployment.
