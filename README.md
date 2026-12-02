@@ -1,12 +1,12 @@
-# Pokémon Legends: Z-A Companion v1.1.0-dev.15
+# Pokémon Legends: Z-A Companion v1.1.0-dev.16
 
-Full standalone Beta-root release based on accepted dev.14, with integrated public-repository CI. Locked main-story finale: Feraligatr, Gardevoir, Lucario, Garchomp, Tyranitar, Charizard. Postgame/DLC targets separate and provisional. No GitHub writes.
+Full standalone Beta-root release. Upgrade directly from dev.14 (or dev.15). Locked main-story finale: Feraligatr, Gardevoir, Lucario, Garchomp, Tyranitar, Charizard. Postgame/DLC targets separate and provisional. No GitHub writes.
 
 ## Install
-Extract the ZIP contents into the existing Beta branch root, preserving artwork/. All modules must travel together; no build step or dependency installation. Serve via HTTPS or localhost. Refresh until header shows dev.15. Keep previous deployment for rollback. Save access remains read-only and local.
+Extract ZIP contents into the existing Beta branch root, preserving artwork/, tests/ and the hidden .github/ directory. All modules must travel together; no build step or dependency installation is needed to use the PWA. Serve via HTTPS or localhost. Refresh until header shows dev.16. Keep previous deployment for rollback. Save access remains read-only and local.
 
 ## Changes
-See DEV15-AUDIT.md for the shared temporary replacement and nature-display changes; DEV14-AUDIT.md, DATA-AUDIT.json, ACQUISITION-COVERAGE.tsv, ACQUISITION-ROUTES.tsv and TEST-RESULTS.txt. Current recommendation tables preserve the locked development paths, distinguish obedience, permit substantial temporary battle-ready substitutes, prefer fixed Alphas, and compare effective nature, moves, cooldown, held items and Mega forms. Corrected story and TM gates and audited all 364 base profiles. Important limitations remain in exact encounter objectives and real-time combat modeling.
+See DEV16-AUDIT.md for the anti-starvation development policy and concrete training/evolution milestones, DEV15-AUDIT.md for simplified nature labels, and DEV14-AUDIT.md for earlier data corrections. The effort table can reserve an eligible target family's development slot even when a temporary battle choice is stronger. The first table still compares practical owned, obedient candidates. Exact acquisition and battle-model limitations remain.
 
 ## Tests
-Node 22+: `npm test` for new policy suite, `node test-all.mjs [path/to/save]` for current regression suite, `node verify-package.mjs` for content integrity. `CHROME_PATH=/path/to/chromium node test-browser-dev14.mjs [path/to/save]` for optional browser smoke. GitHub Actions (Ubuntu 24.04) runs browser/mobile/offline tests automatically after deployment; dev.14 passed, dev.15 browser run pending. No private save fixtures included. Historical test scripts document earlier versions and may have obsolete expectations. app.js/data.json are inherited legacy files; index.html uses app.mjs.
+Node 22+: `npm test` for current engine suites; `node test-all.mjs [path/to/save]` for private checkpoint tests; `node verify-package.mjs` for package integrity. `node test-dev16.mjs [path/to/the-specific-reported-save]` for the MM7 regression. GitHub Actions (Ubuntu 24.04, Playwright 1.56.1) runs browser/mobile/offline tests automatically after deployment. Dev.16 browser execution pending. No private save fixtures included. Historical test scripts document earlier versions and may have obsolete expectations. app.js/data.json are inherited legacy files; index.html uses app.mjs.

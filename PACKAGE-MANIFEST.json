@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0-dev.15",
+  "version": "1.1.0-dev.16",
   "files": [
     {
       "path": ".github/workflows/validation.yml",
@@ -18,8 +18,8 @@
     },
     {
       "path": "CI-SETUP.md",
-      "bytes": 3695,
-      "sha256": "531fa10502a1cb68f500cb8ff18a531348ff9a33f1794ec0f57a7ad47ed5f007"
+      "bytes": 3733,
+      "sha256": "72292b28d4eb685ae50e059271d0ca0aa9d536f1fe6eca644409cec9ba92a19b"
     },
     {
       "path": "DATA-AUDIT.json",
@@ -50,6 +50,11 @@
       "path": "DEV15-AUDIT.md",
       "bytes": 3269,
       "sha256": "ebe4d74bd787fd09fe965e3fdc6c4f2faa0b816e7220d87a5aaae84bb68e7da9"
+    },
+    {
+      "path": "DEV16-AUDIT.md",
+      "bytes": 5719,
+      "sha256": "6bb8b44cd2bf205580cca739f4699588758a23d8c616c3870f9c346d8cb753ee"
     },
     {
       "path": "DEV7-AUDIT.md",
@@ -83,18 +88,18 @@
     },
     {
       "path": "README.md",
-      "bytes": 1813,
-      "sha256": "3330cd9ac80b0b652771c71b22363039ededa8c884ed60c931faf7c489bb4406"
+      "bytes": 1713,
+      "sha256": "4cd6ee6673708ef15fecd14bce1a631db42b9ad18b798767c87c6e20391422dd"
     },
     {
       "path": "README.txt",
       "bytes": 410,
-      "sha256": "ee6948e77c08396d5097b15ff534e58c6741d1205ae2b359363cecee61ce0150"
+      "sha256": "cd0faef933650393d6214c8b6a4db9d82c3b282beb7f430e9e740fd13c002a42"
     },
     {
       "path": "TEST-RESULTS.txt",
-      "bytes": 1594,
-      "sha256": "af7bdbdd0531772b6498571b2353b463ebaef764140f48da2bc8ff4977dc73bd"
+      "bytes": 2287,
+      "sha256": "62daed9ffac93e2c596e1936607e096971d275118fc98f485c2efec041e7e6a1"
     },
     {
       "path": "acquisition.mjs",
@@ -108,8 +113,8 @@
     },
     {
       "path": "app.mjs",
-      "bytes": 25088,
-      "sha256": "79f11a02f8a7d44bb30453c4569dc14648e6e9b90a0187e142472efb03818833"
+      "bytes": 25574,
+      "sha256": "5503a8f7400cd4bdbd4b47c7a2b32a1e3099742058b2e70fef14836a932e6115"
     },
     {
       "path": "artwork/158.png",
@@ -249,7 +254,7 @@
     {
       "path": "guide.mjs",
       "bytes": 13020,
-      "sha256": "520e8ead7c8ea67666710805bc6d1a7ae0f4f7e8c8d9efab9eb6fefe9ddf8030"
+      "sha256": "aa41ad96f8007cc7de3a12aead43fb5008468c23b9ce60cd36e578445fd1d61d"
     },
     {
       "path": "held-items.mjs",
@@ -303,13 +308,13 @@
     },
     {
       "path": "optimizer.mjs",
-      "bytes": 28600,
-      "sha256": "ac671f41c4e8cf73643754475ab76226bc9a6a38ed569446174b6faa62442a90"
+      "bytes": 33102,
+      "sha256": "b7bb7777d7020e61024c8721d15f3c172bfae8721d0664a3be69070408480971"
     },
     {
       "path": "package.json",
       "bytes": 279,
-      "sha256": "8388e1da2656c9f182fceb78d5e6f6332445ebe2122c5c92d3e2ec8f408a45ad"
+      "sha256": "6c87d0aaafa66de5e9c76b1f52bdbe1d12e6c5beb26cf542f91285fd00fa00d5"
     },
     {
       "path": "save-parser.mjs",
@@ -324,7 +329,7 @@
     {
       "path": "sw.js",
       "bytes": 1899,
-      "sha256": "0e196186f645bea28c6a417f20da5dfa8cce702069584ec87f5c0cc6bfc70c83"
+      "sha256": "b698314521127e94fea309b55de28284810454bd218d75836566af5ae03bd4b4"
     },
     {
       "path": "test-acquisition-dev8.mjs",
@@ -333,8 +338,8 @@
     },
     {
       "path": "test-all.mjs",
-      "bytes": 1232,
-      "sha256": "b1fe93627678779882768551349afff9dfe0a86fcdb729140468f72faab9281b"
+      "bytes": 1313,
+      "sha256": "3a4debe7bb6dd7aab81b6a1fed5667c386d2fc26d40da7b06e7c736f3442911b"
     },
     {
       "path": "test-browser-dev12.mjs",
@@ -370,6 +375,11 @@
       "path": "test-dev15.mjs",
       "bytes": 3139,
       "sha256": "c211695671832e2efb41d9b7454b82f59d0913e12888ee7cde9194722b11b33c"
+    },
+    {
+      "path": "test-dev16.mjs",
+      "bytes": 5245,
+      "sha256": "d49cacbe352c237d6f5812158f5d24e1a81a2e01551a7a333ef0b018f50733fd"
     },
     {
       "path": "test-dev5.mjs",
@@ -413,8 +423,8 @@
     },
     {
       "path": "tests/ci/browser.spec.mjs",
-      "bytes": 3889,
-      "sha256": "334cd048d2e0b3c0e6133c1247efed423f6edc2962b4a3d6012a93ba7c7faf29"
+      "bytes": 4212,
+      "sha256": "c34f86d850b4acfb379f22627351f319a844bc8864bde1c5445886a831410916"
     },
     {
       "path": "tests/ci/fixture-check.mjs",
@@ -448,8 +458,8 @@
     },
     {
       "path": "verify-package.mjs",
-      "bytes": 1039,
-      "sha256": "0fa817eb3277a8c4980ea406ac5ca9533b05f989be74000557d8ab59c272a68b"
+      "bytes": 1073,
+      "sha256": "7f3ff47935a69cb60d6448bb9fc0b08d9def7c59dd3a0f42c4194b0385c8e59c"
     },
     {
       "path": "za-moves.mjs",

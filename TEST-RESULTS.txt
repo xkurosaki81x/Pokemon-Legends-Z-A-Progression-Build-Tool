@@ -1,10 +1,14 @@
+Dev.16 — actual local Node validation (Node 22.16.0)
 Syntax checks: PASS
 
 ## Dev.14 baseline policy
 PASS dev.14: stable six across independent checkpoint scenarios; pre-finale TM cutoff; one Mega; gift choice and 30 registrations; Alpha mastery/obedience; ordinary above-cap development; field/traversal gates; nature/cooldown; 364 reference fingerprints; cached files exist.
 
-## Current dev.15 shared replacement policy
+## Historical dev.15 helper and nature regression
 PASS dev.15: shared temporary exception, stronger upgrade restores family, dominated recapture, disobedient protected family, nature/move coherence and simple UI labels.
+
+## Current dev.16 training and anti-starvation policy
+PASS dev.16: bounded evolution milestones, repeated temporary-score increases cannot starve target, incremental distant milestone, capture obedience, equal-level comparison, locked roster and nature/moves coherence.
 
 ## Battle builds
 PASS dev.12: 25 natures, rounded effective stats, Hyper Training, owned mint legality, EV preservation and mixed plans; 340 referenced move IDs; Mega/held rescoring; independent targets; unknown checkpoint gate.
@@ -14,6 +18,11 @@ PASS actual snapshot 1: 51 owned; auto checkpoint unknown; 15 manual checkpoints
 PASS: 1 actual snapshots, 15 optimizer runs, 6 party stat vectors matched decoded in-game stats. No real DLC completion claimed.
 
 Browser tests: separate command, node test-browser-dev14.mjs [save]. Historical tests retain old count/cache/policy expectations.
-PASS dev.15: shared temporary exception, stronger upgrade restores family, dominated recapture, disobedient protected family, nature/move coherence and simple UI labels.
-PASS private MM7/X reproduction: obedient Larvitar omitted in both, Alpha Victreebel temporary in owned plan, Tyranitar locked.
 PASS: fabricated binary import, corruption rejection, locked finale and two recommendation outputs. No private saves used.
+
+PASS dev.16: bounded evolution milestones, repeated temporary-score increases cannot starve target, incremental distant milestone, capture obedience, equal-level comparison, locked roster and nature/moves coherence.
+PASS private MM7/X: Alpha Victreebel temporary in owned; owned Lv.21 Larvitar -> Lv.30 Pupitar (9 levels) in obtainable; Tyranitar Lv.55 next.
+Owned IDs: 159, 281, 448, 214, 130, 71; effort IDs: 160, 282, 448, 247, 130, 229
+PASS four simulated temporary-level escalation scenarios (25/40/60/90); stationary Larvitar still receives Lv.30 Pupitar plan.
+
+Browser and offline: pending actual GitHub Actions run after deployment. Android: manual.

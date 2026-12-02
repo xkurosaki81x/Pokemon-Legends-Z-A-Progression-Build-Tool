@@ -38,6 +38,10 @@ test('guide, import, two tables, cache upgrade and offline re-import',async({pag
  for(const file of ['index.html','optimizer.mjs','battle-build.mjs','save-parser.mjs','app.mjs','style.css','158.png'])expect(cached).toContain(file);
  await importFixture(page);
  const tables=page.locator('#phase .build-table');await expect(tables.nth(1)).toContainText('Lucario');await expect(tables.nth(1)).toContainText('Above current obedience limit');
+ await page.locator('[data-field=mission]').selectOption('7');
+ await expect(page.locator('#phase .build-table')).toHaveCount(2);
+ await expect(page.locator('#phase .build-table').nth(1)).toContainText('Pupitar');
+ await expect(page.locator('#phase .build-table').nth(1)).toContainText('Next finale milestone: Tyranitar');
  // A corrupt import must preserve the last validated snapshot.
  await page.locator('[data-tab=smart]').click();const corrupt=syntheticSave();corrupt[100]^=1;
  await page.locator('#file').setInputFiles({name:'ci-corrupt',mimeType:'application/octet-stream',buffer:corrupt});
