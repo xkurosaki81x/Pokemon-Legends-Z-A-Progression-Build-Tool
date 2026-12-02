@@ -28,6 +28,9 @@ test('guide, import, two tables, cache upgrade and offline re-import',async({pag
  await expect(page.locator('#version')).toContainText(version);
  await expect(page.locator('#phase .build-table')).toHaveCount(1);
  await expect(page.locator('#phase')).toContainText(finale);
+ await expect(page.locator('#phase')).toContainText('Recommended nature:');
+ await expect(page.locator('#phase')).toContainText('Current nature:');
+ await expect(page.locator('#phase')).not.toContainText('Compared training target:');
  await expect(page.locator('#phase')).toContainText('Projected stats');
  await expect.poll(()=>page.evaluate(()=>!!navigator.serviceWorker.controller),{timeout:30000}).toBe(true);
  const keys=await page.evaluate(()=>caches.keys());expect(keys).toContain(cache);expect(keys).not.toContain('za-root-ci-stale');

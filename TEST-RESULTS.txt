@@ -1,7 +1,19 @@
-DEV14 CURRENT-TURN VALIDATION
+Syntax checks: PASS
+
+## Dev.14 baseline policy
 PASS dev.14: stable six across independent checkpoint scenarios; pre-finale TM cutoff; one Mega; gift choice and 30 registrations; Alpha mastery/obedience; ordinary above-cap development; field/traversal gates; nature/cooldown; 364 reference fingerprints; cached files exist.
+
+## Current dev.15 shared replacement policy
+PASS dev.15: shared temporary exception, stronger upgrade restores family, dominated recapture, disobedient protected family, nature/move coherence and simple UI labels.
+
+## Battle builds
 PASS dev.12: 25 natures, rounded effective stats, Hyper Training, owned mint legality, EV preservation and mixed plans; 340 referenced move IDs; Mega/held rescoring; independent targets; unknown checkpoint gate.
+
+## Actual save snapshots
 PASS actual snapshot 1: 51 owned; auto checkpoint unknown; 15 manual checkpoints; corruption rejected; file unchanged.
 PASS: 1 actual snapshots, 15 optimizer runs, 6 party stat vectors matched decoded in-game stats. No real DLC completion claimed.
-PASS: all JS/MJS syntax checks; service worker cache asset paths exist.
-BLOCKED: Chromium localhost navigation: 127.0.0.1 is blocked / Your organization does not allow you to view this site. UI/offline/Android verification pending.
+
+Browser tests: separate command, node test-browser-dev14.mjs [save]. Historical tests retain old count/cache/policy expectations.
+PASS dev.15: shared temporary exception, stronger upgrade restores family, dominated recapture, disobedient protected family, nature/move coherence and simple UI labels.
+PASS private MM7/X reproduction: obedient Larvitar omitted in both, Alpha Victreebel temporary in owned plan, Tyranitar locked.
+PASS: fabricated binary import, corruption rejection, locked finale and two recommendation outputs. No private saves used.

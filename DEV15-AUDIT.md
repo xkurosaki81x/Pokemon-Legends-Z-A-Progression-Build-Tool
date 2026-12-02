@@ -1,0 +1,16 @@
+# Dev.15 — consistent progression options and simplified nature display
+
+Baseline: full dev.14 plus the public-repository CI add-on, pinned to Ubuntu 24.04 (the dev.14 GitHub workflow passed on this runner). No GitHub writes.
+
+## MM7 / Rank X reproduction
+The supplied 51-Pokémon snapshot reproduced the report: Larvitar (Lv.21, obedience Lv.20, Bashful) was obedient, yet its score (~75.1) lost to owned Alpha Victreebel (~108.9) under the dev.14 temporary replacement rule. Dev.14 then forced Larvitar back in its second table. This was a selection-policy inconsistency, not a save or rank bug.
+
+Dev.15 carries the first table's temporary decision into the second table. The displaced family is not forced back unless a currently attainable legal build reaches the temporary replacement's modeled score. This is a chosen heuristic, not a guarantee of superior actual combat. Wrong branches of locked target families remain excluded. A separately disobedient protected family remains eligible in the effort table. The locked base-game six remain independent of progress. The first table retains the prior 20% individual / 3% (minimum 12 points) team-score temporary rule. The second table compares more candidates without forcing back a displaced weaker build. A new capture matching an owned specimen's recommended form/Alpha status is removed when the owned build has at least equal raw score, no obedience disadvantage and no extra resource requirements. This heuristic can prune a different move-coverage variant; further team-wide dominance refinement remains possible.
+
+Private save replay, MM7/X: owned Croconaw, Kirlia, Lucario, Heracross, Gyarados (evolve obedient boxed Magikarp), Victreebel (evolve owned Alpha Bellsprout). Obtainable Croconaw, Kirlia, Lucario, owned Alpha Gyarados (disobedient), fixed Alpha Houndoom (disobedient), owned Pidgeot (disobedient). Larvitar absent from both; Tyranitar remains locked. Lists are modeled recommendations, not confirmed universally optimal teams.
+
+## Nature presentation
+Only Current nature (effective stat nature, unknown for uncaught Pokémon) and Recommended nature (including boost/drop) are displayed as primary nature fields. A required owned mint is shown when applicable. Stats/EVs are collapsed into optional details. The separate compared training target is removed from the table. Moves continue to be rescored using the same selected nature, legal EVs, held effects and planned Mega stats. Current builds still restrict executable nature changes to owned mints; no complete mint-shop gate or reroll model is claimed. Physical coverage can remain on Modest if justified by modeled team performance.
+
+## Verification and limitations
+New synthetic-policy regression, private MM7/X reproduction, dev.14 baseline checks, battle-build tests, 15 manual checkpoint runs on one actual save, 6 actual party stat vectors, corruption rejection, original save unchanged, synthetic CI fixture, JS syntax and package integrity. No real save bundled. Browser/mobile/offline tests are configured, but dev.15 has not run in GitHub Actions until the owner uploads. Actual Android testing remains manual. No new acquisition/mission/DLC data audit is claimed in this focused release; dev.14's outstanding gaps remain.
