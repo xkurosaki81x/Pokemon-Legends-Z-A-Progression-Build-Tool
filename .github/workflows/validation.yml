@@ -14,7 +14,7 @@ jobs:
   validation:
     # Standard hosted Linux runners are free for public repositories.
     if: github.event.repository.private == false
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
