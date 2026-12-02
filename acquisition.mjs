@@ -27,7 +27,7 @@ const ordinary=[
 '714:44:45:n 653:20:25 371:44:45 334:46:47 715:48:49:n 333:44:45',
 '133:48:49 676:48:51 780:49:51:d 115:50:51 531:50:51 35:48:50:n 173:49:50:n',
 '306:54:55 560:54:56 569:53:55 1:53:54 152:54:55 407:53:54 282:53:54 4:53:54 498:54:55 450:54:55 448:54:55 7:53:54 158:54:55 687:54:55 691:53:54'];
-export const zoneGate=[3,5,5,5,5,5,10,10,10,10,14,14,14,19,19,24,24,30,30,39];
+export const zoneGate=[3,5,5,5,5,5,10,10,10,10,15,15,15,20,20,25,25,30,30,39];
 const zoneRankCap=[0,0,0,0,0,0,60,60,60,60,65,65,65,70,70,75,75,80,80,100];
 const zoneRankName={60:"F",65:"E",70:"D",75:"C",80:"B",100:"A"};
 const alpha=[
@@ -36,7 +36,7 @@ const alpha=[
 export const records=[];
 function add(species,mission,where,lo,hi,opts={}){records.push({species,mission,where,lo:lo??null,hi:hi??null,status:lo?'reviewed':'catalog-only',...opts});}
 const when={d:'Daytime',n:'Nighttime',f:'Female form',m:'Male form'};
-function zoneRows(rows,isAlpha){rows.forEach((s,i)=>s.split(' ').forEach(v=>{const [id,lo,hi,time,special]=v.split(':');const zone=i+1,kind=isAlpha?(zone===20?'random-alpha-pool':'fixed-alpha'):'ordinary';const condition=[isAlpha?(zone===20?'Randomized central Alpha pool; reset spawns to find species':'Fixed Alpha after SM001'):null,when[time],isAlpha&&+id===678?'Day female; night male':null,zoneRankCap[i]?`Rank ${zoneRankName[zoneRankCap[i]]} required`:null].filter(Boolean).join('; ');add(+id,isAlpha?Math.max(5,zoneGate[i]):zoneGate[i],`Wild Zone ${zone}`,+lo,+hi,{zone,alpha:isAlpha,encounterKind:kind,condition,source:`https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_${zone}`,...(special?{special:+special}:{}),...(zoneRankCap[i]?{minRankCap:zoneRankCap[i]}:{})});}));}
+function zoneRows(rows,isAlpha){rows.forEach((s,i)=>s.split(' ').forEach(v=>{const [id,lo,hi,time,special]=v.split(':');const zone=i+1,kind=isAlpha?(zone===20?'random-alpha-pool':'fixed-alpha'):'ordinary';const condition=[isAlpha?(zone===20?'Randomized central Alpha pool; reset spawns to find species':'Fixed Alpha after SM001'):null,when[time],isAlpha&&+id===678?'Day female; night male':null,zoneRankCap[i]?`Rank ${zoneRankName[zoneRankCap[i]]} required`:null].filter(Boolean).join('; ');add(+id,zoneGate[i],`Wild Zone ${zone}`,+lo,+hi,{zone,alpha:isAlpha,encounterKind:kind,condition,source:`https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_${zone}`,...(special?{special:+special}:{}),...(zoneRankCap[i]?{minRankCap:zoneRankCap[i]}:{})});}));}
 zoneRows(ordinary,false);zoneRows(alpha,true);
 // Repeatable city encounters. Mission 5 is a conservative early-free-exploration floor.
 const city=(id,m,where,lo,hi,condition,source,opts={})=>add(id,m,where,lo,hi,{encounterKind:'ordinary',condition,source,...opts});
@@ -62,7 +62,7 @@ gift(650,6,7,'SM007 · Chespin gift',14,'After MM5; complete side mission');
 gift(653,6,8,'SM008 · Fennekin gift',14,'After MM5; complete side mission');
 gift(656,17,9,'SM009 · Froakie gift',14,'After MM5; documented Roto-Glide route after MM16');
 gift(179,6,17,'SM017 · shiny Mareep',11,'One-time quest encounter; exact opening objective pending',{futureOnly:true});
-for(const id of [1,4,7])gift(id,9,22,'SM022 · choose ONE Kanto starter',5,'After MM8 promotion; register 30 species; one gift choice',{exclusive:'kanto',futureOnly:true,source:'https://advent.serebii.net/legendsz-a/sidemissions/acallfrommable.shtml'});
+for(const id of [1,4,7])gift(id,9,22,'SM022 · choose ONE Kanto starter',5,'After MM8 promotion; register 30 species; one gift choice',{exclusive:'kanto',requiresRegistered:30,source:'https://advent.serebii.net/legendsz-a/sidemissions/acallfrommable.shtml'});
 gift(447,11,24,'SM024 · trade Abra',25,'After rival battle in MM10; trade Abra',{tradeFor:63,source:'https://www.serebii.net/legendsz-a/sidemissions/anabraplaymate.shtml'});
 // Fossil purchases and restoration repeatable after the introductory quest.
 for(const [id,item,cost] of [[142,'Old Amber',50000],[696,'Jaw Fossil',20000],[698,'Sail Fossil',20000]])add(id,11,`Research Lab · restore ${item}`,20,20,{encounterKind:'fossil',requiresCompletedQuest:27,minMoney:cost,condition:`After SM027; ${item} ₽${cost.toLocaleString('en-US')} (first Jaw/Sail choice free during quest)`,source:'https://www.serebii.net/legendsz-a/sidemissions/restoredfromafossil.shtml'});
@@ -128,14 +128,18 @@ export const dlcFutureRecords=[...new Map(hyperspaceSlots.filter(x=>!x.alpha).ma
 export {referenceSlots,evolutionRoutes,baseDex,dlcDex};
 export const acquisitionCatalog=[...records,...referenceSlots];
 for(const r of records){if(r.status==='reviewed'&&!data.has(r.species)){r.status='catalog-only';r.reason='Species profile not yet bundled';}}
+// Dev.14: guaranteed Alpha mastery move, from PKHeX personal_za (blob 022653cf69cc732a73f5200087ff167599200ef5).
+const alphaMove=new Map('16:369 129:56 120:58 661:129 667:422 167:91 69:92 544:317 25:231 229:188 688:404 662:369 323:444 552:332 678:85 310:423 319:428 505:441 24:89 80:58 693:58 460:414 713:444 709:157 70:412 530:411 15:200 711:126 354:605 181:605 668:528 303:444 373:89 428:370 35:94 676:428 659:414'.split(' ').map(x=>x.split(':').map(Number)));
+for(const r of records.filter(r=>r.encounterKind==='fixed-alpha')) {r.special=alphaMove.get(r.species)??r.special; r.source='https://www.serebii.net/legendsz-a/alphapokemon.shtml';}
 export function availableRecords(ctx,save,{future=false,development=false}={}){
  const owned=[...(save?.party??[]),...(save?.boxes??[])];
  return records.filter(r=>{
-  if(r.status!=='reviewed'||r.mission==null||ctx.mission<r.mission||(r.lo>ctx.cap&&!(development&&r.encounterKind==='fixed-alpha'))||(!future&&r.futureOnly)||(!future&&r.minRankCap&&ctx.cap<r.minRankCap))return false;
+  if(!Number.isInteger(ctx.mission)||ctx.mission<1||r.status!=='reviewed'||r.mission==null||ctx.mission<r.mission||(r.lo>ctx.cap&&!development&&!future)||(!future&&r.futureOnly)||(!future&&r.minRankCap&&ctx.cap<r.minRankCap))return false;
   if((r.encounterKind==='special-scan'||r.encounterKind==='hyperspace'&&r.tier===5)&&!future)return false;
   if(r.dlc){const d=ctx.dlc??dlcProgress(save);if(!future&&(!d.started||r.tier&&r.tier>d.tier))return false;if(future&&ctx.mission!==43)return false;if(!future&&r.conditional&&r.sideMission&&!(save?.sideQuests?.[r.sideMission]>0&&save.sideQuests[r.sideMission]<255))return false;}
   if(r.alpha&&!ctx.alpha&&r.sideMission!==1)return false;
   if(r.requiresTM&&!future&&!save?.inventory?.some(i=>i.tm===r.requiresTM&&i.count>0))return false;
+  if(r.exclusive==='kanto'&&!future){if(!save)return false;const q=save.sideQuests?.[22];if(!Number.isInteger(q)||q>=255||q<0)return false;const n=save.registeredSpecies??new Set(owned.filter(m=>!m.egg&&baseDex.includes(m.species)).map(m=>m.species)).size;if(q===0&&n<30)return false;}
   if(r.oneOff&&owned.some(m=>m.species===r.species&&(!r.alpha||m.alpha)))return false;
   if(r.sideMission&&!future){const v=save?.sideQuests?.[r.sideMission];if(!Number.isInteger(v)||v<0||v>=255)return false;}
   if(r.requiresCompletedQuest&&!future&&save?.sideQuests?.[r.requiresCompletedQuest]!==255)return false;

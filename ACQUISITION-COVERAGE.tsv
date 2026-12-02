@@ -236,18 +236,18 @@ Dex ID	Species	Dex	Base profile	Base reference slots	DLC reference slots	Curated
 41	Zubat	Hyperspace	Yes	0	4	1	1	0	1	Reference route or evolutionary path catalogued; consult gate conditions
 42	Golbat	Hyperspace	Yes	0	4	1	1	1	3	Reference route or evolutionary path catalogued; consult gate conditions
 52	Meowth	Hyperspace	Yes	0	14	1	1	0	2	Reference route or evolutionary path catalogued; consult gate conditions
-53	Persian	Hyperspace	Yes	0	4	2	2	2	4,4	Reference route or evolutionary path catalogued; consult gate conditions
+53	Persian	Hyperspace	Yes	0	4	2	2	2	4	Reference route or evolutionary path catalogued; consult gate conditions
 56	Mankey	Hyperspace	Yes	0	4	1	1	0	1	Reference route or evolutionary path catalogued; consult gate conditions
 57	Primeape	Hyperspace	Yes	0	2	1	1	1	3	Reference route or evolutionary path catalogued; consult gate conditions
-83	Farfetch’d	Hyperspace	Yes	0	4	2	2	0	2,3	Reference route or evolutionary path catalogued; consult gate conditions
+83	Farfetch’d	Hyperspace	Yes	0	4	2	2	0	2	Reference route or evolutionary path catalogued; consult gate conditions
 104	Cubone	Hyperspace	Yes	0	4	1	1	0	1	Reference route or evolutionary path catalogued; consult gate conditions
-105	Marowak	Hyperspace	Yes	0	4	2	2	1	4,4	Reference route or evolutionary path catalogued; consult gate conditions
+105	Marowak	Hyperspace	Yes	0	4	2	2	1	4	Reference route or evolutionary path catalogued; consult gate conditions
 122	Mr. Mime	Hyperspace	Yes	0	6	1	1	1	3	Reference route or evolutionary path catalogued; consult gate conditions
 137	Porygon	Hyperspace	Yes	0	4	1	1	0	3	Reference route or evolutionary path catalogued; consult gate conditions
 169	Crobat	Hyperspace	Yes	0	2	1	1	1	4	Reference route or evolutionary path catalogued; consult gate conditions
 174	Igglybuff	Hyperspace	Yes	0	4	1	1	0	2	Reference route or evolutionary path catalogued; consult gate conditions
-211	Qwilfish	Hyperspace	Yes	0	6	2	2	0	2,3	Reference route or evolutionary path catalogued; consult gate conditions
-233	Porygon2	Hyperspace	Yes	0	2	2	2	1	5	Reference route or evolutionary path catalogued; consult gate conditions
+211	Qwilfish	Hyperspace	Yes	0	6	2	2	0	2	Reference route or evolutionary path catalogued; consult gate conditions
+233	Porygon2	Hyperspace	Yes	0	2	2	2	1		Reference route or evolutionary path catalogued; consult gate conditions
 252	Treecko	Hyperspace	Yes	0	6	1	1	0	2	Reference route or evolutionary path catalogued; consult gate conditions
 253	Grovyle	Hyperspace	Yes	0	4	1	1	1	2	Reference route or evolutionary path catalogued; consult gate conditions
 254	Sceptile	Hyperspace	Yes	0	4	1	1	1	2	Reference route or evolutionary path catalogued; consult gate conditions
@@ -267,8 +267,8 @@ Dex ID	Species	Dex	Base profile	Base reference slots	DLC reference slots	Curated
 350	Milotic	Hyperspace	Yes	0	0	0	0	2		Reference route or evolutionary path catalogued; consult gate conditions
 352	Kecleon	Hyperspace	Yes	0	2	1	1	0	4	Reference route or evolutionary path catalogued; consult gate conditions
 358	Chimecho	Hyperspace	Yes	0	2	1	1	1	3	Reference route or evolutionary path catalogued; consult gate conditions
-380	Latias	Hyperspace	Yes	0	0	1	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-381	Latios	Hyperspace	Yes	0	0	1	1	0		Reference route or evolutionary path catalogued; consult gate conditions
+380	Latias	Hyperspace	Yes	0	0	1	1	0	5	Reference route or evolutionary path catalogued; consult gate conditions
+381	Latios	Hyperspace	Yes	0	0	1	1	0	5	Reference route or evolutionary path catalogued; consult gate conditions
 382	Kyogre	Hyperspace	Yes	0	0	1	0	0		Reference route or evolutionary path catalogued; consult gate conditions
 383	Groudon	Hyperspace	Yes	0	0	1	0	0		Reference route or evolutionary path catalogued; consult gate conditions
 384	Rayquaza	Hyperspace	Yes	0	0	1	0	0		Reference route or evolutionary path catalogued; consult gate conditions
@@ -277,7 +277,7 @@ Dex ID	Species	Dex	Base profile	Base reference slots	DLC reference slots	Curated
 398	Staraptor	Hyperspace	Yes	0	2	2	1	1	4	Reference route or evolutionary path catalogued; consult gate conditions
 433	Chingling	Hyperspace	Yes	0	4	1	1	0	1	Reference route or evolutionary path catalogued; consult gate conditions
 439	Mime Jr.	Hyperspace	Yes	0	6	1	1	0	1	Reference route or evolutionary path catalogued; consult gate conditions
-474	Porygon-Z	Hyperspace	Yes	0	2	1	1	1	5	Reference route or evolutionary path catalogued; consult gate conditions
+474	Porygon-Z	Hyperspace	Yes	0	2	1	1	1		Reference route or evolutionary path catalogued; consult gate conditions
 479	Rotom	Hyperspace	Yes	0	12	1	1	0	5	Reference route or evolutionary path catalogued; consult gate conditions
 485	Heatran	Hyperspace	Yes	0	0	1	0	0		Reference route or evolutionary path catalogued; consult gate conditions
 491	Darkrai	Hyperspace	Yes	0	0	1	0	0		Reference route or evolutionary path catalogued; consult gate conditions
@@ -287,18 +287,18 @@ Dex ID	Species	Dex	Base profile	Base reference slots	DLC reference slots	Curated
 518	Musharna	Hyperspace	Yes	0	4	1	1	1	4	Reference route or evolutionary path catalogued; consult gate conditions
 538	Throh	Hyperspace	Yes	0	4	1	1	0	3	Reference route or evolutionary path catalogued; consult gate conditions
 539	Sawk	Hyperspace	Yes	0	4	1	1	0	3	Reference route or evolutionary path catalogued; consult gate conditions
-562	Yamask	Hyperspace	Yes	0	6	2	2	0	1,3	Reference route or evolutionary path catalogued; consult gate conditions
+562	Yamask	Hyperspace	Yes	0	6	2	2	0	1	Reference route or evolutionary path catalogued; consult gate conditions
 563	Cofagrigus	Hyperspace	Yes	0	2	1	1	1	4	Reference route or evolutionary path catalogued; consult gate conditions
 590	Foongus	Hyperspace	Yes	0	4	1	1	0	2	Reference route or evolutionary path catalogued; consult gate conditions
 591	Amoonguss	Hyperspace	Yes	0	2	1	1	1	4	Reference route or evolutionary path catalogued; consult gate conditions
 615	Cryogonal	Hyperspace	Yes	0	2	1	1	0	3	Reference route or evolutionary path catalogued; consult gate conditions
 622	Golett	Hyperspace	Yes	0	4	1	1	0	3	Reference route or evolutionary path catalogued; consult gate conditions
 623	Golurk	Hyperspace	Yes	0	2	1	1	1	4	Reference route or evolutionary path catalogued; consult gate conditions
-638	Cobalion	Hyperspace	Yes	0	0	1	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-639	Terrakion	Hyperspace	Yes	0	0	1	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-640	Virizion	Hyperspace	Yes	0	0	1	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-647	Keldeo	Hyperspace	Yes	0	0	1	1	0		Reference route or evolutionary path catalogued; consult gate conditions
-648	Meloetta	Hyperspace	Yes	0	0	1	1	0		Reference route or evolutionary path catalogued; consult gate conditions
+638	Cobalion	Hyperspace	Yes	0	0	1	1	0	5	Reference route or evolutionary path catalogued; consult gate conditions
+639	Terrakion	Hyperspace	Yes	0	0	1	1	0	5	Reference route or evolutionary path catalogued; consult gate conditions
+640	Virizion	Hyperspace	Yes	0	0	1	1	0	5	Reference route or evolutionary path catalogued; consult gate conditions
+647	Keldeo	Hyperspace	Yes	0	0	1	1	0	5	Reference route or evolutionary path catalogued; consult gate conditions
+648	Meloetta	Hyperspace	Yes	0	0	1	1	0	5	Reference route or evolutionary path catalogued; consult gate conditions
 649	Genesect	Hyperspace	Yes	0	0	1	1	0		Reference route or evolutionary path catalogued; consult gate conditions
 720	Hoopa	Hyperspace	Yes	0	0	1	1	0		Reference route or evolutionary path catalogued; consult gate conditions
 721	Volcanion	Hyperspace	Yes	0	0	1	1	0		Reference route or evolutionary path catalogued; consult gate conditions
@@ -361,5 +361,5 @@ Dex ID	Species	Dex	Base profile	Base reference slots	DLC reference slots	Curated
 996	Frigibax	Hyperspace	Yes	0	2	1	1	0	5	Reference route or evolutionary path catalogued; consult gate conditions
 997	Arctibax	Hyperspace	Yes	0	2	1	1	1	5	Reference route or evolutionary path catalogued; consult gate conditions
 998	Baxcalibur	Hyperspace	Yes	0	2	1	1	1	5	Reference route or evolutionary path catalogued; consult gate conditions
-999	Gimmighoul	Hyperspace	Yes	0	2	2	2	0	5	Reference route or evolutionary path catalogued; consult gate conditions
+999	Gimmighoul	Hyperspace	Yes	0	2	2	2	0		Reference route or evolutionary path catalogued; consult gate conditions
 1000	Gholdengo	Hyperspace	Yes	0	0	0	0	2		Reference route or evolutionary path catalogued; consult gate conditions

@@ -1,22 +1,7 @@
-Dev.11 — local regression summary (save files not included)
-16 actual save snapshots decoded, deliberate corruption rejected for each.
-Latest save decoded: 6 party + 38 boxed; automatic mission unknown.
-MM1 / Z: owned 6, obtainable 6, candidates 44
-MM3 / Z: owned 6, obtainable 6, candidates 52
-MM5 / Y: owned 6, obtainable 6, candidates 100
-MM7 / X: owned 6, obtainable 6, candidates 103
-MM10 / V: owned 6, obtainable 6, candidates 103
-MM14 / F: owned 6, obtainable 6, candidates 138
-MM19 / E: owned 6, obtainable 6, candidates 171
-MM20 / D: owned 6, obtainable 6, candidates 205
-MM24 / D: owned 6, obtainable 6, candidates 205
-MM30 / C: owned 6, obtainable 6, candidates 223
-MM36 / A: owned 6, obtainable 6, candidates 250
-MM37 / A: owned 6, obtainable 6, candidates 250
-MM39 / A: owned 6, obtainable 6, candidates 332
-MM42 / A: owned 6, obtainable 6, candidates 332
-MM43 / A: owned 6, obtainable 6, candidates 332
-PASS: full profile/slot/evolution coverage, corrected gates, 15 checkpoint optimizer runs, offline cache assets.
-DLC simulated target: Rayquaza, Kyogre, Terrakion, Groudon (Mega/Primal), Hoopa, Genesect
-PASS: 242 evolution rules / 27 method labels; 96 battle form stat entries / 58 stone gate entries; gender, resource, DLC gate, independent target and single-Mega checks.
-Dev.9 targeted regression PASS; dev.8 acquisition regression PASS. JS syntax and cache asset presence PASS. Android/real DLC save untested.
+DEV14 CURRENT-TURN VALIDATION
+PASS dev.14: stable six across independent checkpoint scenarios; pre-finale TM cutoff; one Mega; gift choice and 30 registrations; Alpha mastery/obedience; ordinary above-cap development; field/traversal gates; nature/cooldown; 364 reference fingerprints; cached files exist.
+PASS dev.12: 25 natures, rounded effective stats, Hyper Training, owned mint legality, EV preservation and mixed plans; 340 referenced move IDs; Mega/held rescoring; independent targets; unknown checkpoint gate.
+PASS actual snapshot 1: 51 owned; auto checkpoint unknown; 15 manual checkpoints; corruption rejected; file unchanged.
+PASS: 1 actual snapshots, 15 optimizer runs, 6 party stat vectors matched decoded in-game stats. No real DLC completion claimed.
+PASS: all JS/MJS syntax checks; service worker cache asset paths exist.
+BLOCKED: Chromium localhost navigation: 127.0.0.1 is blocked / Your organization does not allow you to view this site. UI/offline/Android verification pending.
