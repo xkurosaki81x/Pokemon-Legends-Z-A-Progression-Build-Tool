@@ -1,3 +1,4 @@
+import {portalExamples} from './portal-reference.mjs';
 import {applyEligibility} from './acquisition-eligibility.mjs';
 import {tierRows,tierSource,scanLegendaries,dlcProgress} from './dlc-progress.mjs';
 import {data} from './game-data.mjs';
@@ -157,6 +158,24 @@ promote(r=>r.species===359&&r.where.startsWith('Story'),{oneOff:true,encounterKi
 promote(r=>r.species===670&&r.form===5,{where:'Quasartico Inc. · Eternal Flower Floette',condition:'After 15 Infinite Royale reward matches and rival battle; claim state unknown',source:giftRef});
 for(const [id,zone] of [[208,3],[475,5],[675,9]])add(id,40,`MM40 · Wild Zone ${zone} anomalous Alpha`,70,70,{status:'catalog-only',oneOff:true,alpha:true,encounterKind:'static',condition:'Catch or defeat during MM40; does not respawn; exact claim flag unknown',source:fixedRef});
 
+// Dev.19: corroborated early Eevee rooftop routes and one-time story / quest routes.
+cityRef(133,41,6,'scaffolding near Nouveau Café truck 2','Sunny daytime; climb scaffolding; early exploration floor, exact first objective unresolved','https://raiderking.com/pokemon-legends-z-a-eevee-locations-how-to-evolve/');
+const eeveeRoof=records.find(r=>r.species===133&&r.status==='catalog-only'&&r.where==='Magenta Sector 9');
+const eeveeSlot=baseSlots.find(r=>r.species===133&&r.locationId===64&&!r.alpha&&r.lo===16&&r.hi===18);
+if(!eeveeRoof||!eeveeSlot)throw Error('Missing Eevee Magenta reference');
+Object.assign(eeveeRoof,{mission:6,status:'reviewed',form:0,locationId:64,where:'Magenta Sector 9 · rooftop opposite Café Triste',encounterKind:'ordinary',condition:'Sunny daytime; scaffolding and ladder, then one-way drop; early exploration floor',source:'https://raiderking.com/pokemon-legends-z-a-eevee-locations-how-to-evolve/',referenceSource:eeveeSlot.source,gatePrecision:'Published early rooftop route; conservative MM6 floor; precise objective unresolved',conditional:true});
+promote(r=>r.species===179&&r.sideMission===17,{mission:9,status:'reviewed',futureOnly:false,encounterKind:'quest-capture',condition:'After MM8 promotion battle; SM017; catch guaranteed shiny Mareep; one-time quest',source:'https://www.serebii.net/legendsz-a/sidemissions/ashinymareep.shtml',gatePrecision:'Documented after MM8 promotion; conservative next-mission floor'});
+promote(r=>r.species===359&&r.where.startsWith('Story'),{status:'reviewed',maxMission:9,requiresConfirmation:true,condition:'MM9 · defeat Rogue Mega Absol; Lv.30 Absol automatically joins; confirm objective not yet completed',source:'https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_Legends:_Z-A',gatePrecision:'MM9 only; manual unclaimed objective confirmation'});
+// Dev.19: use exact base-level ranges for documented representative portal pools.
+// Replace aggregate ranges only for the matching species/form/tier, retaining other routes.
+for(const t of portalExamples){
+ const slot=hyperspaceSlots.find(x=>x.species===t.species&&x.form===t.form&&!x.alpha&&x.lo===t.lo&&x.hi===t.hi);
+ if(!slot)throw Error(`Portal example lacks exact reference slot: ${t.species}/${t.tier}`);
+ const fields={form:t.form,dlc:true,tier:t.tier,encounterKind:'hyperspace',condition:`Random ${t.type}-type portal; example focus: ${t.focus}; appropriate donut; base capture level (temporary boost excluded)`,source:t.source,referenceSource:slot.source,gatePrecision:'Exact documented example pool and base level; earliest alternative pool not established',portalType:t.type,portalPool:t.pool,portalFocus:t.focus,conditional:true};
+ const existing=records.find(r=>r.encounterKind==='hyperspace'&&r.species===t.species&&(r.form??0)===t.form&&r.tier===t.tier);
+ if(existing)Object.assign(existing,fields,{where:`Hyperspace ${t.tier}★ ${t.type} · example pool ${t.pool}`,lo:t.lo,hi:t.hi});
+ else add(t.species,43,`Hyperspace ${t.tier}★ ${t.type} · example pool ${t.pool}`,t.lo,t.hi,fields);
+}
 applyEligibility(records);
 // Late-game reference planning is independent from current eligibility. Only documented DLC captures
 // and ordinary slots appear in the hypothetical endgame pool; actual current routes require save evidence.
@@ -173,13 +192,14 @@ export function availableRecords(ctx,save,{future=false,development=false}={}){
  const owned=[...(save?.party??[]),...(save?.boxes??[])];
  return records.filter(r=>{
   if(!Number.isInteger(ctx.mission)||ctx.mission<1||r.status!=='reviewed'||r.mission==null||ctx.mission<r.mission||(r.lo>ctx.cap&&!development&&!future)||(!future&&r.futureOnly)||(!future&&r.minRankCap&&ctx.cap<r.minRankCap))return false;
+  if(!future&&r.maxMission&&ctx.mission>r.maxMission)return false;
   if(!future&&r.requiresConfirmation&&!ctx.confirmedAcquisitions?.includes(r.species))return false;
   if(!future&&r.requiresCompletedQuest2&&save?.sideQuests?.[r.requiresCompletedQuest2]!==255)return false;
   if(r.dlc){const d=ctx.dlc??dlcProgress(save);if(!future&&(!d.started||r.tier&&r.tier>d.tier))return false;if(future&&ctx.mission!==43)return false;if(!future&&r.conditional&&r.sideMission&&!(save?.sideQuests?.[r.sideMission]>0&&save.sideQuests[r.sideMission]<255))return false;}
   if(r.alpha&&!ctx.alpha&&r.sideMission!==1)return false;
   if(r.requiresTM&&!future&&!save?.inventory?.some(i=>i.tm===r.requiresTM&&i.count>0))return false;
   if(r.exclusive==='kanto'&&!future){if(!save)return false;const q=save.sideQuests?.[22];if(!Number.isInteger(q)||q>=255||q<0)return false;const n=save.registeredSpecies??new Set(owned.filter(m=>!m.egg&&baseDex.includes(m.species)).map(m=>m.species)).size;if(q===0&&n<30)return false;}
-  if(r.oneOff&&owned.some(m=>m.species===r.species&&(m.form??0)===(r.form??0)&&(!r.alpha||m.alpha)))return false;
+  if(r.oneOff&&owned.some(m=>!m.egg&&m.species===r.species&&(m.form??0)===(r.form??0)&&(!r.alpha||m.alpha)))return false;
   if(r.sideMission&&!future){const v=save?.sideQuests?.[r.sideMission];if(!Number.isInteger(v)||v<0||v>=255)return false;}
   if(r.requiresCompletedQuest&&!future&&save?.sideQuests?.[r.requiresCompletedQuest]!==255)return false;
   if(r.minShards&&!future&&(save?.inventory??[]).filter(x=>x.id===2618).reduce((n,x)=>n+x.count,0)<r.minShards)return false;

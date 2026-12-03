@@ -1,9 +1,43 @@
-Dev.18 local validation
-PASS syntax checks and public engine suites dev14, dev15, dev16, dev17, dev18, dev12 battle builds.
-PASS synthetic binary save fixture (no private save included).
-PASS dev18: eleven claim-confirmed legendary routes; mission and DLC gates; ownership exclusion; tier overrides; post-Rayquaza floor; repeatable and unique scans.
-PASS actual save snapshot (separate invocation): 51 owned, 15 manual checkpoint simulations, six party stat vectors match; corrupt import rejected and original file unchanged. Automatic checkpoint unknown.
-PASS actual MM7/Rank X: temporary Alpha Victreebel and Lv21 Larvitar -> Lv30 Pupitar, nine levels, next Tyranitar Lv55; four temporary level escalation cases.
-NOTE combined test command timed out during private snapshot tests; those tests completed separately with exit 0. No claim of a completed single combined run.
-PASS structural coverage audit: 545 curated, 482 reviewed, 232/232 base and 364/364 combined including manual confirmations.
-Dev17 GitHub Actions run 46838361895: engine and synthetic PASS; desktop and Android browser projects FAIL on hidden mission selector. Dev18 opens details before selecting mission. Local Chromium not validated in restricted environment. Dev18 GitHub browser/offline run not yet validated at packaging time.
+Dev.19 local validation — Beta deployment and GitHub Actions pending
+
+Syntax checks: PASS
+
+## Dev.14 baseline policy
+PASS dev.14: stable six across independent checkpoint scenarios; pre-finale TM cutoff; one Mega; gift choice and 30 registrations; Alpha mastery/obedience; ordinary above-cap development; field/traversal gates; nature/cooldown; 364 reference fingerprints; cached files exist.
+
+## Historical dev.15 helper and nature regression
+PASS dev.15: shared temporary exception, stronger upgrade restores family, dominated recapture, disobedient protected family, nature/move coherence and simple UI labels.
+
+## Current dev.16 training and anti-starvation policy
+PASS dev.16: bounded evolution milestones, repeated temporary-score increases cannot starve target, incremental distant milestone, capture obedience, equal-level comparison, locked roster and nature/moves coherence.
+
+## Dev.17 acquisition audit
+PASS dev.17: early city gates, weather, conservative rooftop gates, regional form trade requirements, first fossil exclusivity, completed quest exclusions, fixed Alpha gate, DLC trade/portal separation, profile and catalog coverage.
+
+## Dev.18 acquisition eligibility
+PASS dev.18: 11 one-time routes with explicit claim confirmation, early and no-DLC rejection, ownership exclusion, portal tier overrides, post-Rayquaza floor, repeatable five-star scans and unique scan gates.
+
+## Dev.19 trade and portal eligibility
+PASS dev.19: trade confirmation and effort-only restriction, trade-back instructions, cash/item gates, chained trades, consumed held-item exclusion; early Eevee and one-time MM9/SM17 gates; Eevee move priority; 26 exact portal examples with slot/tier/DLC checks.
+
+## Battle builds
+PASS dev.12: 25 natures, rounded effective stats, Hyper Training, owned mint legality, EV preservation and mixed plans; 340 referenced move IDs; Mega/held rescoring; independent targets; unknown checkpoint gate.
+
+Actual save tests: NOT RUN (no fixtures supplied; none bundled).
+
+Browser tests: separate command, node test-browser-dev19.mjs [save]. Historical tests retain old count/cache/policy expectations.
+
+Synthetic binary fixture:
+PASS: fabricated binary import, corruption rejection, locked finale and two recommendation outputs. No private saves used.
+
+Private snapshot tests (fixture not included):
+PASS actual snapshot 1: 51 owned; auto checkpoint unknown; 15 manual checkpoints; corruption rejected; file unchanged.
+PASS: 1 actual snapshots, 15 optimizer runs, 6 party stat vectors matched decoded in-game stats. No real DLC completion claimed.
+
+Specific MM7 / Rank X regression:
+PASS dev.16: bounded evolution milestones, repeated temporary-score increases cannot starve target, incremental distant milestone, capture obedience, equal-level comparison, locked roster and nature/moves coherence.
+
+Private save SHA-256 unchanged (independently compared).
+Local browser smoke: BLOCKED — 127.0.0.1 blocked by environment before app loaded.
+GitHub desktop, Android emulation, offline tests: NOT RUN for dev.19; awaiting user upload.
+Public and private final test logs contain PASS lines; combined shell was terminated by its timeout after recording these results.

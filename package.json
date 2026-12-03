@@ -1,11 +1,11 @@
 {
   "name": "pokemon-legends-za-companion",
-  "version": "1.1.0-dev.18",
+  "version": "1.1.0-dev.19",
   "private": true,
   "type": "module",
   "scripts": {
     "test": "node test-all.mjs",
-    "test:browser": "node test-browser-dev18.mjs"
+    "test:browser": "node test-browser-dev19.mjs"
   },
   "engines": {
     "node": ">=22"

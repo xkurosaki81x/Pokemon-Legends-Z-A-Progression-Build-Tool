@@ -1,0 +1,416 @@
+{
+  "curated": 567,
+  "reviewed": 506,
+  "referenceSlots": 2369,
+  "routeStatuses": {
+    "reviewed": 506,
+    "catalog-only": 60,
+    "expired": 1
+  },
+  "evolutionRoutes": 242,
+  "tradeEvolutionPaths": 16,
+  "unsupportedAlternativeEvolutionPaths": 2,
+  "repeatablePurchaseItems": 12,
+  "exactPortalExamples": 26,
+  "referencedFormKeys": 470,
+  "reviewedDirectFormKeys": 344,
+  "structurallyReachableFormKeys": 391,
+  "unresolvedFormKeys": [
+    {
+      "species": "Meowth",
+      "id": 52,
+      "form": 0
+    },
+    {
+      "species": "Meowth",
+      "id": 52,
+      "form": 1
+    },
+    {
+      "species": "Mr. Mime",
+      "id": 122,
+      "form": 1
+    },
+    {
+      "species": "Rotom",
+      "id": 479,
+      "form": 1
+    },
+    {
+      "species": "Rotom",
+      "id": 479,
+      "form": 2
+    },
+    {
+      "species": "Rotom",
+      "id": 479,
+      "form": 3
+    },
+    {
+      "species": "Rotom",
+      "id": 479,
+      "form": 4
+    },
+    {
+      "species": "Rotom",
+      "id": 479,
+      "form": 5
+    },
+    {
+      "species": "Scatterbug",
+      "id": 664,
+      "form": 1
+    },
+    {
+      "species": "Scatterbug",
+      "id": 664,
+      "form": 2
+    },
+    {
+      "species": "Scatterbug",
+      "id": 664,
+      "form": 3
+    },
+    {
+      "species": "Scatterbug",
+      "id": 664,
+      "form": 4
+    },
+    {
+      "species": "Scatterbug",
+      "id": 664,
+      "form": 5
+    },
+    {
+      "species": "Scatterbug",
+      "id": 664,
+      "form": 7
+    },
+    {
+      "species": "Scatterbug",
+      "id": 664,
+      "form": 8
+    },
+    {
+      "species": "Scatterbug",
+      "id": 664,
+      "form": 9
+    },
+    {
+      "species": "Scatterbug",
+      "id": 664,
+      "form": 10
+    },
+    {
+      "species": "Scatterbug",
+      "id": 664,
+      "form": 11
+    },
+    {
+      "species": "Scatterbug",
+      "id": 664,
+      "form": 12
+    },
+    {
+      "species": "Scatterbug",
+      "id": 664,
+      "form": 13
+    },
+    {
+      "species": "Scatterbug",
+      "id": 664,
+      "form": 14
+    },
+    {
+      "species": "Scatterbug",
+      "id": 664,
+      "form": 15
+    },
+    {
+      "species": "Scatterbug",
+      "id": 664,
+      "form": 16
+    },
+    {
+      "species": "Scatterbug",
+      "id": 664,
+      "form": 17
+    },
+    {
+      "species": "Scatterbug",
+      "id": 664,
+      "form": 18
+    },
+    {
+      "species": "Scatterbug",
+      "id": 664,
+      "form": 19
+    },
+    {
+      "species": "Spewpa",
+      "id": 665,
+      "form": 1
+    },
+    {
+      "species": "Spewpa",
+      "id": 665,
+      "form": 2
+    },
+    {
+      "species": "Spewpa",
+      "id": 665,
+      "form": 3
+    },
+    {
+      "species": "Spewpa",
+      "id": 665,
+      "form": 4
+    },
+    {
+      "species": "Spewpa",
+      "id": 665,
+      "form": 5
+    },
+    {
+      "species": "Spewpa",
+      "id": 665,
+      "form": 7
+    },
+    {
+      "species": "Spewpa",
+      "id": 665,
+      "form": 9
+    },
+    {
+      "species": "Spewpa",
+      "id": 665,
+      "form": 10
+    },
+    {
+      "species": "Spewpa",
+      "id": 665,
+      "form": 11
+    },
+    {
+      "species": "Spewpa",
+      "id": 665,
+      "form": 12
+    },
+    {
+      "species": "Spewpa",
+      "id": 665,
+      "form": 13
+    },
+    {
+      "species": "Spewpa",
+      "id": 665,
+      "form": 14
+    },
+    {
+      "species": "Spewpa",
+      "id": 665,
+      "form": 15
+    },
+    {
+      "species": "Spewpa",
+      "id": 665,
+      "form": 16
+    },
+    {
+      "species": "Spewpa",
+      "id": 665,
+      "form": 17
+    },
+    {
+      "species": "Spewpa",
+      "id": 665,
+      "form": 18
+    },
+    {
+      "species": "Spewpa",
+      "id": 665,
+      "form": 19
+    },
+    {
+      "species": "Vivillon",
+      "id": 666,
+      "form": 1
+    },
+    {
+      "species": "Vivillon",
+      "id": 666,
+      "form": 2
+    },
+    {
+      "species": "Vivillon",
+      "id": 666,
+      "form": 3
+    },
+    {
+      "species": "Vivillon",
+      "id": 666,
+      "form": 4
+    },
+    {
+      "species": "Vivillon",
+      "id": 666,
+      "form": 5
+    },
+    {
+      "species": "Vivillon",
+      "id": 666,
+      "form": 7
+    },
+    {
+      "species": "Vivillon",
+      "id": 666,
+      "form": 9
+    },
+    {
+      "species": "Vivillon",
+      "id": 666,
+      "form": 10
+    },
+    {
+      "species": "Vivillon",
+      "id": 666,
+      "form": 11
+    },
+    {
+      "species": "Vivillon",
+      "id": 666,
+      "form": 12
+    },
+    {
+      "species": "Vivillon",
+      "id": 666,
+      "form": 13
+    },
+    {
+      "species": "Vivillon",
+      "id": 666,
+      "form": 14
+    },
+    {
+      "species": "Vivillon",
+      "id": 666,
+      "form": 15
+    },
+    {
+      "species": "Vivillon",
+      "id": 666,
+      "form": 16
+    },
+    {
+      "species": "Vivillon",
+      "id": 666,
+      "form": 17
+    },
+    {
+      "species": "Vivillon",
+      "id": 666,
+      "form": 18
+    },
+    {
+      "species": "Vivillon",
+      "id": 666,
+      "form": 19
+    },
+    {
+      "species": "Flabébé",
+      "id": 669,
+      "form": 1
+    },
+    {
+      "species": "Flabébé",
+      "id": 669,
+      "form": 2
+    },
+    {
+      "species": "Flabébé",
+      "id": 669,
+      "form": 3
+    },
+    {
+      "species": "Flabébé",
+      "id": 669,
+      "form": 4
+    },
+    {
+      "species": "Floette",
+      "id": 670,
+      "form": 1
+    },
+    {
+      "species": "Floette",
+      "id": 670,
+      "form": 3
+    },
+    {
+      "species": "Floette",
+      "id": 670,
+      "form": 4
+    },
+    {
+      "species": "Floette",
+      "id": 670,
+      "form": 5
+    },
+    {
+      "species": "Florges",
+      "id": 671,
+      "form": 1
+    },
+    {
+      "species": "Sliggoo",
+      "id": 705,
+      "form": 1
+    },
+    {
+      "species": "Goodra",
+      "id": 706,
+      "form": 1
+    },
+    {
+      "species": "Avalugg",
+      "id": 713,
+      "form": 1
+    },
+    {
+      "species": "Indeedee",
+      "id": 876,
+      "form": 1
+    },
+    {
+      "species": "Squawkabilly",
+      "id": 931,
+      "form": 1
+    },
+    {
+      "species": "Squawkabilly",
+      "id": 931,
+      "form": 2
+    },
+    {
+      "species": "Squawkabilly",
+      "id": 931,
+      "form": 3
+    },
+    {
+      "species": "Tatsugiri",
+      "id": 978,
+      "form": 1
+    },
+    {
+      "species": "Tatsugiri",
+      "id": 978,
+      "form": 2
+    },
+    {
+      "species": "Gimmighoul",
+      "id": 999,
+      "form": 1
+    }
+  ],
+  "warning": "Structural form-key reachability is a diagnostic over bundled data, not proof that every listed form is obtainable, that all sources were re-verified, or that any route is usable at a particular checkpoint. Includes conditional and one-time routes. Base graph does not check DLC-exclusive evolution resources."
+}

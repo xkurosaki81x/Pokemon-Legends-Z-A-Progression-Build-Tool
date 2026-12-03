@@ -1,0 +1,243 @@
+From ID	From	From form	To ID	To	To form	Method code	Method	Level field	Raw argument	Resource	Engine policy	Purchase floor	Purchase price	Purchase source	Status
+1	Bulbasaur	0	2	Ivysaur	0	4	Level	16	0		Projected level threshold				Level threshold reference
+2	Ivysaur	0	3	Venusaur	0	4	Level	32	0		Projected level threshold				Level threshold reference
+4	Charmander	0	5	Charmeleon	0	4	Level	16	0		Projected level threshold				Level threshold reference
+5	Charmeleon	0	6	Charizard	0	4	Level	36	0		Projected level threshold				Level threshold reference
+7	Squirtle	0	8	Wartortle	0	4	Level	16	0		Projected level threshold				Level threshold reference
+8	Wartortle	0	9	Blastoise	0	4	Level	36	0		Projected level threshold				Level threshold reference
+13	Weedle	0	14	Kakuna	0	4	Level	7	0		Projected level threshold				Level threshold reference
+14	Kakuna	0	15	Beedrill	0	4	Level	10	0		Projected level threshold				Level threshold reference
+16	Pidgey	0	17	Pidgeotto	0	4	Level	18	0		Projected level threshold				Level threshold reference
+17	Pidgeotto	0	18	Pidgeot	0	4	Level	36	0		Projected level threshold				Level threshold reference
+23	Ekans	0	24	Arbok	0	4	Level	22	0		Projected level threshold				Level threshold reference
+25	Pikachu	0	26	Raichu	0	8	Use item	0	83	Thunder Stone	Owned bag item or verified purchase	11	3000	https://allthings.how/stone-emporium-in-pokemon-legends-z-a-location-prices-and-stock/	Conditional; not proof of actual completion
+35	Clefairy	0	36	Clefable	0	8	Use item	0	81	Moon Stone	Owned bag item or verified purchase	40	3000	https://www.powerpyx.com/pokemon-legends-z-a-all-evolution-item-locations/	Conditional; not proof of actual completion
+39	Jigglypuff	0	40	Wigglytuff	0	8	Use item	0	81	Moon Stone	Owned bag item or verified purchase	40	3000	https://www.powerpyx.com/pokemon-legends-z-a-all-evolution-item-locations/	Conditional; not proof of actual completion
+41	Zubat	0	42	Golbat	0	4	Level	22	0		Projected level threshold				Level threshold reference
+42	Golbat	0	169	Crobat	0	1	High friendship	0	0		Raise friendship; exact threshold not independently validated				Conditional; not proof of actual completion
+52	Meowth	0	53	Persian	0	4	Level	28	0		Projected level threshold				Level threshold reference
+56	Mankey	0	57	Primeape	0	4	Level	28	0		Projected level threshold				Level threshold reference
+57	Primeape	0	979	Annihilape	0	56	Use Rage Fist 20 times	0	20		Know Rage Fist; complete usage requirement				Conditional; not proof of actual completion
+63	Abra	0	64	Kadabra	0	4	Level	16	0		Projected level threshold				Level threshold reference
+64	Kadabra	0	65	Alakazam	0	5	Trade with another player	0	0		MM4+ and explicit trade partner confirmation; effort table only				Conditional; not proof of actual completion
+66	Machop	0	67	Machoke	0	4	Level	28	0		Projected level threshold				Level threshold reference
+67	Machoke	0	68	Machamp	0	5	Trade with another player	0	0		MM4+ and explicit trade partner confirmation; effort table only				Conditional; not proof of actual completion
+69	Bellsprout	0	70	Weepinbell	0	4	Level	21	0		Projected level threshold				Level threshold reference
+70	Weepinbell	0	71	Victreebel	0	8	Use item	0	85	Leaf Stone	Owned bag item or verified purchase	11	3000	https://allthings.how/stone-emporium-in-pokemon-legends-z-a-location-prices-and-stock/	Conditional; not proof of actual completion
+79	Slowpoke	0	80	Slowbro	0	4	Level	37	0		Projected level threshold				Level threshold reference
+79	Slowpoke	0	199	Slowking	0	6	Trade while holding item	0	221	King’s Rock	MM4+ and explicit trade partner confirmation; effort table only; owned bag item or verified purchase	39	4980	https://bulbapedia.bulbagarden.net/wiki/Racine_Construction	Conditional; not proof of actual completion
+92	Gastly	0	93	Haunter	0	4	Level	25	0		Projected level threshold				Level threshold reference
+93	Haunter	0	94	Gengar	0	5	Trade with another player	0	0		MM4+ and explicit trade partner confirmation; effort table only				Conditional; not proof of actual completion
+95	Onix	0	208	Steelix	0	6	Trade while holding item	0	233	Metal Coat	MM4+ and explicit trade partner confirmation; effort table only; owned bag item or verified purchase	39	4980	https://bulbapedia.bulbagarden.net/wiki/Racine_Construction	Conditional; not proof of actual completion
+104	Cubone	0	105	Marowak	0	4	Level	28	0		Projected level threshold				Level threshold reference
+120	Staryu	0	121	Starmie	0	8	Use item	0	84	Water Stone	Owned bag item or verified purchase	11	3000	https://allthings.how/stone-emporium-in-pokemon-legends-z-a-location-prices-and-stock/	Conditional; not proof of actual completion
+123	Scyther	0	212	Scizor	0	6	Trade while holding item	0	233	Metal Coat	MM4+ and explicit trade partner confirmation; effort table only; owned bag item or verified purchase	39	4980	https://bulbapedia.bulbagarden.net/wiki/Racine_Construction	Conditional; not proof of actual completion
+123	Scyther	0	900	Kleavor	0	8	Use item	0	1691	Black Augurite	Owned bag item or verified purchase				Inventory-only; exact external acquisition not audited
+129	Magikarp	0	130	Gyarados	0	4	Level	20	0		Projected level threshold				Level threshold reference
+133	Eevee	0	470	Leafeon	0	8	Use item	0	85	Leaf Stone	Owned bag item or verified purchase	11	3000	https://allthings.how/stone-emporium-in-pokemon-legends-z-a-location-prices-and-stock/	Conditional; not proof of actual completion
+133	Eevee	0	471	Glaceon	0	8	Use item	0	849	Ice Stone	Owned bag item or verified purchase	40	3000	https://www.powerpyx.com/pokemon-legends-z-a-all-evolution-item-locations/	Conditional; not proof of actual completion
+133	Eevee	0	135	Jolteon	0	8	Use item	0	83	Thunder Stone	Owned bag item or verified purchase	11	3000	https://allthings.how/stone-emporium-in-pokemon-legends-z-a-location-prices-and-stock/	Conditional; not proof of actual completion
+133	Eevee	0	134	Vaporeon	0	8	Use item	0	84	Water Stone	Owned bag item or verified purchase	11	3000	https://allthings.how/stone-emporium-in-pokemon-legends-z-a-location-prices-and-stock/	Conditional; not proof of actual completion
+133	Eevee	0	136	Flareon	0	8	Use item	0	82	Fire Stone	Owned bag item or verified purchase	11	3000	https://allthings.how/stone-emporium-in-pokemon-legends-z-a-location-prices-and-stock/	Conditional; not proof of actual completion
+133	Eevee	0	700	Sylveon	0	29	High friendship + Fairy-type move	0	17		Friendship and Fairy-type move				Conditional; not proof of actual completion
+133	Eevee	0	196	Espeon	0	2	High friendship during daytime	0	0		Friendship + daytime; Eevee must remove Fairy moves				Conditional; not proof of actual completion
+133	Eevee	0	197	Umbreon	0	3	High friendship at night	0	0		Friendship + night; Eevee must remove Fairy moves				Conditional; not proof of actual completion
+137	Porygon	0	233	Porygon2	0	6	Trade while holding item	0	252	Upgrade	MM4+ and explicit trade partner confirmation; effort table only; owned bag item or verified purchase				Inventory-only; exact external acquisition not audited
+147	Dratini	0	148	Dragonair	0	4	Level	30	0		Projected level threshold				Level threshold reference
+148	Dragonair	0	149	Dragonite	0	4	Level	55	0		Projected level threshold				Level threshold reference
+152	Chikorita	0	153	Bayleef	0	4	Level	16	0		Projected level threshold				Level threshold reference
+153	Bayleef	0	154	Meganium	0	4	Level	32	0		Projected level threshold				Level threshold reference
+158	Totodile	0	159	Croconaw	0	4	Level	18	0		Projected level threshold				Level threshold reference
+159	Croconaw	0	160	Feraligatr	0	4	Level	30	0		Projected level threshold				Level threshold reference
+167	Spinarak	0	168	Ariados	0	4	Level	22	0		Projected level threshold				Level threshold reference
+172	Pichu	0	25	Pikachu	0	1	High friendship	0	0		Raise friendship; exact threshold not independently validated				Conditional; not proof of actual completion
+173	Cleffa	0	35	Clefairy	0	1	High friendship	0	0		Raise friendship; exact threshold not independently validated				Conditional; not proof of actual completion
+174	Igglybuff	0	39	Jigglypuff	0	1	High friendship	0	0		Raise friendship; exact threshold not independently validated				Conditional; not proof of actual completion
+179	Mareep	0	180	Flaaffy	0	4	Level	15	0		Projected level threshold				Level threshold reference
+180	Flaaffy	0	181	Ampharos	0	4	Level	30	0		Projected level threshold				Level threshold reference
+228	Houndour	0	229	Houndoom	0	4	Level	24	0		Projected level threshold				Level threshold reference
+233	Porygon2	0	474	Porygon-Z	0	6	Trade while holding item	0	324	Dubious Disc	MM4+ and explicit trade partner confirmation; effort table only; owned bag item or verified purchase				Inventory-only; exact external acquisition not audited
+246	Larvitar	0	247	Pupitar	0	4	Level	30	0		Projected level threshold				Level threshold reference
+247	Pupitar	0	248	Tyranitar	0	4	Level	55	0		Projected level threshold				Level threshold reference
+252	Treecko	0	253	Grovyle	0	4	Level	16	0		Projected level threshold				Level threshold reference
+253	Grovyle	0	254	Sceptile	0	4	Level	36	0		Projected level threshold				Level threshold reference
+255	Torchic	0	256	Combusken	0	4	Level	16	0		Projected level threshold				Level threshold reference
+256	Combusken	0	257	Blaziken	0	4	Level	36	0		Projected level threshold				Level threshold reference
+258	Mudkip	0	259	Marshtomp	0	4	Level	16	0		Projected level threshold				Level threshold reference
+259	Marshtomp	0	260	Swampert	0	4	Level	36	0		Projected level threshold				Level threshold reference
+280	Ralts	0	281	Kirlia	0	4	Level	20	0		Projected level threshold				Level threshold reference
+281	Kirlia	0	282	Gardevoir	0	4	Level	30	0		Projected level threshold				Level threshold reference
+281	Kirlia	0	475	Gallade	0	17	Male + use item	30	109	Dawn Stone	Required gender + owned bag item or verified purchase	40	3000	https://www.powerpyx.com/pokemon-legends-z-a-all-evolution-item-locations/	Conditional; not proof of actual completion
+304	Aron	0	305	Lairon	0	4	Level	32	0		Projected level threshold				Level threshold reference
+305	Lairon	0	306	Aggron	0	4	Level	42	0		Projected level threshold				Level threshold reference
+307	Meditite	0	308	Medicham	0	4	Level	37	0		Projected level threshold				Level threshold reference
+309	Electrike	0	310	Manectric	0	4	Level	26	0		Projected level threshold				Level threshold reference
+315	Roselia	0	407	Roserade	0	8	Use item	0	107	Shiny Stone	Owned bag item or verified purchase	40	3000	https://www.powerpyx.com/pokemon-legends-z-a-all-evolution-item-locations/	Conditional; not proof of actual completion
+316	Gulpin	0	317	Swalot	0	4	Level	26	0		Projected level threshold				Level threshold reference
+318	Carvanha	0	319	Sharpedo	0	4	Level	30	0		Projected level threshold				Level threshold reference
+322	Numel	0	323	Camerupt	0	4	Level	33	0		Projected level threshold				Level threshold reference
+325	Spoink	0	326	Grumpig	0	4	Level	32	0		Projected level threshold				Level threshold reference
+333	Swablu	0	334	Altaria	0	4	Level	35	0		Projected level threshold				Level threshold reference
+349	Feebas	0	350	Milotic	0	6	Trade while holding item	0	537	Prism Scale	MM4+ and explicit trade partner confirmation; effort table only; owned bag item or verified purchase				Inventory-only; exact external acquisition not audited
+349	Feebas	0	350	Milotic	0	16	Beauty condition (not verified in Z-A)	0	170		Unsupported alternative; beauty trigger not verified				Unsupported alternative
+353	Shuppet	0	354	Banette	0	4	Level	37	0		Projected level threshold				Level threshold reference
+361	Snorunt	0	362	Glalie	0	4	Level	42	0		Projected level threshold				Level threshold reference
+361	Snorunt	0	478	Froslass	0	18	Female + use item	0	109	Dawn Stone	Required gender + owned bag item or verified purchase	40	3000	https://www.powerpyx.com/pokemon-legends-z-a-all-evolution-item-locations/	Conditional; not proof of actual completion
+371	Bagon	0	372	Shelgon	0	4	Level	30	0		Projected level threshold				Level threshold reference
+372	Shelgon	0	373	Salamence	0	4	Level	50	0		Projected level threshold				Level threshold reference
+374	Beldum	0	375	Metang	0	4	Level	20	0		Projected level threshold				Level threshold reference
+375	Metang	0	376	Metagross	0	4	Level	45	0		Projected level threshold				Level threshold reference
+396	Starly	0	397	Staravia	0	4	Level	14	0		Projected level threshold				Level threshold reference
+397	Staravia	0	398	Staraptor	0	4	Level	34	0		Projected level threshold				Level threshold reference
+406	Budew	0	315	Roselia	0	2	High friendship during daytime	0	0		Friendship + daytime; Eevee must remove Fairy moves				Conditional; not proof of actual completion
+427	Buneary	0	428	Lopunny	0	1	High friendship	0	0		Raise friendship; exact threshold not independently validated				Conditional; not proof of actual completion
+433	Chingling	0	358	Chimecho	0	3	High friendship at night	0	0		Friendship + night; Eevee must remove Fairy moves				Conditional; not proof of actual completion
+439	Mime Jr.	0	122	Mr. Mime	0	21	Know move	0	102		Known or level-learnable move				Conditional; not proof of actual completion
+443	Gible	0	444	Gabite	0	4	Level	24	0		Projected level threshold				Level threshold reference
+444	Gabite	0	445	Garchomp	0	4	Level	48	0		Projected level threshold				Level threshold reference
+447	Riolu	0	448	Lucario	0	2	High friendship during daytime	0	0		Friendship + daytime; Eevee must remove Fairy moves				Conditional; not proof of actual completion
+449	Hippopotas	0	450	Hippowdon	0	4	Level	34	0		Projected level threshold				Level threshold reference
+459	Snover	0	460	Abomasnow	0	4	Level	40	0		Projected level threshold				Level threshold reference
+498	Tepig	0	499	Pignite	0	4	Level	17	0		Projected level threshold				Level threshold reference
+499	Pignite	0	500	Emboar	0	4	Level	36	0		Projected level threshold				Level threshold reference
+504	Patrat	0	505	Watchog	0	4	Level	20	0		Projected level threshold				Level threshold reference
+509	Purrloin	0	510	Liepard	0	4	Level	20	0		Projected level threshold				Level threshold reference
+511	Pansage	0	512	Simisage	0	8	Use item	0	85	Leaf Stone	Owned bag item or verified purchase	11	3000	https://allthings.how/stone-emporium-in-pokemon-legends-z-a-location-prices-and-stock/	Conditional; not proof of actual completion
+513	Pansear	0	514	Simisear	0	8	Use item	0	82	Fire Stone	Owned bag item or verified purchase	11	3000	https://allthings.how/stone-emporium-in-pokemon-legends-z-a-location-prices-and-stock/	Conditional; not proof of actual completion
+515	Panpour	0	516	Simipour	0	8	Use item	0	84	Water Stone	Owned bag item or verified purchase	11	3000	https://allthings.how/stone-emporium-in-pokemon-legends-z-a-location-prices-and-stock/	Conditional; not proof of actual completion
+517	Munna	0	518	Musharna	0	8	Use item	0	81	Moon Stone	Owned bag item or verified purchase	40	3000	https://www.powerpyx.com/pokemon-legends-z-a-all-evolution-item-locations/	Conditional; not proof of actual completion
+529	Drilbur	0	530	Excadrill	0	4	Level	31	0		Projected level threshold				Level threshold reference
+543	Venipede	0	544	Whirlipede	0	4	Level	22	0		Projected level threshold				Level threshold reference
+544	Whirlipede	0	545	Scolipede	0	4	Level	30	0		Projected level threshold				Level threshold reference
+551	Sandile	0	552	Krokorok	0	4	Level	29	0		Projected level threshold				Level threshold reference
+552	Krokorok	0	553	Krookodile	0	4	Level	40	0		Projected level threshold				Level threshold reference
+559	Scraggy	0	560	Scrafty	0	4	Level	39	0		Projected level threshold				Level threshold reference
+562	Yamask	0	563	Cofagrigus	0	4	Level	34	0		Projected level threshold				Level threshold reference
+568	Trubbish	0	569	Garbodor	0	4	Level	36	0		Projected level threshold				Level threshold reference
+582	Vanillite	0	583	Vanillish	0	4	Level	35	0		Projected level threshold				Level threshold reference
+583	Vanillish	0	584	Vanilluxe	0	4	Level	47	0		Projected level threshold				Level threshold reference
+590	Foongus	0	591	Amoonguss	0	4	Level	39	0		Projected level threshold				Level threshold reference
+602	Tynamo	0	603	Eelektrik	0	4	Level	39	0		Projected level threshold				Level threshold reference
+603	Eelektrik	0	604	Eelektross	0	8	Use item	0	83	Thunder Stone	Owned bag item or verified purchase	11	3000	https://allthings.how/stone-emporium-in-pokemon-legends-z-a-location-prices-and-stock/	Conditional; not proof of actual completion
+607	Litwick	0	608	Lampent	0	4	Level	41	0		Projected level threshold				Level threshold reference
+608	Lampent	0	609	Chandelure	0	8	Use item	0	108	Dusk Stone	Owned bag item or verified purchase	40	3000	https://www.powerpyx.com/pokemon-legends-z-a-all-evolution-item-locations/	Conditional; not proof of actual completion
+622	Golett	0	623	Golurk	0	4	Level	43	0		Projected level threshold				Level threshold reference
+650	Chespin	0	651	Quilladin	0	4	Level	16	0		Projected level threshold				Level threshold reference
+651	Quilladin	0	652	Chesnaught	0	4	Level	36	0		Projected level threshold				Level threshold reference
+653	Fennekin	0	654	Braixen	0	4	Level	16	0		Projected level threshold				Level threshold reference
+654	Braixen	0	655	Delphox	0	4	Level	36	0		Projected level threshold				Level threshold reference
+656	Froakie	0	657	Frogadier	0	4	Level	16	0		Projected level threshold				Level threshold reference
+657	Frogadier	0	658	Greninja	0	4	Level	36	0		Projected level threshold				Level threshold reference
+659	Bunnelby	0	660	Diggersby	0	4	Level	20	0		Projected level threshold				Level threshold reference
+661	Fletchling	0	662	Fletchinder	0	4	Level	17	0		Projected level threshold				Level threshold reference
+662	Fletchinder	0	663	Talonflame	0	4	Level	35	0		Projected level threshold				Level threshold reference
+664	Scatterbug	0	665	Spewpa	0	4	Level	9	0		Projected level threshold				Level threshold reference
+665	Spewpa	0	666	Vivillon	0	4	Level	12	0		Projected level threshold				Level threshold reference
+667	Litleo	0	668	Pyroar	0	4	Level	35	0		Projected level threshold				Level threshold reference
+669	Flabébé	0	670	Floette	0	4	Level	19	0		Projected level threshold				Level threshold reference
+670	Floette	0	671	Florges	0	8	Use item	0	107	Shiny Stone	Owned bag item or verified purchase	40	3000	https://www.powerpyx.com/pokemon-legends-z-a-all-evolution-item-locations/	Conditional; not proof of actual completion
+672	Skiddo	0	673	Gogoat	0	4	Level	32	0		Projected level threshold				Level threshold reference
+674	Pancham	0	675	Pangoro	0	30	Dark-type move requirement	32	0		Dark type in party available from owned roster				Conditional; not proof of actual completion
+677	Espurr	0	678	Meowstic	0	23	Male + level	25	0		Male and level				Conditional; not proof of actual completion
+677	Espurr	0	678	Meowstic	1	34	Female form + level	25	0		Female and level				Conditional; not proof of actual completion
+679	Honedge	0	680	Doublade	0	4	Level	35	0		Projected level threshold				Level threshold reference
+680	Doublade	0	681	Aegislash	0	8	Use item	0	108	Dusk Stone	Owned bag item or verified purchase	40	3000	https://www.powerpyx.com/pokemon-legends-z-a-all-evolution-item-locations/	Conditional; not proof of actual completion
+682	Spritzee	0	683	Aromatisse	0	6	Trade while holding item	0	647	Sachet	MM4+ and explicit trade partner confirmation; effort table only; owned bag item or verified purchase				Inventory-only; exact external acquisition not audited
+684	Swirlix	0	685	Slurpuff	0	6	Trade while holding item	0	646	Whipped Dream	MM4+ and explicit trade partner confirmation; effort table only; owned bag item or verified purchase				Inventory-only; exact external acquisition not audited
+686	Inkay	0	687	Malamar	0	28	Hold console upside down	30	0		Manual console orientation				Conditional; not proof of actual completion
+688	Binacle	0	689	Barbaracle	0	4	Level	39	0		Projected level threshold				Level threshold reference
+690	Skrelp	0	691	Dragalge	0	4	Level	48	0		Projected level threshold				Level threshold reference
+692	Clauncher	0	693	Clawitzer	0	4	Level	37	0		Projected level threshold				Level threshold reference
+694	Helioptile	0	695	Heliolisk	0	8	Use item	0	80	Sun Stone	Owned bag item or verified purchase	40	3000	https://www.powerpyx.com/pokemon-legends-z-a-all-evolution-item-locations/	Conditional; not proof of actual completion
+696	Tyrunt	0	697	Tyrantrum	0	32	Daytime	39	0		Daytime and level				Conditional; not proof of actual completion
+698	Amaura	0	699	Aurorus	0	33	Nighttime	39	0		Nighttime and level				Conditional; not proof of actual completion
+704	Goomy	0	705	Sliggoo	0	4	Level	40	0		Projected level threshold				Level threshold reference
+705	Sliggoo	0	706	Goodra	0	31	Rain/weather	50	0		Weather condition; wait for applicable weather				Conditional; not proof of actual completion
+708	Phantump	0	709	Trevenant	0	5	Trade with another player	0	0		MM4+ and explicit trade partner confirmation; effort table only				Conditional; not proof of actual completion
+710	Pumpkaboo	0	711	Gourgeist	0	5	Trade with another player	0	0		MM4+ and explicit trade partner confirmation; effort table only				Conditional; not proof of actual completion
+712	Bergmite	0	713	Avalugg	0	4	Level	37	0		Projected level threshold				Level threshold reference
+714	Noibat	0	715	Noivern	0	4	Level	48	0		Projected level threshold				Level threshold reference
+739	Crabrawler	0	740	Crabominable	0	8	Use item	0	849	Ice Stone	Owned bag item or verified purchase	40	3000	https://www.powerpyx.com/pokemon-legends-z-a-all-evolution-item-locations/	Conditional; not proof of actual completion
+739	Crabrawler	0	740	Crabominable	0	39	Location-specific evolution (verify)	0	0		Unsupported alternative; location trigger not verified				Unsupported alternative
+767	Wimpod	0	768	Golisopod	0	4	Level	30	0		Projected level threshold				Level threshold reference
+769	Sandygast	0	770	Palossand	0	4	Level	42	0		Projected level threshold				Level threshold reference
+821	Rookidee	0	822	Corvisquire	0	4	Level	18	0		Projected level threshold				Level threshold reference
+822	Corvisquire	0	823	Corviknight	0	4	Level	38	0		Projected level threshold				Level threshold reference
+827	Nickit	0	828	Thievul	0	4	Level	18	0		Projected level threshold				Level threshold reference
+848	Toxel	0	849	Toxtricity	0	46	Amped nature	30	0		Original nature category				Conditional; not proof of actual completion
+848	Toxel	0	849	Toxtricity	1	47	Low Key nature	30	0		Original nature category				Conditional; not proof of actual completion
+852	Clobbopus	0	853	Grapploct	0	21	Know move	0	269		Known or level-learnable move				Conditional; not proof of actual completion
+926	Fidough	0	927	Dachsbun	0	4	Level	26	0		Projected level threshold				Level threshold reference
+932	Nacli	0	933	Naclstack	0	4	Level	24	0		Projected level threshold				Level threshold reference
+933	Naclstack	0	934	Garganacl	0	4	Level	38	0		Projected level threshold				Level threshold reference
+935	Charcadet	0	936	Armarouge	0	8	Use item	0	2344	Auspicious Armor	Owned bag item or verified purchase				Inventory-only; exact external acquisition not audited
+935	Charcadet	0	937	Ceruledge	0	8	Use item	0	1861	Malicious Armor	Owned bag item or verified purchase				Inventory-only; exact external acquisition not audited
+942	Maschiff	0	943	Mabosstiff	0	4	Level	30	0		Projected level threshold				Level threshold reference
+944	Shroodle	0	945	Grafaiai	0	4	Level	28	0		Projected level threshold				Level threshold reference
+951	Capsakid	0	952	Scovillain	0	8	Use item	30	82	Fire Stone	Owned bag item or verified purchase	11	3000	https://allthings.how/stone-emporium-in-pokemon-legends-z-a-location-prices-and-stock/	Conditional; not proof of actual completion
+957	Tinkatink	0	958	Tinkatuff	0	4	Level	24	0		Projected level threshold				Level threshold reference
+958	Tinkatuff	0	959	Tinkaton	0	4	Level	38	0		Projected level threshold				Level threshold reference
+969	Glimmet	0	970	Glimmora	0	4	Level	35	0		Projected level threshold				Level threshold reference
+971	Greavard	0	972	Houndstone	0	33	Nighttime	30	0		Nighttime and level				Conditional; not proof of actual completion
+996	Frigibax	0	997	Arctibax	0	4	Level	35	0		Projected level threshold				Level threshold reference
+997	Arctibax	0	998	Baxcalibur	0	4	Level	54	0		Projected level threshold				Level threshold reference
+999	Gimmighoul	0	1000	Gholdengo	0	54	Collect 999 Gimmighoul Coins	0	999	999 Gimmighoul Coins	999 owned Gimmighoul Coins				Conditional; not proof of actual completion
+52	Meowth	1	53	Persian	1	1	High friendship	0	0		Raise friendship; exact threshold not independently validated				Conditional; not proof of actual completion
+52	Meowth	2	863	Perrserker	0	4	Level	28	0		Projected level threshold				Level threshold reference
+79	Slowpoke	1	80	Slowbro	2	8	Use item	0	1582	Galarica Cuff	Owned bag item or verified purchase				Inventory-only; exact external acquisition not audited
+79	Slowpoke	1	199	Slowking	1	8	Use item	0	1592	Galarica Wreath	Owned bag item or verified purchase				Inventory-only; exact external acquisition not audited
+83	Farfetch’d	1	865	Sirfetch’d	0	43	Land 3 critical hits in one battle	0	3		Complete three critical hits in one battle				Conditional; not proof of actual completion
+122	Mr. Mime	1	866	Mr. Rime	0	4	Level	42	0		Projected level threshold				Level threshold reference
+211	Qwilfish	1	904	Overqwil	0	62	Use Barb Barrage 20 times	0	20		Know Barb Barrage; complete usage requirement				Conditional; not proof of actual completion
+562	Yamask	1	867	Runerigus	0	44	Take at least 49 damage and walk under bridge between Zones 11 and 17	0	49		Damage and bridge crossing; conservative MM25 floor				Conditional; not proof of actual completion
+664	Scatterbug	1	665	Spewpa	1	4	Level	9	0		Projected level threshold				Level threshold reference
+664	Scatterbug	2	665	Spewpa	2	4	Level	9	0		Projected level threshold				Level threshold reference
+664	Scatterbug	3	665	Spewpa	3	4	Level	9	0		Projected level threshold				Level threshold reference
+664	Scatterbug	4	665	Spewpa	4	4	Level	9	0		Projected level threshold				Level threshold reference
+664	Scatterbug	5	665	Spewpa	5	4	Level	9	0		Projected level threshold				Level threshold reference
+664	Scatterbug	6	665	Spewpa	6	4	Level	9	0		Projected level threshold				Level threshold reference
+664	Scatterbug	7	665	Spewpa	7	4	Level	9	0		Projected level threshold				Level threshold reference
+664	Scatterbug	8	665	Spewpa	8	4	Level	9	0		Projected level threshold				Level threshold reference
+664	Scatterbug	9	665	Spewpa	9	4	Level	9	0		Projected level threshold				Level threshold reference
+664	Scatterbug	10	665	Spewpa	10	4	Level	9	0		Projected level threshold				Level threshold reference
+664	Scatterbug	11	665	Spewpa	11	4	Level	9	0		Projected level threshold				Level threshold reference
+664	Scatterbug	12	665	Spewpa	12	4	Level	9	0		Projected level threshold				Level threshold reference
+664	Scatterbug	13	665	Spewpa	13	4	Level	9	0		Projected level threshold				Level threshold reference
+664	Scatterbug	14	665	Spewpa	14	4	Level	9	0		Projected level threshold				Level threshold reference
+664	Scatterbug	15	665	Spewpa	15	4	Level	9	0		Projected level threshold				Level threshold reference
+664	Scatterbug	16	665	Spewpa	16	4	Level	9	0		Projected level threshold				Level threshold reference
+664	Scatterbug	17	665	Spewpa	17	4	Level	9	0		Projected level threshold				Level threshold reference
+664	Scatterbug	18	665	Spewpa	18	4	Level	9	0		Projected level threshold				Level threshold reference
+664	Scatterbug	19	665	Spewpa	19	4	Level	9	0		Projected level threshold				Level threshold reference
+665	Spewpa	1	666	Vivillon	1	4	Level	12	0		Projected level threshold				Level threshold reference
+665	Spewpa	2	666	Vivillon	2	4	Level	12	0		Projected level threshold				Level threshold reference
+665	Spewpa	3	666	Vivillon	3	4	Level	12	0		Projected level threshold				Level threshold reference
+665	Spewpa	4	666	Vivillon	4	4	Level	12	0		Projected level threshold				Level threshold reference
+665	Spewpa	5	666	Vivillon	5	4	Level	12	0		Projected level threshold				Level threshold reference
+665	Spewpa	6	666	Vivillon	6	4	Level	12	0		Projected level threshold				Level threshold reference
+665	Spewpa	7	666	Vivillon	7	4	Level	12	0		Projected level threshold				Level threshold reference
+665	Spewpa	8	666	Vivillon	8	4	Level	12	0		Projected level threshold				Level threshold reference
+665	Spewpa	9	666	Vivillon	9	4	Level	12	0		Projected level threshold				Level threshold reference
+665	Spewpa	10	666	Vivillon	10	4	Level	12	0		Projected level threshold				Level threshold reference
+665	Spewpa	11	666	Vivillon	11	4	Level	12	0		Projected level threshold				Level threshold reference
+665	Spewpa	12	666	Vivillon	12	4	Level	12	0		Projected level threshold				Level threshold reference
+665	Spewpa	13	666	Vivillon	13	4	Level	12	0		Projected level threshold				Level threshold reference
+665	Spewpa	14	666	Vivillon	14	4	Level	12	0		Projected level threshold				Level threshold reference
+665	Spewpa	15	666	Vivillon	15	4	Level	12	0		Projected level threshold				Level threshold reference
+665	Spewpa	16	666	Vivillon	16	4	Level	12	0		Projected level threshold				Level threshold reference
+665	Spewpa	17	666	Vivillon	17	4	Level	12	0		Projected level threshold				Level threshold reference
+665	Spewpa	18	666	Vivillon	18	4	Level	12	0		Projected level threshold				Level threshold reference
+665	Spewpa	19	666	Vivillon	19	4	Level	12	0		Projected level threshold				Level threshold reference
+669	Flabébé	1	670	Floette	1	4	Level	19	0		Projected level threshold				Level threshold reference
+669	Flabébé	2	670	Floette	2	4	Level	19	0		Projected level threshold				Level threshold reference
+669	Flabébé	3	670	Floette	3	4	Level	19	0		Projected level threshold				Level threshold reference
+669	Flabébé	4	670	Floette	4	4	Level	19	0		Projected level threshold				Level threshold reference
+670	Floette	1	671	Florges	1	8	Use item	0	107	Shiny Stone	Owned bag item or verified purchase	40	3000	https://www.powerpyx.com/pokemon-legends-z-a-all-evolution-item-locations/	Conditional; not proof of actual completion
+670	Floette	2	671	Florges	2	8	Use item	0	107	Shiny Stone	Owned bag item or verified purchase	40	3000	https://www.powerpyx.com/pokemon-legends-z-a-all-evolution-item-locations/	Conditional; not proof of actual completion
+670	Floette	3	671	Florges	3	8	Use item	0	107	Shiny Stone	Owned bag item or verified purchase	40	3000	https://www.powerpyx.com/pokemon-legends-z-a-all-evolution-item-locations/	Conditional; not proof of actual completion
+670	Floette	4	671	Florges	4	8	Use item	0	107	Shiny Stone	Owned bag item or verified purchase	40	3000	https://www.powerpyx.com/pokemon-legends-z-a-all-evolution-item-locations/	Conditional; not proof of actual completion
+705	Sliggoo	1	706	Goodra	1	31	Rain/weather	50	1		Weather condition; wait for applicable weather				Conditional; not proof of actual completion
+710	Pumpkaboo	1	711	Gourgeist	1	5	Trade with another player	0	0		MM4+ and explicit trade partner confirmation; effort table only				Conditional; not proof of actual completion
+710	Pumpkaboo	2	711	Gourgeist	2	5	Trade with another player	0	0		MM4+ and explicit trade partner confirmation; effort table only				Conditional; not proof of actual completion
+710	Pumpkaboo	3	711	Gourgeist	3	5	Trade with another player	0	0		MM4+ and explicit trade partner confirmation; effort table only				Conditional; not proof of actual completion
+999	Gimmighoul	1	1000	Gholdengo	0	54	Collect 999 Gimmighoul Coins	0	999	999 Gimmighoul Coins	999 owned Gimmighoul Coins				Conditional; not proof of actual completion
