@@ -32,7 +32,7 @@ From ID	From	From form	To ID	To	To form	Method code	Method	Level field	Raw argum
 104	Cubone	0	105	Marowak	0	4	Level	28	0		Projected level threshold				Level threshold reference
 120	Staryu	0	121	Starmie	0	8	Use item	0	84	Water Stone	Owned bag item or verified purchase	11	3000	https://allthings.how/stone-emporium-in-pokemon-legends-z-a-location-prices-and-stock/	Conditional; not proof of actual completion
 123	Scyther	0	212	Scizor	0	6	Trade while holding item	0	233	Metal Coat	MM4+ and explicit trade partner confirmation; effort table only; owned bag item or verified purchase	39	4980	https://bulbapedia.bulbagarden.net/wiki/Racine_Construction	Conditional; not proof of actual completion
-123	Scyther	0	900	Kleavor	0	8	Use item	0	1691	Black Augurite	Owned bag item or verified purchase				Inventory-only; exact external acquisition not audited
+123	Scyther	0	900	Kleavor	0	8	Use item	0	1691	Black Augurite	Owned bag item or verified purchase				Inventory-only; documented sources are informational
 129	Magikarp	0	130	Gyarados	0	4	Level	20	0		Projected level threshold				Level threshold reference
 133	Eevee	0	470	Leafeon	0	8	Use item	0	85	Leaf Stone	Owned bag item or verified purchase	11	3000	https://allthings.how/stone-emporium-in-pokemon-legends-z-a-location-prices-and-stock/	Conditional; not proof of actual completion
 133	Eevee	0	471	Glaceon	0	8	Use item	0	849	Ice Stone	Owned bag item or verified purchase	40	3000	https://www.powerpyx.com/pokemon-legends-z-a-all-evolution-item-locations/	Conditional; not proof of actual completion
@@ -42,7 +42,7 @@ From ID	From	From form	To ID	To	To form	Method code	Method	Level field	Raw argum
 133	Eevee	0	700	Sylveon	0	29	High friendship + Fairy-type move	0	17		Friendship and Fairy-type move				Conditional; not proof of actual completion
 133	Eevee	0	196	Espeon	0	2	High friendship during daytime	0	0		Friendship + daytime; Eevee must remove Fairy moves				Conditional; not proof of actual completion
 133	Eevee	0	197	Umbreon	0	3	High friendship at night	0	0		Friendship + night; Eevee must remove Fairy moves				Conditional; not proof of actual completion
-137	Porygon	0	233	Porygon2	0	6	Trade while holding item	0	252	Upgrade	MM4+ and explicit trade partner confirmation; effort table only; owned bag item or verified purchase				Inventory-only; exact external acquisition not audited
+137	Porygon	0	233	Porygon2	0	6	Trade while holding item	0	252	Upgrade	MM4+ and explicit trade partner confirmation; effort table only; owned bag item or verified purchase				Inventory-only; documented sources are informational
 147	Dratini	0	148	Dragonair	0	4	Level	30	0		Projected level threshold				Level threshold reference
 148	Dragonair	0	149	Dragonite	0	4	Level	55	0		Projected level threshold				Level threshold reference
 152	Chikorita	0	153	Bayleef	0	4	Level	16	0		Projected level threshold				Level threshold reference
@@ -56,7 +56,7 @@ From ID	From	From form	To ID	To	To form	Method code	Method	Level field	Raw argum
 179	Mareep	0	180	Flaaffy	0	4	Level	15	0		Projected level threshold				Level threshold reference
 180	Flaaffy	0	181	Ampharos	0	4	Level	30	0		Projected level threshold				Level threshold reference
 228	Houndour	0	229	Houndoom	0	4	Level	24	0		Projected level threshold				Level threshold reference
-233	Porygon2	0	474	Porygon-Z	0	6	Trade while holding item	0	324	Dubious Disc	MM4+ and explicit trade partner confirmation; effort table only; owned bag item or verified purchase				Inventory-only; exact external acquisition not audited
+233	Porygon2	0	474	Porygon-Z	0	6	Trade while holding item	0	324	Dubious Disc	MM4+ and explicit trade partner confirmation; effort table only; owned bag item or verified purchase				Inventory-only; documented sources are informational
 246	Larvitar	0	247	Pupitar	0	4	Level	30	0		Projected level threshold				Level threshold reference
 247	Pupitar	0	248	Tyranitar	0	4	Level	55	0		Projected level threshold				Level threshold reference
 252	Treecko	0	253	Grovyle	0	4	Level	16	0		Projected level threshold				Level threshold reference
@@ -78,7 +78,7 @@ From ID	From	From form	To ID	To	To form	Method code	Method	Level field	Raw argum
 322	Numel	0	323	Camerupt	0	4	Level	33	0		Projected level threshold				Level threshold reference
 325	Spoink	0	326	Grumpig	0	4	Level	32	0		Projected level threshold				Level threshold reference
 333	Swablu	0	334	Altaria	0	4	Level	35	0		Projected level threshold				Level threshold reference
-349	Feebas	0	350	Milotic	0	6	Trade while holding item	0	537	Prism Scale	MM4+ and explicit trade partner confirmation; effort table only; owned bag item or verified purchase				Inventory-only; exact external acquisition not audited
+349	Feebas	0	350	Milotic	0	6	Trade while holding item	0	537	Prism Scale	MM4+ and explicit trade partner confirmation; effort table only; owned bag item or verified purchase				Inventory-only; documented sources are informational
 349	Feebas	0	350	Milotic	0	16	Beauty condition (not verified in Z-A)	0	170		Unsupported alternative; beauty trigger not verified				Unsupported alternative
 353	Shuppet	0	354	Banette	0	4	Level	37	0		Projected level threshold				Level threshold reference
 361	Snorunt	0	362	Glalie	0	4	Level	42	0		Projected level threshold				Level threshold reference
@@ -142,8 +142,8 @@ From ID	From	From form	To ID	To	To form	Method code	Method	Level field	Raw argum
 677	Espurr	0	678	Meowstic	1	34	Female form + level	25	0		Female and level				Conditional; not proof of actual completion
 679	Honedge	0	680	Doublade	0	4	Level	35	0		Projected level threshold				Level threshold reference
 680	Doublade	0	681	Aegislash	0	8	Use item	0	108	Dusk Stone	Owned bag item or verified purchase	40	3000	https://www.powerpyx.com/pokemon-legends-z-a-all-evolution-item-locations/	Conditional; not proof of actual completion
-682	Spritzee	0	683	Aromatisse	0	6	Trade while holding item	0	647	Sachet	MM4+ and explicit trade partner confirmation; effort table only; owned bag item or verified purchase				Inventory-only; exact external acquisition not audited
-684	Swirlix	0	685	Slurpuff	0	6	Trade while holding item	0	646	Whipped Dream	MM4+ and explicit trade partner confirmation; effort table only; owned bag item or verified purchase				Inventory-only; exact external acquisition not audited
+682	Spritzee	0	683	Aromatisse	0	6	Trade while holding item	0	647	Sachet	MM4+ and explicit trade partner confirmation; effort table only; owned bag item or verified purchase				Inventory-only; documented sources are informational
+684	Swirlix	0	685	Slurpuff	0	6	Trade while holding item	0	646	Whipped Dream	MM4+ and explicit trade partner confirmation; effort table only; owned bag item or verified purchase				Inventory-only; documented sources are informational
 686	Inkay	0	687	Malamar	0	28	Hold console upside down	30	0		Manual console orientation				Conditional; not proof of actual completion
 688	Binacle	0	689	Barbaracle	0	4	Level	39	0		Projected level threshold				Level threshold reference
 690	Skrelp	0	691	Dragalge	0	4	Level	48	0		Projected level threshold				Level threshold reference
@@ -170,8 +170,8 @@ From ID	From	From form	To ID	To	To form	Method code	Method	Level field	Raw argum
 926	Fidough	0	927	Dachsbun	0	4	Level	26	0		Projected level threshold				Level threshold reference
 932	Nacli	0	933	Naclstack	0	4	Level	24	0		Projected level threshold				Level threshold reference
 933	Naclstack	0	934	Garganacl	0	4	Level	38	0		Projected level threshold				Level threshold reference
-935	Charcadet	0	936	Armarouge	0	8	Use item	0	2344	Auspicious Armor	Owned bag item or verified purchase				Inventory-only; exact external acquisition not audited
-935	Charcadet	0	937	Ceruledge	0	8	Use item	0	1861	Malicious Armor	Owned bag item or verified purchase				Inventory-only; exact external acquisition not audited
+935	Charcadet	0	936	Armarouge	0	8	Use item	0	2344	Auspicious Armor	Owned bag item or verified purchase				Inventory-only; documented sources are informational
+935	Charcadet	0	937	Ceruledge	0	8	Use item	0	1861	Malicious Armor	Owned bag item or verified purchase				Inventory-only; documented sources are informational
 942	Maschiff	0	943	Mabosstiff	0	4	Level	30	0		Projected level threshold				Level threshold reference
 944	Shroodle	0	945	Grafaiai	0	4	Level	28	0		Projected level threshold				Level threshold reference
 951	Capsakid	0	952	Scovillain	0	8	Use item	30	82	Fire Stone	Owned bag item or verified purchase	11	3000	https://allthings.how/stone-emporium-in-pokemon-legends-z-a-location-prices-and-stock/	Conditional; not proof of actual completion
@@ -184,8 +184,8 @@ From ID	From	From form	To ID	To	To form	Method code	Method	Level field	Raw argum
 999	Gimmighoul	0	1000	Gholdengo	0	54	Collect 999 Gimmighoul Coins	0	999	999 Gimmighoul Coins	999 owned Gimmighoul Coins				Conditional; not proof of actual completion
 52	Meowth	1	53	Persian	1	1	High friendship	0	0		Raise friendship; exact threshold not independently validated				Conditional; not proof of actual completion
 52	Meowth	2	863	Perrserker	0	4	Level	28	0		Projected level threshold				Level threshold reference
-79	Slowpoke	1	80	Slowbro	2	8	Use item	0	1582	Galarica Cuff	Owned bag item or verified purchase				Inventory-only; exact external acquisition not audited
-79	Slowpoke	1	199	Slowking	1	8	Use item	0	1592	Galarica Wreath	Owned bag item or verified purchase				Inventory-only; exact external acquisition not audited
+79	Slowpoke	1	80	Slowbro	2	8	Use item	0	1582	Galarica Cuff	Owned bag item or verified purchase				Inventory-only; documented sources are informational
+79	Slowpoke	1	199	Slowking	1	8	Use item	0	1592	Galarica Wreath	Owned bag item or verified purchase				Inventory-only; documented sources are informational
 83	Farfetch’d	1	865	Sirfetch’d	0	43	Land 3 critical hits in one battle	0	3		Complete three critical hits in one battle				Conditional; not proof of actual completion
 122	Mr. Mime	1	866	Mr. Rime	0	4	Level	42	0		Projected level threshold				Level threshold reference
 211	Qwilfish	1	904	Overqwil	0	62	Use Barb Barrage 20 times	0	20		Know Barb Barrage; complete usage requirement				Conditional; not proof of actual completion

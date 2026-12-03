@@ -1,0 +1,63 @@
+Species ID	Species	Form	Location	Status	Condition	Reason	Source
+664	Scatterbug	0	Wild Zone 1	superseded		Correct Meadow form already has reviewed route	https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_1
+665	Spewpa	0	Wild Zone 4	superseded	Daytime	Correct Meadow form already has reviewed route	https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_4
+504	Patrat	0	Wild Zone 5	catalog-only		Prior guide row conflicts with PKHeX encounter slots	https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_5
+661	Fletchling	0	Wild Zone 5	catalog-only		Prior guide row conflicts with PKHeX encounter slots	https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_5
+662	Fletchinder	0	Wild Zone 5	catalog-only		Prior guide row conflicts with PKHeX encounter slots	https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_5
+688	Binacle	0	Wild Zone 5	catalog-only		Prior guide row conflicts with PKHeX encounter slots	https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_5
+92	Gastly	0	Wild Zone 7	catalog-only	Nighttime; Rank F required	Prior guide row conflicts with PKHeX encounter slots	https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_7
+319	Sharpedo	0	Wild Zone 10	catalog-only	Rank F required	Prior guide row conflicts with PKHeX encounter slots	https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_10
+713	Avalugg	0	Wild Zone 12	catalog-only	Rank E required	Prior guide row conflicts with PKHeX encounter slots	https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_12
+666	Vivillon	0	Wild Zone 13	superseded	Daytime; Rank E required	Correct Meadow form already has reviewed route	https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_13
+663	Talonflame	0	Wild Zone 17	catalog-only	Rank C required	Prior guide row conflicts with PKHeX encounter slots	https://bulbapedia.bulbagarden.net/wiki/Wild_Zone_17
+701	Hawlucha	0	Magenta Sector 1 · café rooftop	catalog-only	Exact earliest objective/traversal or ordinary vs Alpha range pending		https://rotomlabs.net/locations/legends-z-a/magenta-district
+303	Mawile	0	Bleu Sector 8	catalog-only	Exact earliest objective/traversal or ordinary vs Alpha range pending		https://rotomlabs.net/locations/legends-z-a/bleu-district
+704	Goomy	0	Vert Sector 9 · bridge; rain	catalog-only	Exact earliest objective/traversal or ordinary vs Alpha range pending		https://rotomlabs.net/locations/legends-z-a/vert-district
+280	Ralts	0	Bleu Sector 7	catalog-only	Exact earliest objective/traversal or ordinary vs Alpha range pending		https://rotomlabs.net/locations/legends-z-a/bleu-district
+280	Ralts	0	Magenta Sector 7	catalog-only	Exact earliest objective/traversal or ordinary vs Alpha range pending		https://rotomlabs.net/locations/legends-z-a/magenta-district
+280	Ralts	0	Rouge Sector 2	catalog-only	Exact earliest objective/traversal or ordinary vs Alpha range pending		https://rotomlabs.net/locations/legends-z-a/rouge-district
+447	Riolu	0	Bleu Sector 5 · rooftop	catalog-only	Exact earliest objective/traversal or ordinary vs Alpha range pending		https://rotomlabs.net/locations/legends-z-a/bleu-district
+447	Riolu	0	Vert Sector 8 · rooftop	catalog-only	Exact earliest objective/traversal or ordinary vs Alpha range pending		https://rotomlabs.net/locations/legends-z-a/vert-district
+511	Pansage	0	Bleu Sector 6 · northwest rooftop	catalog-only	Exact earliest objective/traversal or ordinary vs Alpha range pending		https://rotomlabs.net/locations/legends-z-a/bleu-district
+513	Pansear	0	Bleu Sector 6 · northwest rooftop	catalog-only	Exact earliest objective/traversal or ordinary vs Alpha range pending		https://rotomlabs.net/locations/legends-z-a/bleu-district
+515	Panpour	0	Bleu Sector 6 · northwest rooftop	catalog-only	Exact earliest objective/traversal or ordinary vs Alpha range pending		https://rotomlabs.net/locations/legends-z-a/bleu-district
+682	Spritzee	0	City district encounters	catalog-only	Exact earliest objective/traversal or ordinary vs Alpha range pending		https://www.serebii.net/pokearth/lumiosecity/
+684	Swirlix	0	City district encounters	catalog-only	Exact earliest objective/traversal or ordinary vs Alpha range pending		https://www.serebii.net/pokearth/lumiosecity/
+669	Flabébé	0	City rooftop encounter	catalog-only	Exact earliest objective/traversal or ordinary vs Alpha range pending		https://www.serebii.net/pokearth/lumiosecity/
+63	Abra	0	City district encounters	catalog-only	Exact earliest objective/traversal or ordinary vs Alpha range pending		https://www.serebii.net/pokearth/lumiosecity/
+353	Shuppet	0	City district encounters	catalog-only	Exact earliest objective/traversal or ordinary vs Alpha range pending		https://www.serebii.net/pokearth/lumiosecity/
+333	Swablu	0	City district encounters	catalog-only	Exact earliest objective/traversal or ordinary vs Alpha range pending		https://www.serebii.net/pokearth/lumiosecity/
+120	Staryu	0	City district encounters	catalog-only	Exact earliest objective/traversal or ordinary vs Alpha range pending		https://www.serebii.net/pokearth/lumiosecity/
+303	Mawile	0	Magenta Sector 9	catalog-only	Exact earliest objective/traversal or ordinary vs Alpha range pending		https://rotomlabs.net/locations/legends-z-a/magenta-district
+568	Trubbish	0	Magenta Sector 9	catalog-only	Exact earliest objective/traversal or ordinary vs Alpha range pending		https://rotomlabs.net/locations/legends-z-a/magenta-district
+701	Hawlucha	0	Magenta Sector 9	catalog-only	Exact earliest objective/traversal or ordinary vs Alpha range pending		https://rotomlabs.net/locations/legends-z-a/magenta-district
+94	Gengar	0	MM20 · Rust Syndicate story encounter	catalog-only	Capture objective and level pending		https://www.thonky.com/pokemon-legends-z-a/list-of-pokemon-locations
+280	Ralts	0	Mystery Gift Ralts with Gardevoirite	expired	Distribution ended 2026-02-28; already owned still eligible		https://www.serebii.net/legendsz-a/internetevents.shtml
+152	Chikorita	0	MM1 · starter choice (one only)	catalog-only	Exact one-time claim or DLC unlock not decoded		https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_Legends%3A_Z-A
+158	Totodile	0	MM1 · starter choice (one only)	catalog-only	Exact one-time claim or DLC unlock not decoded		https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_Legends%3A_Z-A
+498	Tepig	0	MM1 · starter choice (one only)	catalog-only	Exact one-time claim or DLC unlock not decoded		https://bulbapedia.bulbagarden.net/wiki/List_of_in-game_event_Pok%C3%A9mon_in_Pok%C3%A9mon_Legends%3A_Z-A
+142	Aerodactyl	0	Research Lab · rare Alpha from Old Amber	catalog-only	Rare restoration result; not guaranteed		https://www.serebii.net/legendsz-a/giftpokemon.shtml
+696	Tyrunt	0	Research Lab · rare Alpha from Jaw Fossil	catalog-only	Rare restoration result; not guaranteed		https://www.serebii.net/legendsz-a/giftpokemon.shtml
+698	Amaura	0	Research Lab · rare Alpha from Sail Fossil	catalog-only	Rare restoration result; not guaranteed		https://www.serebii.net/legendsz-a/giftpokemon.shtml
+13	Weedle	0	Alpha Weedle quest	catalog-only	SM43 quest capture; exact earliest objective and retention conditions not decoded; catalog only		https://www.serebii.net/legendsz-a/sidemissions.shtml
+505	Watchog	0	Alpha Watchog quest	catalog-only	SM71 quest capture; exact earliest objective and retention conditions not decoded; catalog only		https://www.serebii.net/legendsz-a/sidemissions.shtml
+569	Garbodor	0	Garbodor quest	catalog-only	SM74 quest capture; exact earliest objective and retention conditions not decoded; catalog only		https://www.serebii.net/legendsz-a/sidemissions.shtml
+587	Emolga	0	Emolga quest	catalog-only	Exact one-time claim or DLC unlock not decoded		https://github.com/kwsch/PKHeX/blob/master/PKHeX.Core/Legality/Encounters/Data/Gen9/Encounters9a.cs
+660	Diggersby	0	Diggersby quest	catalog-only	Exact one-time claim or DLC unlock not decoded		https://github.com/kwsch/PKHeX/blob/master/PKHeX.Core/Legality/Encounters/Data/Gen9/Encounters9a.cs
+303	Mawile	0	Mawile quest	catalog-only	Exact one-time claim or DLC unlock not decoded		https://github.com/kwsch/PKHeX/blob/master/PKHeX.Core/Legality/Encounters/Data/Gen9/Encounters9a.cs
+92	Gastly	0	Old Building · story Gastly	catalog-only	Exact one-time claim or DLC unlock not decoded		https://github.com/kwsch/PKHeX/blob/master/PKHeX.Core/Legality/Encounters/Data/Gen9/Encounters9a.cs
+94	Gengar	0	Old Building · story Gengar	catalog-only	Exact one-time claim or DLC unlock not decoded		https://github.com/kwsch/PKHeX/blob/master/PKHeX.Core/Legality/Encounters/Data/Gen9/Encounters9a.cs
+703	Carbink	0	EX1 · Carbink	catalog-only	Exact one-time claim or DLC unlock not decoded		https://github.com/kwsch/PKHeX/blob/master/PKHeX.Core/Legality/Encounters/Data/Gen9/Encounters9a.cs
+359	Absol	0	DLC · Rogue Mega Absol	catalog-only	Exact one-time claim or DLC unlock not decoded		https://github.com/kwsch/PKHeX/blob/master/PKHeX.Core/Legality/Encounters/Data/Gen9/Encounters9a.cs
+398	Staraptor	0	DLC · Rogue Mega Staraptor	catalog-only	Exact one-time claim or DLC unlock not decoded		https://github.com/kwsch/PKHeX/blob/master/PKHeX.Core/Legality/Encounters/Data/Gen9/Encounters9a.cs
+678	Meowstic	0	DLC · Rogue Mega Meowstic	catalog-only	Exact one-time claim or DLC unlock not decoded		https://github.com/kwsch/PKHeX/blob/master/PKHeX.Core/Legality/Encounters/Data/Gen9/Encounters9a.cs
+978	Tatsugiri	0	DLC · Rogue Mega Tatsugiri	catalog-only	Exact one-time claim or DLC unlock not decoded		https://github.com/kwsch/PKHeX/blob/master/PKHeX.Core/Legality/Encounters/Data/Gen9/Encounters9a.cs
+551	Sandile	0	DLC · Sandile quest	catalog-only	Exact one-time claim or DLC unlock not decoded		https://github.com/kwsch/PKHeX/blob/master/PKHeX.Core/Legality/Encounters/Data/Gen9/Encounters9a.cs
+552	Krokorok	0	DLC · Krokorok quest	catalog-only	Exact one-time claim or DLC unlock not decoded		https://github.com/kwsch/PKHeX/blob/master/PKHeX.Core/Legality/Encounters/Data/Gen9/Encounters9a.cs
+769	Sandygast	0	DLC · Sandygast quest	catalog-only	Exact one-time claim or DLC unlock not decoded		https://github.com/kwsch/PKHeX/blob/master/PKHeX.Core/Legality/Encounters/Data/Gen9/Encounters9a.cs
+827	Nickit	0	DLC · Nickit quest	catalog-only	Exact one-time claim or DLC unlock not decoded		https://github.com/kwsch/PKHeX/blob/master/PKHeX.Core/Legality/Encounters/Data/Gen9/Encounters9a.cs
+932	Nacli	0	DLC · Nacli quest	catalog-only	Exact one-time claim or DLC unlock not decoded		https://github.com/kwsch/PKHeX/blob/master/PKHeX.Core/Legality/Encounters/Data/Gen9/Encounters9a.cs
+208	Steelix	0	MM40 · Wild Zone 3 anomalous Alpha	catalog-only	Catch or defeat during MM40; does not respawn; exact claim flag unknown		https://bulbapedia.bulbagarden.net/wiki/Alpha_Pok%C3%A9mon
+475	Gallade	0	MM40 · Wild Zone 5 anomalous Alpha	catalog-only	Catch or defeat during MM40; does not respawn; exact claim flag unknown		https://bulbapedia.bulbagarden.net/wiki/Alpha_Pok%C3%A9mon
+675	Pangoro	0	MM40 · Wild Zone 9 anomalous Alpha	catalog-only	Catch or defeat during MM40; does not respawn; exact claim flag unknown		https://bulbapedia.bulbagarden.net/wiki/Alpha_Pok%C3%A9mon
+666	Vivillon	19	Mystery Gift · Poké Ball Pattern Vivillon	catalog-only	Distribution Nov 6 2026 to Feb 26 2027 01:59 UTC; Mable research rewards unlock, internet and unclaimed gift required; date/claim gate not implemented		https://www.pokemon.com/br/noticias/receba-vivillon-com-padrao-poke-ball-no-pokemon-legends-z-a

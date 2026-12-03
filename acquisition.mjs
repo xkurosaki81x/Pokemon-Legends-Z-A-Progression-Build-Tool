@@ -1,3 +1,4 @@
+import {formPortalExamples} from './form-availability.mjs';
 import {portalExamples} from './portal-reference.mjs';
 import {applyEligibility} from './acquisition-eligibility.mjs';
 import {tierRows,tierSource,scanLegendaries,dlcProgress} from './dlc-progress.mjs';
@@ -176,6 +177,28 @@ for(const t of portalExamples){
  if(existing)Object.assign(existing,fields,{where:`Hyperspace ${t.tier}★ ${t.type} · example pool ${t.pool}`,lo:t.lo,hi:t.hi});
  else add(t.species,43,`Hyperspace ${t.tier}★ ${t.type} · example pool ${t.pool}`,t.lo,t.hi,fields);
 }
+// Documented one-time story routes, requiring explicit unclaimed confirmation.
+promote(r=>r.species===448&&r.where.includes('after credits'),{mission:39,status:'reviewed',requiresConfirmation:true,condition:'Postgame Hotel Z Lucario gift; confirm unlocked and unclaimed',gatePrecision:'Postgame conservative MM39 floor',source:'https://www.thonky.com/pokemon-legends-z-a/post-game'});
+promote(r=>r.species===707&&r.where.includes('story Klefki'),{mission:29,maxMission:29,where:'MM29 · story Klefki, sewers',status:'reviewed',requiresConfirmation:true,condition:'MM29 story capture; confirm objective still available',gatePrecision:'MM29 only; explicit claim confirmation',source:'https://www.thonky.com/pokemon-legends-z-a/'});
+for(const [id,sm,alpha] of [[13,43,true],[505,71,true],[569,74,false]])promote(r=>r.species===id&&r.where.endsWith('quest'),{sideMission:sm,alpha,condition:`SM${sm} quest capture; exact earliest objective and retention conditions not decoded; catalog only`,gatePrecision:'Quest identity documented; runtime gate unresolved',source:'https://www.serebii.net/legendsz-a/sidemissions.shtml'});
+// Dev.20: wild Lumiose Vivillon family is Meadow, not default form 0 (Icy Snow).
+for(const r of records.filter(r=>[664,665,666].includes(r.species)&&r.zone&&!r.dlc&&(r.form??0)===0&&r.status==='reviewed')){
+ const existing=records.find(x=>x!==r&&x.species===r.species&&x.form===6&&x.zone===r.zone&&!!x.alpha===!!r.alpha&&x.status==='reviewed');
+ if(existing){r.status='superseded';r.reason='Correct Meadow form already has reviewed route';}else{r.form=6;r.condition=(r.condition??'')+'; Meadow pattern';}
+}
+// City color routes cross-checked against exact local slots; conservative MM7 floor.
+for(const [form,loc] of [[1,17],[2,94],[3,24],[4,22]])cityRef(669,loc,7,'flower-color encounter','Match flower color; city traversal and respawn conditions apply; conservative MM7 floor','https://raiderking.com/pokemon-legends-z-a-all-flabebe-flower-color-locations/',form);
+// One-time Eternal Flower gift; never infer its claim status from absence alone.
+promote(r=>r.species===670&&r.form===5,{status:'reviewed',requiresConfirmation:true,condition:'MM39+ · win 15 Infinite Royale reward matches and rival battle; explicitly confirm gift unlocked and unclaimed',gatePrecision:'Confirmed objective; manual claim state',source:'https://www.thonky.com/pokemon-legends-z-a/post-game'});
+for(const t of formPortalExamples){
+ const slot=hyperspaceSlots.find(x=>x.species===t.species&&x.form===t.form&&!x.alpha&&x.lo<=t.lo&&x.hi>=t.hi);
+ if(!slot)throw Error(`Form portal lacks exact slot: ${t.species}/${t.form}/${t.tier}`);
+ const fields={form:t.form,dlc:true,tier:t.tier,encounterKind:'hyperspace',condition:`Random ${t.type}-type portal; ${t.focus}; appropriate donut; base capture level; exact color/form cluster may vary`,source:t.source,referenceSource:slot.source,gatePrecision:t.pool?'Documented example pool and exact base level':'Documented type/tier and reference range; per-form cluster unverified',portalType:t.type,portalPool:t.pool,portalFocus:t.focus,conditional:true};
+ const where=`Hyperspace ${t.tier}★ ${t.type}${t.pool?' · example pool '+t.pool:''}`;
+ const r=records.find(x=>x.encounterKind==='hyperspace'&&x.species===t.species&&(x.form??0)===t.form&&x.tier===t.tier);
+ if(r)Object.assign(r,fields,{where,lo:t.lo,hi:t.hi});else add(t.species,43,where,t.lo,t.hi,fields);
+}
+add(666,5,'Mystery Gift · Poké Ball Pattern Vivillon',66,66,{form:19,status:'catalog-only',oneOff:true,encounterKind:'event',condition:'Distribution Nov 6 2026 to Feb 26 2027 01:59 UTC; Mable research rewards unlock, internet and unclaimed gift required; date/claim gate not implemented',source:'https://www.pokemon.com/br/noticias/receba-vivillon-com-padrao-poke-ball-no-pokemon-legends-z-a',referenceSource:'https://playtested.guide/pokemon-legends-z-a/guides/mystery-gift-codes/',gatePrecision:'Event documented; not automatic eligibility'});
 applyEligibility(records);
 // Late-game reference planning is independent from current eligibility. Only documented DLC captures
 // and ordinary slots appear in the hypothetical endgame pool; actual current routes require save evidence.
